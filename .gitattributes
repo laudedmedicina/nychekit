@@ -1,0 +1,14 @@
+# Normalise line endings across Windows / macOS / Linux
+* text=auto
+
+# Windows scripts keep CRLF; shell scripts keep LF
+*.bat text eol=crlf
+gradlew text eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.woff2 binary
+*.db binary
+*.jar binary

@@ -1,0 +1,17 @@
+# Only the static site is deployed. Everything below is backend/source/tooling
+# that the live (static) site doesn't need — keeps the deploy small and avoids
+# serving server source from the *.vercel.app domain.
+node_modules
+.claude
+src
+prisma
+scripts
+mobile
+server.js
+package.json
+package-lock.json
+Nura.original.html
+SESSION_SUMMARY.md
+README.md
+
+# Deployed static assets (kept): index.html, app.js, annotate.js, content.json, public/

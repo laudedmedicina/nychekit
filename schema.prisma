@@ -1,0 +1,131 @@
+// NycheKit — Clinical Decision Support
+// Database schema (SQLite via Prisma)
+//
+// Hierarchy:
+//   Category (adult / peds / emergency)
+//     └─ Disease (Heart Failure, ...)
+//          ├─ Tag       (ICD-10, severity badges)
+//          ├─ Alert     (clinical pearls / warning boxes)
+//          └─ Section   ("Diagnostic Criteria", "First-Line Drugs — HFrEF")
+//               ├─ DiagItem  (a diagnostic criterion line)   [for kind = "diagnostic"]
+//               └─ Drug      (a drug card)                    [for kind = "drugs"]
+//
+//   TradeDrug — the standalone trade-name drug reference table
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Category {
+  id           Int       @id @default(autoincrement())
+  slug         String    @unique // "adult", "peds", "emergency"
+  name         String // "Adult Medicine"
+  displayOrder Int       @default(0)
+  diseases     Disease[]
+
+  @@map("categories")
+}
+
+model Disease {
+  id           Int       @id @default(autoincrement())
+  slug         String    @unique // "hf"
+  name         String // "Heart Failure"
+  nameEmphasis String? // word(s) rendered in <em> within the title, e.g. "Failure"
+  summary      String? // short description used in search results
+  system       String? // clinical system / sidebar group, e.g. "Cardiovascular"
+  image        String? // image URL or local path, e.g. "/images/diseases/aphthous.svg"
+  categoryId   Int
+  category     Category  @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  displayOrder Int       @default(0)
+  tags         Tag[]
+  alerts       Alert[]
+  sections     Section[]
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([categoryId])
+  @@map("diseases")
+}
+
+model Tag {
+  id        Int     @id @default(autoincrement())
+  diseaseId Int
+  disease   Disease @relation(fields: [diseaseId], references: [id], onDelete: Cascade)
+  text      String
+  color     String? // CSS color/token kept from the original markup
+  order     Int     @default(0)
+
+  @@index([diseaseId])
+  @@map("tags")
+}
+
+model Alert {
+  id        Int     @id @default(autoincrement())
+  diseaseId Int
+  disease   Disease @relation(fields: [diseaseId], references: [id], onDelete: Cascade)
+  kind      String  @default("default") // "default" | "emergency" | "peds"
+  title     String? // e.g. "Clinical pearl"
+  body      String
+  order     Int     @default(0)
+
+  @@index([diseaseId])
+  @@map("alerts")
+}
+
+model Section {
+  id        Int        @id @default(autoincrement())
+  diseaseId Int
+  disease   Disease    @relation(fields: [diseaseId], references: [id], onDelete: Cascade)
+  title     String // "Diagnostic Criteria", "First-Line Drugs — HFrEF"
+  kind      String // "diagnostic" | "drugs"
+  order     Int        @default(0)
+  diagItems DiagItem[]
+  drugs     Drug[]
+
+  @@index([diseaseId])
+  @@map("sections")
+}
+
+model DiagItem {
+  id        Int     @id @default(autoincrement())
+  sectionId Int
+  section   Section @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  label     String? // bold lead-in, e.g. "Framingham:"
+  text      String
+  order     Int     @default(0)
+
+  @@index([sectionId])
+  @@map("diag_items")
+}
+
+model Drug {
+  id        Int     @id @default(autoincrement())
+  sectionId Int
+  section   Section @relation(fields: [sectionId], references: [id], onDelete: Cascade)
+  name      String // drug-name
+  drugClass String? // drug-class
+  dose      String? // drug-dose
+  note      String? // drug-note
+  order     Int     @default(0)
+
+  @@index([sectionId])
+  @@map("drugs")
+}
+
+model TradeDrug {
+  id       Int     @id @default(autoincrement())
+  category String // "Nasal Sprays"
+  trade    String // trade name, e.g. "Otrivin® Spray"
+  sci      String? // scientific name
+  dose     String?
+  ind      String? // indication
+  order    Int     @default(0)
+
+  @@index([category])
+  @@map("trade_drugs")
+}

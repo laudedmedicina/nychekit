@@ -1,0 +1,11 @@
+{
+  "appId": "com.nura.clinical",
+  "appName": "NycheKit",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

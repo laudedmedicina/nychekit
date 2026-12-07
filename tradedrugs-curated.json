@@ -1,0 +1,1344 @@
+{
+  "archivedAt": "2026-07-24",
+  "note": "Curated TraDrugs list (category/trade/sci/dose/ind), removed from the TraDrugs overlay in favour of the full EDA registry. Still lives in the DB (trade_drugs table) and content.json — this file is a standalone snapshot for future reuse. To restore in the overlay: in app.js boot, map data.tradeDrugs into window.TRADRUGS_DATA again.",
+  "count": 191,
+  "tradeDrugs": [
+    {
+      "category": "Vitamins & Immunomodulators",
+      "trade": "C-Retard®",
+      "sci": "Vitamin C (sustained-release)",
+      "dose": "500–1000 mg OD",
+      "ind": "URTI support, immunity"
+    },
+    {
+      "category": "Vitamins & Immunomodulators",
+      "trade": "Immuno-MASH®",
+      "sci": "Vitamin C combination",
+      "dose": "500–1000 mg OD",
+      "ind": "URTI support, immunity"
+    },
+    {
+      "category": "Vitamins & Immunomodulators",
+      "trade": "Redoxon®",
+      "sci": "Vitamin C (effervescent)",
+      "dose": "1 tab OD",
+      "ind": "Fatigue, infections"
+    },
+    {
+      "category": "Vitamins & Immunomodulators",
+      "trade": "Immulant Plus®",
+      "sci": "Immunomodulator complex",
+      "dose": "As directed",
+      "ind": "Immune support"
+    },
+    {
+      "category": "Vitamins & Immunomodulators",
+      "trade": "Zinc-Plus®",
+      "sci": "Zinc sulfate",
+      "dose": "1 tab OD",
+      "ind": "URTI support, immunity"
+    },
+    {
+      "category": "Vitamins & Immunomodulators",
+      "trade": "Limitless C-Zinc®",
+      "sci": "Vitamin C + Zinc",
+      "dose": "1 tab OD",
+      "ind": "URTI support, immunity"
+    },
+    {
+      "category": "Vitamins & Immunomodulators",
+      "trade": "Neurobion®",
+      "sci": "Vitamins B1 + B6 + B12",
+      "dose": "1 tab OD",
+      "ind": "Neuropathy, fatigue"
+    },
+    {
+      "category": "Vitamins & Immunomodulators",
+      "trade": "Devarol-S®",
+      "sci": "Vitamin D3 (cholecalciferol)",
+      "dose": "200,000 IU IM single dose",
+      "ind": "Vitamin D deficiency"
+    },
+    {
+      "category": "Vitamins & Immunomodulators",
+      "trade": "Broncho-Vaxom® (Adults)",
+      "sci": "Bacterial lysate immunostimulant",
+      "dose": "7 mg OD × 10 days/month",
+      "ind": "Prevention of recurrent URTI"
+    },
+    {
+      "category": "Saline Nasal Irrigation",
+      "trade": "Rhino Rinse®",
+      "sci": "Isotonic saline rinse",
+      "dose": "OD–BD",
+      "ind": "Rhinitis, post-nasal drip"
+    },
+    {
+      "category": "Saline Nasal Irrigation",
+      "trade": "NeilMed® Sachets",
+      "sci": "Isotonic buffered saline",
+      "dose": "With distilled water BD",
+      "ind": "Nasal irrigation, sinusitis"
+    },
+    {
+      "category": "Saline Nasal Irrigation",
+      "trade": "Alka-Misr®",
+      "sci": "Alkaline saline nasal rinse",
+      "dose": "BD",
+      "ind": "Nasal irrigation"
+    },
+    {
+      "category": "Saline Nasal Irrigation",
+      "trade": "Neti Pot Saline Solution",
+      "sci": "Isotonic saline",
+      "dose": "OD",
+      "ind": "Nasal irrigation"
+    },
+    {
+      "category": "Nasal Sprays",
+      "trade": "Otrivin® Spray",
+      "sci": "Xylometazoline 0.1%",
+      "dose": "1 spray/nostril BID — max 5 days",
+      "ind": "Nasal congestion (decongestant)"
+    },
+    {
+      "category": "Nasal Sprays",
+      "trade": "Nasonex® Spray",
+      "sci": "Mometasone furoate 50 mcg",
+      "dose": "2 sprays/nostril OD (or 1 BD)",
+      "ind": "Allergic rhinitis, nasal polyps"
+    },
+    {
+      "category": "Nasal Sprays",
+      "trade": "Avamys®",
+      "sci": "Fluticasone furoate 27.5 mcg",
+      "dose": "2 sprays/nostril OD",
+      "ind": "Allergic rhinitis"
+    },
+    {
+      "category": "Nasal Sprays",
+      "trade": "Ticanase Plus® 125/50 mcg",
+      "sci": "Triamcinolone + Ipratropium",
+      "dose": "1 spray/nostril BID",
+      "ind": "Allergic + vasomotor rhinitis"
+    },
+    {
+      "category": "Combination Topical Creams",
+      "trade": "Polyderm Cream®",
+      "sci": "Steroid + antibiotic + antifungal",
+      "dose": "Apply BID",
+      "ind": "Mixed skin infections; risk of dermal atrophy with prolonged use"
+    },
+    {
+      "category": "Combination Topical Creams",
+      "trade": "Pandermal Cream®",
+      "sci": "Steroid + antibiotic combination",
+      "dose": "Apply BID",
+      "ind": "Infected eczema, intertrigo"
+    },
+    {
+      "category": "Combination Topical Creams",
+      "trade": "Dermatin-Crot Cream®",
+      "sci": "Clotrimazole 1% + Hydrocortisone 1%",
+      "dose": "Apply BID × max 7 days",
+      "ind": "Flexural dermatitis, candidal intertrigo"
+    },
+    {
+      "category": "Combination Topical Creams",
+      "trade": "Fusi-Zon Cream®",
+      "sci": "Fusidic acid + Hydrocortisone",
+      "dose": "Apply BID",
+      "ind": "Infected eczema, flexures"
+    },
+    {
+      "category": "Topical Steroids",
+      "trade": "Dermatop Cream®",
+      "sci": "Prednicarbate 0.25% (moderate potency)",
+      "dose": "Apply OD–BID",
+      "ind": "Eczema, dermatitis"
+    },
+    {
+      "category": "Topical Steroids",
+      "trade": "Borgasone Cream®",
+      "sci": "Mometasone furoate 0.1% (moderate-potent)",
+      "dose": "Apply OD",
+      "ind": "Eczema, psoriasis, dermatitis"
+    },
+    {
+      "category": "Topical Steroids",
+      "trade": "Dermovate Cream® 0.05%",
+      "sci": "Clobetasol propionate (highly potent)",
+      "dose": "Apply OD–BID × max 2 weeks",
+      "ind": "Severe eczema/psoriasis; avoid flexures and face"
+    },
+    {
+      "category": "Topical Steroids",
+      "trade": "Perderm 0.05% Cream®",
+      "sci": "Betamethasone (mildly potent formulation)",
+      "dose": "Apply OD–BID",
+      "ind": "Safe for flexures; mild-moderate eczema"
+    },
+    {
+      "category": "Topical Steroids",
+      "trade": "Topisonide 0.05% Cream®",
+      "sci": "Fluocinonide (potent)",
+      "dose": "Apply BID",
+      "ind": "Inflammatory dermatoses"
+    },
+    {
+      "category": "Analgesia & Antispasmodics",
+      "trade": "Ketolac®",
+      "sci": "Ketorolac tromethamine 10 mg",
+      "dose": "10 mg Q4–6h PO; 30 mg IM/IV (max 5 days)",
+      "ind": "Acute pain, renal colic, dysmenorrhoea"
+    },
+    {
+      "category": "Analgesia & Antispasmodics",
+      "trade": "Buscopan®",
+      "sci": "Hyoscine butylbromide 10 mg",
+      "dose": "20 mg IM/IV stat; 10–20 mg TID–QID PO",
+      "ind": "Visceral spasm, biliary colic, IBS"
+    },
+    {
+      "category": "Urology, Renal & Gout",
+      "trade": "Tamsulin®",
+      "sci": "Tamsulosin HCl 0.4 mg MR",
+      "dose": "0.4 mg OD (30 min after same meal daily)",
+      "ind": "BPH, ureteric stone expulsion (MET)"
+    },
+    {
+      "category": "Urology, Renal & Gout",
+      "trade": "Zyloric®",
+      "sci": "Allopurinol 100 mg / 300 mg",
+      "dose": "100–300 mg OD (start low; increase after acute resolved)",
+      "ind": "Chronic gout prevention, uric acid nephropathy"
+    },
+    {
+      "category": "Urology, Renal & Gout",
+      "trade": "Adenuric®",
+      "sci": "Febuxostat 80 mg / 120 mg",
+      "dose": "80 mg OD; may increase to 120 mg OD",
+      "ind": "Chronic gout (allopurinol intolerant or failure)"
+    },
+    {
+      "category": "Urology, Renal & Gout",
+      "trade": "Uralyt-U®",
+      "sci": "Potassium citrate + Sodium citrate (granules)",
+      "dose": "As directed by urinary pH titration (target pH 6.2–6.8)",
+      "ind": "Uric acid stones, cystine stones, urinary alkalinisation"
+    },
+    {
+      "category": "Urology, Renal & Gout",
+      "trade": "Epimag Eff.®",
+      "sci": "Magnesium citrate (effervescent)",
+      "dose": "1 sachet OD–BD in water",
+      "ind": "Hypomagnesaemia, calcium oxalate stone prevention"
+    },
+    {
+      "category": "Urology, Renal & Gout",
+      "trade": "Citrocid Mag Plus®",
+      "sci": "Potassium citrate + Magnesium citrate",
+      "dose": "1–2 tabs BD–TID with meals",
+      "ind": "Calcium oxalate / uric acid stone prevention"
+    },
+    {
+      "category": "Urology, Renal & Gout",
+      "trade": "Esidrex®",
+      "sci": "Hydrochlorothiazide (HCTZ) 25 mg",
+      "dose": "12.5–25 mg OD",
+      "ind": "Hypertension, calcium stone prevention, oedema"
+    },
+    {
+      "category": "Urology, Renal & Gout",
+      "trade": "Aldactazide®",
+      "sci": "Spironolactone 25 mg + HCTZ 25 mg",
+      "dose": "1–2 tabs OD",
+      "ind": "Hypertension, oedema, resistant ascites"
+    },
+    {
+      "category": "GIT & Antiemetics",
+      "trade": "Primperan®",
+      "sci": "Metoclopramide 10 mg",
+      "dose": "10 mg TID PO/IM/IV (max 5 days oral)",
+      "ind": "Nausea, vomiting, gastroparesis, GERD"
+    },
+    {
+      "category": "GIT & Antiemetics",
+      "trade": "Zofran®",
+      "sci": "Ondansetron 4 mg / 8 mg",
+      "dose": "4–8 mg TID PO/IV/IM",
+      "ind": "Chemotherapy-induced & post-op nausea/vomiting"
+    },
+    {
+      "category": "GIT & Antiemetics",
+      "trade": "Granitryl®",
+      "sci": "Granisetron 1 mg / 2 mg",
+      "dose": "1–2 mg OD–BD PO; 1 mg IV slow infusion",
+      "ind": "Chemotherapy-induced nausea/vomiting"
+    },
+    {
+      "category": "GIT & Antiemetics",
+      "trade": "Motilium®",
+      "sci": "Domperidone 10 mg",
+      "dose": "10 mg TID (30 min before meals); max 30 mg/day",
+      "ind": "Nausea, gastroparesis, GERD — short courses only (QTc risk)"
+    },
+    {
+      "category": "GIT & Antiemetics",
+      "trade": "Spasulance®",
+      "sci": "Mebeverine HCl 200 mg MR",
+      "dose": "200 mg BD (20 min before meals)",
+      "ind": "IBS, bowel spasm, functional dyspepsia"
+    },
+    {
+      "category": "GIT & Antiemetics",
+      "trade": "Eucarbon®",
+      "sci": "Charcoal + Senna + Fennel + Rhubarb",
+      "dose": "2–3 tabs TID with water",
+      "ind": "Flatulence, mild constipation, intestinal dysbiosis"
+    },
+    {
+      "category": "GIT & Antiemetics",
+      "trade": "Enterogermina®",
+      "sci": "Bacillus clausii spores 2×10⁹",
+      "dose": "1 vial TID (shake well, take between meals)",
+      "ind": "Antibiotic-associated diarrhoea, gut dysbiosis restoration"
+    },
+    {
+      "category": "GIT & Antiemetics",
+      "trade": "Creon® 25,000",
+      "sci": "Pancreatin 25,000 Ph.Eur. units (lipase)",
+      "dose": "1–2 caps with each main meal; 1 with snacks — swallow whole",
+      "ind": "Exocrine pancreatic insufficiency (chronic pancreatitis, CF, post-pancreatectomy)"
+    },
+    {
+      "category": "Diarrhoea & GIT Infections",
+      "trade": "ORS®",
+      "sci": "Oral Rehydration Salts",
+      "dose": "After each loose stool (200–400 mL per episode)",
+      "ind": "Acute diarrhoea, dehydration"
+    },
+    {
+      "category": "Diarrhoea & GIT Infections",
+      "trade": "Zinc (elemental)",
+      "sci": "Zinc sulfate / gluconate 20 mg",
+      "dose": "20 mg OD × 10–14 days",
+      "ind": "Acute diarrhoea in children (WHO protocol)"
+    },
+    {
+      "category": "Diarrhoea & GIT Infections",
+      "trade": "Cipro®",
+      "sci": "Ciprofloxacin 500 mg",
+      "dose": "500 mg BID × 3–5 days",
+      "ind": "Bacterial gastroenteritis, traveller’s diarrhoea"
+    },
+    {
+      "category": "Diarrhoea & GIT Infections",
+      "trade": "Flagyl®",
+      "sci": "Metronidazole 500 mg",
+      "dose": "500 mg TID × 7–10 days",
+      "ind": "Giardia, amoeba, anaerobic infections, C. difficile (alt)"
+    },
+    {
+      "category": "Diarrhoea & GIT Infections",
+      "trade": "Humatin®",
+      "sci": "Paromomycin 250 mg",
+      "dose": "250 mg TID × 7 days (luminal agent)",
+      "ind": "Intestinal amoebiasis, Giardia — luminal clearance after systemic Flagyl"
+    },
+    {
+      "category": "Diarrhoea & GIT Infections",
+      "trade": "Nanazoxide®",
+      "sci": "Nitazoxanide 500 mg",
+      "dose": "500 mg BID × 3 days (adults)",
+      "ind": "Cryptosporidiosis, Giardia, rotavirus diarrhoea"
+    },
+    {
+      "category": "Diarrhoea & GIT Infections",
+      "trade": "Amrizole®",
+      "sci": "Metronidazole 500 mg",
+      "dose": "500 mg BID–TID × 7–10 days",
+      "ind": "Amoebic dysentery, Giardia, bacterial vaginosis"
+    },
+    {
+      "category": "IBS & Functional GIT",
+      "trade": "Duspatalin®",
+      "sci": "Mebeverine HCl 135 mg",
+      "dose": "135 mg TID (20 min before meals)",
+      "ind": "IBS, bowel spasm, functional dyspepsia"
+    },
+    {
+      "category": "IBS & Functional GIT",
+      "trade": "Fluxopride®",
+      "sci": "Mosapride citrate 5 mg",
+      "dose": "5 mg TID (before meals)",
+      "ind": "Gastroparesis, functional dyspepsia, GERD-related bloating"
+    },
+    {
+      "category": "IBS & Functional GIT",
+      "trade": "Alverinspasm®",
+      "sci": "Simethicone 80 mg (anti-flatulent)",
+      "dose": "2 caps TID after meals",
+      "ind": "Bloating, flatulence, post-op gas pain"
+    },
+    {
+      "category": "IBS & Functional GIT",
+      "trade": "Coloverin D® / A Tab®",
+      "sci": "Pinaverium bromide 50 mg (D) / Alverine (A)",
+      "dose": "1 tab TID (before meals)",
+      "ind": "IBS, colonic spasm, functional bowel disorders"
+    },
+    {
+      "category": "IBS & Functional GIT",
+      "trade": "Xifaxan®",
+      "sci": "Rifaximin 550 mg",
+      "dose": "550 mg TID × 14 days",
+      "ind": "Non-constipation IBS (IBS-D), SIBO, hepatic encephalopathy prevention"
+    },
+    {
+      "category": "IBS & Functional GIT",
+      "trade": "Spasulance® Films",
+      "sci": "Mebeverine HCl 200 mg (orodispersible)",
+      "dose": "1 film TID (dissolve on tongue before meals)",
+      "ind": "IBS, bowel spasm — convenient orodispersible form"
+    },
+    {
+      "category": "Constipation & Laxatives",
+      "trade": "Duphalac®",
+      "sci": "Lactulose 10 g/15 mL",
+      "dose": "15–30 mL OD–BID (titrate to 2–3 soft stools/day)",
+      "ind": "Constipation, hepatic encephalopathy (higher doses)"
+    },
+    {
+      "category": "Constipation & Laxatives",
+      "trade": "Movicol® Sachets",
+      "sci": "Macrogol 3350 + electrolytes",
+      "dose": "1–3 sachets OD (dissolved in 125 mL water each)",
+      "ind": "Chronic constipation, faecal impaction (up to 8 sachets/day for disimpaction)"
+    },
+    {
+      "category": "Constipation & Laxatives",
+      "trade": "Glycerin Suppositories",
+      "sci": "Glycerol 2 g / 4 g",
+      "dose": "1 suppository PR when needed (retain 15–30 min)",
+      "ind": "Acute constipation, faecal impaction, bowel preparation"
+    },
+    {
+      "category": "H. Pylori Eradication",
+      "trade": "Zurcal® + Amoxil® + Klacid®",
+      "sci": "Pantoprazole 40 mg + Amoxicillin 1 g + Clarithromycin 500 mg",
+      "dose": "Each BID × 14 days (standard triple therapy)",
+      "ind": "H. pylori eradication — first-line (where clarithromycin resistance < 15%)"
+    },
+    {
+      "category": "H. Pylori Eradication",
+      "trade": "Zurcal® + Flagyl® + Tetracycline® + De-Nol®",
+      "sci": "Pantoprazole 40 mg BID + Metronidazole 500 mg TID + Tetracycline 500 mg QID + Bismuth subcitrate 120 mg QID",
+      "dose": "14 days (bismuth quadruple — rescue / second-line)",
+      "ind": "H. pylori eradication — second-line, high metronidazole resistance areas, penicillin allergy"
+    },
+    {
+      "category": "H. Pylori Eradication",
+      "trade": "Zurcal®",
+      "sci": "Pantoprazole 20–40 mg",
+      "dose": "20–40 mg BID (during eradication); 20–40 mg OD maintenance",
+      "ind": "PPI backbone for all H. pylori regimens; GERD, PUD maintenance"
+    },
+    {
+      "category": "H. Pylori Eradication",
+      "trade": "De-Nol®",
+      "sci": "Bismuth subcitrate 120 mg",
+      "dose": "120 mg QID (30 min before meals + HS)",
+      "ind": "H. pylori quadruple therapy, gastroprotection, PUD"
+    },
+    {
+      "category": "Acid Reflux, GERD & Mucosal Protection",
+      "trade": "Zurcal®",
+      "sci": "Pantoprazole 20 mg / 40 mg",
+      "dose": "20–40 mg OD (before breakfast) for GERD/PUD; 40 mg BID for H. pylori",
+      "ind": "GERD, peptic ulcer, ZE syndrome, H. pylori regimens"
+    },
+    {
+      "category": "Acid Reflux, GERD & Mucosal Protection",
+      "trade": "Controloc®",
+      "sci": "Pantoprazole 40 mg",
+      "dose": "40 mg OD before breakfast",
+      "ind": "GERD, erosive oesophagitis, PUD prophylaxis"
+    },
+    {
+      "category": "Acid Reflux, GERD & Mucosal Protection",
+      "trade": "Gaviscon®",
+      "sci": "Calcium carbonate + Sodium alginate + Sodium bicarbonate",
+      "dose": "10–20 mL after meals and at bedtime (HS)",
+      "ind": "GERD, heartburn, reflux — alginate barrier (non-systemic, safe in pregnancy)"
+    },
+    {
+      "category": "Acid Reflux, GERD & Mucosal Protection",
+      "trade": "Rennie® Chewable Tabs",
+      "sci": "Calcium carbonate 680 mg + Magnesium carbonate 80 mg",
+      "dose": "1–2 tabs chewed TID (after meals and HS) PRN",
+      "ind": "Heartburn, indigestion, hyperacidity — rapid symptom relief"
+    },
+    {
+      "category": "Oral Health & Stomatitis",
+      "trade": "Hexitol®",
+      "sci": "Chlorhexidine gluconate 0.2% mouthwash",
+      "dose": "100 mL (10 mL) BID — rinse 1 min, do not swallow",
+      "ind": "Gingivitis, aphthous ulcers, oral hygiene, post-dental prophylaxis"
+    },
+    {
+      "category": "Oral Health & Stomatitis",
+      "trade": "Miconaz Oral Gel®",
+      "sci": "Miconazole 20 mg/mL oral gel",
+      "dose": "2.5 mL (½ tsp) QID — apply after meals and HS",
+      "ind": "Oral candidiasis (thrush), angular cheilitis"
+    },
+    {
+      "category": "Oral Health & Stomatitis",
+      "trade": "Oracure Gel®",
+      "sci": "Triamcinolone acetonide 0.1% in adhesive base",
+      "dose": "Apply thin film TID–QID after meals and HS (do not rub)",
+      "ind": "Aphthous ulcers, oral mucositis, lichen planus"
+    },
+    {
+      "category": "Oral Health & Stomatitis",
+      "trade": "Aftamed® Mouthwash",
+      "sci": "Hyaluronic acid + Allantoin + Aloe vera",
+      "dose": "Rinse TID after meals × 7–10 days",
+      "ind": "Aphthous ulcers, oral mucositis, post-dental healing"
+    },
+    {
+      "category": "Urinary Tract Infections",
+      "trade": "Mepa-Furan®",
+      "sci": "Nitrofurantoin macrocrystals 100 mg",
+      "dose": "100 mg BID × 5–7 days (with food)",
+      "ind": "Uncomplicated lower UTI (cystitis) — avoid if eGFR < 30"
+    },
+    {
+      "category": "Urinary Tract Infections",
+      "trade": "Proximol Eff. Granules®",
+      "sci": "Phosphorated urinary analgesic / antispasmodic combination",
+      "dose": "1 sachet dissolved in water TID",
+      "ind": "Dysuria, urinary burning, lower UTI symptoms relief"
+    },
+    {
+      "category": "Urinary Tract Infections",
+      "trade": "Septrin D.S®",
+      "sci": "Trimethoprim 160 mg + Sulfamethoxazole 800 mg (Co-trimoxazole)",
+      "dose": "1 DS tab BID × 3–7 days (cystitis); 14 days (pyelonephritis)",
+      "ind": "UTI, PCP prophylaxis/treatment, Nocardia, Toxoplasma (with pyrimethamine)"
+    },
+    {
+      "category": "Urinary Tract Infections",
+      "trade": "Monurol®",
+      "sci": "Fosfomycin trometamol 3 g sachet",
+      "dose": "3 g sachet × single dose (dissolve in water, take on empty stomach)",
+      "ind": "Uncomplicated lower UTI — single-dose, high adherence; safe in pregnancy (2nd/3rd trimester)"
+    },
+    {
+      "category": "Urinary Tract Infections",
+      "trade": "Cipro®",
+      "sci": "Ciprofloxacin 500 mg",
+      "dose": "500 mg BID × 7–10 days (pyelonephritis); 3 days (cystitis, if susceptible)",
+      "ind": "UTI, pyelonephritis, complicated UTI — check local resistance before use"
+    },
+    {
+      "category": "Urinary Tract Infections",
+      "trade": "Rocephin®",
+      "sci": "Ceftriaxone sodium 1 g / 2 g",
+      "dose": "1–2 g IV/IM OD (severe UTI / pyelonephritis)",
+      "ind": "Severe pyelonephritis, urosepsis, complicated UTI requiring IV therapy"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Canesten® Cream",
+      "sci": "Clotrimazole 1% cream",
+      "dose": "Apply BID × 2–4 weeks",
+      "ind": "Tinea (corporis/cruris/pedis), candidal intertrigo, vulvovaginal candidiasis"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Lamisil® 1% Cream",
+      "sci": "Terbinafine 1% cream",
+      "dose": "Apply OD–BID × 1–2 weeks",
+      "ind": "Tinea pedis, corporis, cruris — fungicidal, shorter course than azoles"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Lamisil® Tab",
+      "sci": "Terbinafine 250 mg tablet",
+      "dose": "250 mg OD × 6 weeks (fingernail) / 12 weeks (toenail); 2–4 weeks (tinea corporis)",
+      "ind": "Onychomycosis, tinea capitis, tinea unguium — check LFTs before starting"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Fungibacid® Nail Solution",
+      "sci": "Amorolfine 5% nail lacquer",
+      "dose": "Apply to affected nail(s) BID–TID; file before application",
+      "ind": "Onychomycosis (distal/lateral subungual) — do not use under occlusive nail polish"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Daktarin® Cream",
+      "sci": "Miconazole nitrate 2% cream",
+      "dose": "Apply BID × 2–4 weeks",
+      "ind": "Tinea, candidal skin infections, nappy rash, angular cheilitis"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Dermatin-Crot Cream® 15 mg",
+      "sci": "Clotrimazole 1% + Hydrocortisone 1%",
+      "dose": "Apply BID × max 7 days",
+      "ind": "Inflamed/itchy tinea, candidal intertrigo with inflammation — short courses only"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Fungican® Caps",
+      "sci": "Fluconazole 150 mg capsule",
+      "dose": "150 mg once weekly × 3 weeks (skin); single 150 mg dose (vulvovaginal candidiasis)",
+      "ind": "Pityriasis versicolor, cutaneous candidiasis, vulvovaginal candidiasis"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Nizoral® 2% Shampoo",
+      "sci": "Ketoconazole 2% shampoo",
+      "dose": "Apply OD × 2–4 weeks (leave 3–5 min before rinsing); prophylaxis: once weekly",
+      "ind": "Seborrhoeic dermatitis, pityriasis versicolor, tinea capitis adjunct"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Zinc Olive Cream®",
+      "sci": "Zinc oxide + Olive oil emollient base",
+      "dose": "Apply BID–TID as needed",
+      "ind": "Barrier protection, nappy rash, dry/irritated skin, mild eczema — emollient/protectant"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Vitamount® Syrup",
+      "sci": "Multivitamin + mineral supplement syrup",
+      "dose": "120 mL OD × 1 month",
+      "ind": "Nutritional support during dermatological illness, hair/nail recovery"
+    },
+    {
+      "category": "Antifungals — Topical & Systemic",
+      "trade": "Tacrolimus Ointment 0.03%",
+      "sci": "Tacrolimus 0.03% ointment (calcineurin inhibitor)",
+      "dose": "Apply BID until clearance (max 6 weeks per course initially)",
+      "ind": "Atopic eczema (moderate–severe), steroid-sparing — safe for face/flexures; avoid in immunocompromised"
+    },
+    {
+      "category": "Herpes & Viral Skin Infections",
+      "trade": "Acyclovir® Tab",
+      "sci": "Acyclovir 800 mg tablet",
+      "dose": "800 mg 5× daily (every 4h, omit night dose) × 7 days",
+      "ind": "Herpes zoster (shingles); HSV-2 recurrence: 400 mg TID × 5 days"
+    },
+    {
+      "category": "Herpes & Viral Skin Infections",
+      "trade": "Brufen®",
+      "sci": "Ibuprofen 400 mg",
+      "dose": "400 mg TID with food × 5–7 days",
+      "ind": "Post-herpetic neuralgia pain, acute zoster pain, anti-inflammatory"
+    },
+    {
+      "category": "Herpes & Viral Skin Infections",
+      "trade": "Lignocaine 5% Gel",
+      "sci": "Lidocaine 5% topical gel",
+      "dose": "Apply TID–QID to affected area",
+      "ind": "Post-herpetic neuralgia topical analgesia, oral mucosal pain, procedural anaesthesia"
+    },
+    {
+      "category": "Herpes & Viral Skin Infections",
+      "trade": "Potassium Permanganate 1:8000",
+      "sci": "Potassium permanganate 0.01% solution",
+      "dose": "Apply TID as wet compress or soak (10–15 min)",
+      "ind": "Weeping/crusted herpes, infected eczema, impetigo — antiseptic/astringent; stains skin brown"
+    },
+    {
+      "category": "Herpes & Viral Skin Infections",
+      "trade": "Gaptin® Caps",
+      "sci": "Gabapentin 300 mg capsule",
+      "dose": "300 mg TID (start 300 mg OD night 1, BD night 2, TID night 3 — titrate); usual 900–3600 mg/day",
+      "ind": "Post-herpetic neuralgia, neuropathic pain, adjunct anticonvulsant"
+    },
+    {
+      "category": "Scabies & Pediculosis",
+      "trade": "Permethrin® 5% Cream",
+      "sci": "Permethrin 5% cream",
+      "dose": "Apply neck-down to all skin, leave overnight (8–12h), wash off; repeat after 7 days",
+      "ind": "Scabies (first-line) — treat all household contacts simultaneously; wash bedding/clothes 60°C"
+    },
+    {
+      "category": "Scabies & Pediculosis",
+      "trade": "Ivermectin®",
+      "sci": "Ivermectin 3 mg tablet",
+      "dose": "200 µg/kg single oral dose (repeat after 7–14 days); avoid in < 15 kg or pregnancy",
+      "ind": "Scabies (crusted/Norwegian or permethrin failure), head lice — systemic alternative"
+    },
+    {
+      "category": "Scabies & Pediculosis",
+      "trade": "Permethrin® 1% Lotion",
+      "sci": "Permethrin 1% lotion",
+      "dose": "Apply to dry hair/scalp, leave 10 min, rinse; repeat after 7–9 days",
+      "ind": "Pediculosis capitis (head lice) — first-line topical"
+    },
+    {
+      "category": "Eczema, Urticaria & Allergic Skin",
+      "trade": "Elocom® Cream",
+      "sci": "Mometasone furoate 0.1% cream (moderate-potent)",
+      "dose": "Apply OD (thin layer) to affected areas",
+      "ind": "Atopic eczema, contact dermatitis, psoriasis — avoid face/flexures long-term"
+    },
+    {
+      "category": "Eczema, Urticaria & Allergic Skin",
+      "trade": "Emovate® Cream",
+      "sci": "Clobetasone butyrate 0.05% (mild-moderate potency)",
+      "dose": "Apply OD–BID × max 7 days for flexures/face",
+      "ind": "Mild–moderate eczema, perioral/periorbital dermatitis — safer than potent steroids for sensitive areas"
+    },
+    {
+      "category": "Eczema, Urticaria & Allergic Skin",
+      "trade": "Advantan® Cream/Ointment",
+      "sci": "Methylprednisolone aceponate 0.1% (moderate-potent)",
+      "dose": "Apply OD × 12 weeks adults; OD × 4 weeks children",
+      "ind": "Atopic eczema, seborrhoeic dermatitis — good safety profile for OD dosing"
+    },
+    {
+      "category": "Eczema, Urticaria & Allergic Skin",
+      "trade": "Hydrocortisone 2% Cream",
+      "sci": "Hydrocortisone acetate 2% (mild potency)",
+      "dose": "Apply BID × up to 4 weeks",
+      "ind": "Mild eczema, insect bites, intertrigo, nappy rash — safest steroid for face/flexures/children"
+    },
+    {
+      "category": "Eczema, Urticaria & Allergic Skin",
+      "trade": "Vaseline® Pure Petroleum Jelly",
+      "sci": "White soft paraffin (emollient)",
+      "dose": "Apply liberally as needed (BD–QID minimum)",
+      "ind": "Emollient/moisturiser for eczema, xerosis, barrier protection, chapped lips/skin — use before topical steroids"
+    },
+    {
+      "category": "Eczema, Urticaria & Allergic Skin",
+      "trade": "Panthenol 2% Cream",
+      "sci": "Dexpanthenol (pro-vitamin B5) 2% cream",
+      "dose": "Apply BID–TID to affected area",
+      "ind": "Skin regeneration, minor burns, dry eczema, post-procedure wound healing, nappy rash"
+    },
+    {
+      "category": "Eczema, Urticaria & Allergic Skin",
+      "trade": "Zyrtec®",
+      "sci": "Cetirizine HCl 10 mg tablet",
+      "dose": "10 mg OD (evening — mild sedation); 5 mg BD if sensitive to sedation",
+      "ind": "Urticaria, allergic rhinitis, atopic eczema pruritus, hay fever — 2nd-gen antihistamine"
+    },
+    {
+      "category": "Eczema, Urticaria & Allergic Skin",
+      "trade": "Telfast® / Fastel®",
+      "sci": "Fexofenadine HCl 120 mg / 180 mg tablet",
+      "dose": "120 mg OD (allergic rhinitis); 180 mg OD (urticaria)",
+      "ind": "Chronic spontaneous urticaria, allergic rhinitis — non-sedating, safest antihistamine for drivers"
+    },
+    {
+      "category": "Eczema, Urticaria & Allergic Skin",
+      "trade": "Avil®",
+      "sci": "Pheniramine maleate 22.75 mg/mL injection",
+      "dose": "45 mg (2 mL) IM/IV slow push for acute urticaria/anaphylaxis adjunct",
+      "ind": "Acute urticaria, anaphylaxis adjunct (after epinephrine), severe allergic reactions — 1st-gen (sedating)"
+    },
+    {
+      "category": "Saline Nasal Irrigation",
+      "trade": "Rhino Rinse®",
+      "sci": "Isotonic saline rinse",
+      "dose": "OD–BD",
+      "ind": "Rhinitis, post-nasal drip"
+    },
+    {
+      "category": "Saline Nasal Irrigation",
+      "trade": "NeilMed® Sachets",
+      "sci": "Isotonic buffered saline",
+      "dose": "With distilled water BD",
+      "ind": "Nasal irrigation, sinusitis"
+    },
+    {
+      "category": "Saline Nasal Irrigation",
+      "trade": "Alka-Misr®",
+      "sci": "Alkaline saline nasal rinse",
+      "dose": "BD",
+      "ind": "Nasal irrigation"
+    },
+    {
+      "category": "Saline Nasal Irrigation",
+      "trade": "Neti Pot Saline Solution",
+      "sci": "Isotonic saline",
+      "dose": "OD",
+      "ind": "Nasal irrigation"
+    },
+    {
+      "category": "Nasal Sprays",
+      "trade": "Otrivin® Spray",
+      "sci": "Xylometazoline 0.1%",
+      "dose": "1 spray/nostril BID — max 5 days",
+      "ind": "Nasal congestion (decongestant)"
+    },
+    {
+      "category": "Nasal Sprays",
+      "trade": "Nasonex® Spray",
+      "sci": "Mometasone furoate 50 mcg",
+      "dose": "2 sprays/nostril OD (or 1 BD)",
+      "ind": "Allergic rhinitis, nasal polyps"
+    },
+    {
+      "category": "Nasal Sprays",
+      "trade": "Avamys®",
+      "sci": "Fluticasone furoate 27.5 mcg",
+      "dose": "2 sprays/nostril OD",
+      "ind": "Allergic rhinitis"
+    },
+    {
+      "category": "Nasal Sprays",
+      "trade": "Ticanase Plus® 125/50 mcg",
+      "sci": "Triamcinolone + Ipratropium",
+      "dose": "1 spray/nostril BID",
+      "ind": "Allergic + vasomotor rhinitis"
+    },
+    {
+      "category": "Nasal Sprays",
+      "trade": "Azelast Plus®",
+      "sci": "Azelastine + Fluticasone",
+      "dose": "1 spray/nostril BID",
+      "ind": "Allergic rhinitis — combination antihistamine/steroid"
+    },
+    {
+      "category": "Throat & Oral Preparations",
+      "trade": "Pectol Fresh®",
+      "sci": "Demulcent throat lozenge",
+      "dose": "1 lozenge q3–4h PRN",
+      "ind": "Sore throat, pharyngitis symptom relief"
+    },
+    {
+      "category": "Throat & Oral Preparations",
+      "trade": "Strepsils®",
+      "sci": "Antiseptic throat lozenge",
+      "dose": "1 lozenge q2–3h PRN",
+      "ind": "Sore throat, pharyngitis, oral infections"
+    },
+    {
+      "category": "Throat & Oral Preparations",
+      "trade": "Larypro®",
+      "sci": "Throat spray/lozenge",
+      "dose": "As directed PRN",
+      "ind": "Sore throat, laryngitis"
+    },
+    {
+      "category": "Combination Topical Creams",
+      "trade": "Polyderm Cream®",
+      "sci": "Steroid + antibiotic + antifungal",
+      "dose": "Apply BID",
+      "ind": "Mixed skin infections; risk of dermal atrophy with prolonged use"
+    },
+    {
+      "category": "Combination Topical Creams",
+      "trade": "Pandermal Cream®",
+      "sci": "Steroid + antibiotic combination",
+      "dose": "Apply BID",
+      "ind": "Infected eczema, intertrigo"
+    },
+    {
+      "category": "Combination Topical Creams",
+      "trade": "Dermatin-Crot Cream® 15 mg",
+      "sci": "Clotrimazole 1% + Hydrocortisone 1%",
+      "dose": "Apply BID × max 7 days",
+      "ind": "Flexural dermatitis, candidal intertrigo"
+    },
+    {
+      "category": "Combination Topical Creams",
+      "trade": "Fusi-Zon Cream®",
+      "sci": "Fusidic acid + Hydrocortisone",
+      "dose": "Apply BID",
+      "ind": "Infected eczema, flexures"
+    },
+    {
+      "category": "Topical Steroids",
+      "trade": "Dermatop Cream®",
+      "sci": "Prednicarbate 0.25% (moderate potency)",
+      "dose": "Apply OD–BID",
+      "ind": "Eczema, dermatitis"
+    },
+    {
+      "category": "Topical Steroids",
+      "trade": "Borgasone Cream®",
+      "sci": "Mometasone furoate 0.1% (moderate-potent)",
+      "dose": "Apply OD",
+      "ind": "Eczema, psoriasis, dermatitis"
+    },
+    {
+      "category": "Topical Steroids",
+      "trade": "Dermovate Cream® 0.05%",
+      "sci": "Clobetasol propionate (highly potent)",
+      "dose": "Apply OD–BID × max 2 weeks",
+      "ind": "Severe eczema/psoriasis; avoid flexures and face"
+    },
+    {
+      "category": "Topical Steroids",
+      "trade": "Perderm 0.05% Cream®",
+      "sci": "Betamethasone (mildly potent formulation)",
+      "dose": "Apply OD–BID",
+      "ind": "Safe for flexures; mild-moderate eczema"
+    },
+    {
+      "category": "Topical Steroids",
+      "trade": "Topisonide 0.05% Cream®",
+      "sci": "Fluocinonide (potent)",
+      "dose": "Apply BID",
+      "ind": "Inflammatory dermatoses"
+    },
+    {
+      "category": "Emollients, Moisturizers & Keratolytics",
+      "trade": "Uremel 20% Cream",
+      "sci": "Urea 20% (keratolytic/moisturizer)",
+      "dose": "Apply BID to affected areas",
+      "ind": "Xerosis, hyperkeratosis, ichthyosis, calluses — softens thickened skin"
+    },
+    {
+      "category": "Emollients, Moisturizers & Keratolytics",
+      "trade": "Bepanthen Cream",
+      "sci": "Dexpanthenol (pro-vitamin B5)",
+      "dose": "Apply BID–TID",
+      "ind": "Skin regeneration, minor wounds, nappy rash, dry skin"
+    },
+    {
+      "category": "Emollients, Moisturizers & Keratolytics",
+      "trade": "U-Richi Panthenol Cream",
+      "sci": "Panthenol + emollient base",
+      "dose": "Apply BID",
+      "ind": "Dry skin, eczema adjunct, skin barrier repair"
+    },
+    {
+      "category": "Emollients, Moisturizers & Keratolytics",
+      "trade": "Carbamide 10% Cream",
+      "sci": "Urea 10% (keratolytic)",
+      "dose": "Apply BID",
+      "ind": "Mild xerosis, rough skin, maintenance therapy"
+    },
+    {
+      "category": "Emollients, Moisturizers & Keratolytics",
+      "trade": "Fitamart Cream 50 gm",
+      "sci": "Emollient/moisturizer base",
+      "dose": "Apply BID",
+      "ind": "Dry skin, eczema maintenance, emollient therapy"
+    },
+    {
+      "category": "Acne & Rosacea Preparations",
+      "trade": "Differin® Gel",
+      "sci": "Adapalene 0.1% (retinoid)",
+      "dose": "Apply HS (thin layer to clean dry skin); start 3×/week then increase",
+      "ind": "Acne vulgaris — comedolytic, anti-inflammatory; avoid sun exposure, use sunscreen"
+    },
+    {
+      "category": "Acne & Rosacea Preparations",
+      "trade": "Duac® Gel",
+      "sci": "Benzoyl peroxide 3% + Clindamycin 1%",
+      "dose": "Apply OD (evening) to affected areas",
+      "ind": "Mild-moderate inflammatory acne — antibacterial + comedolytic; may bleach fabrics"
+    },
+    {
+      "category": "Acne & Rosacea Preparations",
+      "trade": "Roaccutane®",
+      "sci": "Isotretinoin 10/20/40 mg",
+      "dose": "0.5–1 mg/kg/day OD with food × 16–24 weeks",
+      "ind": "Severe nodulocystic acne, acne conglobata — teratogenic (pregnancy Category X); monitor LFTs, lipids; avoid vitamin A supplements"
+    },
+    {
+      "category": "Psoriasis Preparations",
+      "trade": "Daivobet®",
+      "sci": "Calcipotriol 50 mcg/g + Betamethasone 0.5 mg/g",
+      "dose": "Apply OD × max 4 weeks (then maintenance with calcipotriol alone)",
+      "ind": "Plaque psoriasis (body/scalp) — vitamin D analogue + potent steroid; avoid face/flexures"
+    },
+    {
+      "category": "Calcineurin Inhibitors",
+      "trade": "Protopic®",
+      "sci": "Tacrolimus 0.03%/0.1% ointment",
+      "dose": "Apply BID until clearance (max 6 weeks per course)",
+      "ind": "Moderate-severe atopic eczema — steroid-sparing; safe for face/flexures; burning sensation common initially"
+    },
+    {
+      "category": "Hair Loss Preparations",
+      "trade": "Minoxidil® 5%",
+      "sci": "Minoxidil 5% topical solution/foam",
+      "dose": "Apply BID to dry scalp (1 mL per application); wash hands after",
+      "ind": "Androgenetic alopecia (male/female pattern); results visible after 4–6 months; initial shedding common"
+    },
+    {
+      "category": "Antibiotic Topicals",
+      "trade": "Bivatracin Spray®",
+      "sci": "Neomycin + Bacitracin",
+      "dose": "Apply BID to affected area",
+      "ind": "Superficial skin infections, impetigo, minor wounds — avoid prolonged use (neomycin sensitization risk)"
+    },
+    {
+      "category": "Analgesia & Antipyretics",
+      "trade": "Panadol®",
+      "sci": "Paracetamol 500 mg",
+      "dose": "500–1000 mg q6–8h (max 4 g/day)",
+      "ind": "Pain, fever, headache, musculoskeletal pain — safe in pregnancy; hepatotoxic in overdose"
+    },
+    {
+      "category": "Analgesia & Antipyretics",
+      "trade": "Brufen®",
+      "sci": "Ibuprofen 400 mg",
+      "dose": "400 mg TID with food",
+      "ind": "Pain, inflammation, fever, dysmenorrhoea, musculoskeletal conditions — avoid in peptic ulcer, renal impairment"
+    },
+    {
+      "category": "Enzyme Preparations",
+      "trade": "Alphintern Tab",
+      "sci": "Trypsin + Chymotrypsin (proteolytic enzymes)",
+      "dose": "1 tab TID before meals",
+      "ind": "Anti-inflammatory, oedema reduction, post-traumatic swelling, post-surgical recovery"
+    },
+    {
+      "category": "Skin Protectants & Barrier Creams",
+      "trade": "Peano Balm",
+      "sci": "Protective emollient balm",
+      "dose": "Apply as needed",
+      "ind": "Skin protection, dry/cracked skin, barrier repair"
+    },
+    {
+      "category": "Antibiotics — Systemic",
+      "trade": "Amoxil®",
+      "sci": "Amoxicillin 500 mg",
+      "dose": "500 mg TID × 7–10 days",
+      "ind": "RTI, UTI, skin infections, H. pylori (combination) — penicillin class"
+    },
+    {
+      "category": "Antibiotics — Systemic",
+      "trade": "Augmentin®",
+      "sci": "Amoxicillin 875 mg + Clavulanic acid 125 mg",
+      "dose": "1 g (875/125) BID × 7–10 days",
+      "ind": "RTI, UTI, skin/soft tissue infections, otitis media — beta-lactam/beta-lactamase inhibitor"
+    },
+    {
+      "category": "Antibiotics — Systemic",
+      "trade": "Vibramycin®",
+      "sci": "Doxycycline 100 mg",
+      "dose": "100 mg BID (or 100 mg OD for some indications)",
+      "ind": "Acne, atypical pneumonia, chlamydia, Lyme disease, malaria prophylaxis — avoid in pregnancy/children <8 yrs; photosensitivity"
+    },
+    {
+      "category": "Sinus & Allergy Combinations",
+      "trade": "Cetal Sinus",
+      "sci": "Paracetamol 500 mg + Phenylephrine 30 mg",
+      "dose": "1 tab TID",
+      "ind": "Sinusitis, nasal congestion with pain/fever — decongestant + analgesic; avoid in hypertension"
+    },
+    {
+      "category": "Respiratory & Bronchodilators",
+      "trade": "Ventolin® Inhaler",
+      "sci": "Salbutamol 100 mcg/actuation (SABA)",
+      "dose": "2 puffs q4–6h PRN; may increase to q2h in exacerbation",
+      "ind": "Acute bronchospasm, asthma, COPD — rescue inhaler; shake well, use spacer if possible"
+    },
+    {
+      "category": "Respiratory & Bronchodilators",
+      "trade": "Ventolin® Nebulizer Solution",
+      "sci": "Salbutamol 2.5 mg/2.5 mL or 5 mg/mL",
+      "dose": "2.5–5 mg (0.5–1 mL of 5 mg/mL) every 20 min × 3 doses in acute asthma; then q4–6h",
+      "ind": "Acute severe asthma/COPD exacerbation — nebulized beta-2 agonist; monitor heart rate, potassium"
+    },
+    {
+      "category": "Respiratory & Bronchodilators",
+      "trade": "Atrovent® Nebulizer",
+      "sci": "Ipratropium bromide 0.25 mg/mL or 0.5 mg/2 mL",
+      "dose": "0.5 mg (2 mL) every 20 min × 3 in acute exacerbation; then q6h",
+      "ind": "COPD exacerbation, acute asthma (adjunct to salbutamol) — anticholinergic bronchodilator; avoid in narrow-angle glaucoma"
+    },
+    {
+      "category": "Respiratory & Bronchodilators",
+      "trade": "Pulmicort® Nebulizer",
+      "sci": "Budesonide 0.5 mg/mL respules",
+      "dose": "0.5–1 mg BID via nebulizer",
+      "ind": "Asthma maintenance, COPD with frequent exacerbations — inhaled corticosteroid; rinse mouth after use"
+    },
+    {
+      "category": "Respiratory & Bronchodilators",
+      "trade": "All-Vent Syrup®",
+      "sci": "Salbutamol 2 mg/5 mL syrup",
+      "dose": "2–4 mg (5–10 mL) TID–QID",
+      "ind": "Bronchospasm in children or patients unable to use inhalers — oral beta-2 agonist; tremor, tachycardia common"
+    },
+    {
+      "category": "Respiratory Mucolytics & Expectorants",
+      "trade": "Mucosol® Syrup Adult",
+      "sci": "Carbocysteine 250 mg/5 mL",
+      "dose": "15 mL (750 mg) QID initially; then 10 mL (500 mg) TID maintenance",
+      "ind": "Productive cough, COPD, bronchiectasis — mucolytic; reduces sputum viscosity"
+    },
+    {
+      "category": "Respiratory Mucolytics & Expectorants",
+      "trade": "ACC®",
+      "sci": "N-acetylcysteine (NAC) 600 mg effervescent",
+      "dose": "600 mg OD (morning, dissolved in water)",
+      "ind": "Mucolytic, paracetamol overdose antidote (different dose), COPD exacerbation prevention — antioxidant properties"
+    },
+    {
+      "category": "Respiratory Mucolytics & Expectorants",
+      "trade": "Tussivan-N Syrup®",
+      "sci": "Dextromethorphan HBr 15 mg + Chlorpheniramine 2 mg per 5 mL",
+      "dose": "10–15 mL (2–3 tsp) TID–QID",
+      "ind": "Dry cough, URTI-related cough — antitussive + antihistamine; may cause drowsiness"
+    },
+    {
+      "category": "Respiratory Mucolytics & Expectorants",
+      "trade": "Delsym® Syrup Adult",
+      "sci": "Dextromethorphan polistirex (extended-release)",
+      "dose": "10 mL (60 mg) BID",
+      "ind": "Persistent dry cough — long-acting antitussive (12h duration); avoid with MAOIs"
+    },
+    {
+      "category": "Respiratory Mucolytics & Expectorants",
+      "trade": "Toplexil® Syrup",
+      "sci": "Oxomemazine 3.3 mg + Guaifenesin 20 mg per 5 mL",
+      "dose": "15 mL (3 tsp) TID",
+      "ind": "Cough with bronchial secretions — antitussive (phenothiazine) + expectorant; sedating"
+    },
+    {
+      "category": "Respiratory Antibiotics",
+      "trade": "Zithromax®",
+      "sci": "Azithromycin 250 mg / 500 mg",
+      "dose": "500 mg OD day 1, then 250 mg OD days 2–5 (total 1.5 g); or 500 mg OD × 3 days",
+      "ind": "Community-acquired pneumonia, acute exacerbation of COPD, pharyngitis — macrolide; take on empty stomach"
+    },
+    {
+      "category": "Respiratory Antibiotics",
+      "trade": "Tavanic®",
+      "sci": "Levofloxacin 500 mg / 750 mg",
+      "dose": "750 mg OD × 5 days (CAP); 500 mg OD × 7–14 days (AECOPD)",
+      "ind": "Community-acquired pneumonia, acute bacterial sinusitis, AECOPD — respiratory fluoroquinolone; avoid in <18 yrs, tendon rupture risk"
+    },
+    {
+      "category": "Anaphylaxis & Emergency Medications",
+      "trade": "Solu-Cortef®",
+      "sci": "Hydrocortisone sodium succinate 100 mg vial",
+      "dose": "100–200 mg IV/IM stat (then 100 mg q6–8h)",
+      "ind": "Anaphylaxis (after epinephrine), acute asthma exacerbation, adrenal crisis — IV steroid; onset 1–2h"
+    },
+    {
+      "category": "Anaphylaxis & Emergency Medications",
+      "trade": "Oxygen",
+      "sci": "Medical oxygen (O₂)",
+      "dose": "High flow 10–15 L/min via non-rebreather mask; titrate to SpO₂ 94–98% (or 88–92% in COPD)",
+      "ind": "Hypoxia, respiratory distress, anaphylaxis, shock, acute asthma/COPD — first-line supportive therapy"
+    },
+    {
+      "category": "Antihistamines & Anti-allergics",
+      "trade": "Allergex Caffeine Tab®",
+      "sci": "Chlorpheniramine 4 mg + Caffeine 100 mg",
+      "dose": "1 tab OD–TID",
+      "ind": "Allergic rhinitis, urticaria — 1st-gen antihistamine with caffeine to reduce sedation; may still cause drowsiness"
+    },
+    {
+      "category": "Antihistamines & Anti-allergics",
+      "trade": "Clarityne®",
+      "sci": "Loratadine 10 mg",
+      "dose": "10 mg OD",
+      "ind": "Allergic rhinitis, chronic urticaria — 2nd-gen non-sedating antihistamine; onset 1–3h"
+    },
+    {
+      "category": "Herbal Anticough Preparations",
+      "trade": "Sine Dry®",
+      "sci": "Ivy leaf extract (Hedera helix) + Thyme",
+      "dose": "5 mL TID (adults); 2.5 mL TID (children 6–12 yrs)",
+      "ind": "Dry cough, URTI — expectorant and bronchospasmolytic; shake well before use"
+    },
+    {
+      "category": "Herbal Anticough Preparations",
+      "trade": "Sina Wet®",
+      "sci": "Ivy leaf + Thyme + Primrose root extract",
+      "dose": "5 mL TID–QID (adults); 2.5 mL TID (children)",
+      "ind": "Productive cough, bronchitis — mucolytic and secretolytic herbal formula"
+    },
+    {
+      "category": "Herbal Anticough Preparations",
+      "trade": "Bronchicum® Elixir",
+      "sci": "Thyme fluid extract (Thymus vulgaris)",
+      "dose": "1 tsp (5 mL) TID–QID (adults); ½ tsp TID (children 6–12 yrs)",
+      "ind": "Cough with difficult expectoration, bronchitis, URTI — traditional herbal expectorant"
+    },
+    {
+      "category": "Herbal Anticough Preparations",
+      "trade": "Balsam® Syrup",
+      "sci": "Pine bud + Tolu balsam + Wild cherry bark",
+      "dose": "10 mL TID–QID",
+      "ind": "Cough, sore throat, bronchial irritation — demulcent and mild antitussive; soothing for dry cough"
+    },
+    {
+      "category": "Herbal Anticough Preparations",
+      "trade": "Herba Cough®",
+      "sci": "Plantain leaf + Ivy + Thyme extract",
+      "dose": "5–10 mL TID",
+      "ind": "Dry and productive cough, bronchitis — herbal secretolytic and anti-inflammatory"
+    },
+    {
+      "category": "Herbal Anticough Preparations",
+      "trade": "Broncho® Syrup",
+      "sci": "Ivy leaf extract + Vitamin C",
+      "dose": "5 mL TID (adults); 2.5 mL TID (children)",
+      "ind": "Cough with mucus, immune support during URTI — mucolytic + antioxidant"
+    },
+    {
+      "category": "Herbal Anticough Preparations",
+      "trade": "Broncare®",
+      "sci": "Thyme + Ivy + Anise extract",
+      "dose": "10 mL TID",
+      "ind": "Bronchial congestion, cough, URTI — herbal expectorant with carminative effect"
+    },
+    {
+      "category": "Herbal Anticough Preparations",
+      "trade": "Cough Aid® Syrup",
+      "sci": "Marshmallow root + Licorice + Ivy extract",
+      "dose": "10 mL TID–QID",
+      "ind": "Dry irritating cough, throat irritation — demulcent and soothing herbal formula"
+    },
+    {
+      "category": "Herbal Anticough Preparations",
+      "trade": "Guava® Syrup",
+      "sci": "Psidium guajava leaf extract",
+      "dose": "5–10 mL TID",
+      "ind": "Cough, diarrhoea (traditional use), antimicrobial — traditional Egyptian herbal remedy; mild astringent"
+    },
+    {
+      "category": "Antihypertensives — ARB/ACEi",
+      "trade": "Erastapex®",
+      "sci": "Irbesartan 150/300 mg + Hydrochlorothiazide 12.5/25 mg",
+      "dose": "1 tab OD (start 150/12.5; titrate to 300/25 if needed)",
+      "ind": "Hypertension (uncontrolled on monotherapy), cardiovascular risk reduction — ARB + thiazide; monitor K⁺, creatinine"
+    },
+    {
+      "category": "Antihypertensives — ARB/ACEi",
+      "trade": "Candalkan®",
+      "sci": "Candesartan cilexetil 8/16/32 mg",
+      "dose": "8–16 mg OD (max 32 mg); may add HCTZ if needed",
+      "ind": "Hypertension, heart failure (NYHA II–IV), post-MI LV dysfunction — ARB; avoid in pregnancy, bilateral renal artery stenosis"
+    },
+    {
+      "category": "Antihypertensives — Beta-blockers",
+      "trade": "Selokenzoc®",
+      "sci": "Metoprolol succinate 50/100 mg (extended-release)",
+      "dose": "50–100 mg OD (may increase to 200 mg); swallow whole, do not crush",
+      "ind": "Hypertension, angina, heart failure, post-MI — cardioselective beta-1 blocker; avoid in severe bradycardia, decompensated HF"
+    },
+    {
+      "category": "Antihypertensives — CCB",
+      "trade": "Norvasc®",
+      "sci": "Amlodipine besylate 5 mg / 10 mg",
+      "dose": "5 mg OD (elderly/hepatic impairment); may increase to 10 mg OD",
+      "ind": "Hypertension, chronic stable angina, vasospastic angina — dihydropyridine CCB; peripheral oedema common, avoid grapefruit juice"
+    },
+    {
+      "category": "Antihypertensives — Diuretics",
+      "trade": "Torseretic®",
+      "sci": "Torsemide 10 mg + Spironolactone 25 mg",
+      "dose": "1 tab OD (morning); monitor electrolytes",
+      "ind": "Hypertension, oedema, heart failure, resistant ascites — loop diuretic + potassium-sparing; monitor K⁺, Na⁺, renal function"
+    },
+    {
+      "category": "Anti-hyperlipidemics — Statins",
+      "trade": "Lipocomb®",
+      "sci": "Atorvastatin 10/20 mg + Ezetimibe 10 mg",
+      "dose": "1 tab OD (evening preferred); may start 10/10 and titrate",
+      "ind": "Mixed hyperlipidaemia, familial hypercholesterolaemia, CVD risk reduction — statin + cholesterol absorption inhibitor; monitor LFTs, CK"
+    },
+    {
+      "category": "Anti-hyperlipidemics — Statins",
+      "trade": "Ator® / Atorstat® / Lipomax® / Liptor®",
+      "sci": "Atorvastatin calcium 10/20/40/80 mg",
+      "dose": "10–80 mg OD (evening); start low, titrate q4wks based on LDL goal",
+      "ind": "Primary/secondary CVD prevention, hypercholesterolaemia, dyslipidaemia — HMG-CoA reductase inhibitor; avoid in pregnancy, active liver disease; grapefruit interaction"
+    },
+    {
+      "category": "Anti-hyperlipidemics — Statins",
+      "trade": "Simvastat® / Zocor®",
+      "sci": "Simvastatin 10/20/40 mg",
+      "dose": "10–40 mg OD (evening); max 40 mg if interacting drugs present",
+      "ind": "Hypercholesterolaemia, CVD risk reduction — statin; higher myopathy risk vs atorvastatin at high doses; avoid with strong CYP3A4 inhibitors"
+    },
+    {
+      "category": "Anti-hyperlipidemics — Bile Acid Sequestrants",
+      "trade": "Questran®",
+      "sci": "Cholestyramine resin 4 g/sachet",
+      "dose": "1 sachet BID–TID (mix in water/juice; take with meals)",
+      "ind": "Hypercholesterolaemia (adjunct), pruritus in cholestasis, bile acid diarrhoea — non-absorbed resin; separate other meds by 4h (binding interaction)"
+    },
+    {
+      "category": "Anti-hyperlipidemics — Fibrates",
+      "trade": "Lipanthyl®",
+      "sci": "Fenofibrate 145 mg / 200 mg (micronized)",
+      "dose": "145–200 mg OD with main meal",
+      "ind": "Hypertriglyceridaemia, mixed dyslipidaemia, low HDL — PPAR-α agonist; monitor LFTs, creatinine, CK; avoid with severe renal/hepatic impairment"
+    },
+    {
+      "category": "Hemostatics — Antifibrinolytics",
+      "trade": "Kapron® Amp / Cyclokapron®",
+      "sci": "Tranexamic acid 500 mg/5 mL ampoule or 500 mg tab",
+      "dose": "1 g IV/PO TID (acute bleeding); 1–1.5 g PO TID (menorrhagia, dental extraction prophylaxis)",
+      "ind": "Acute hemorrhage, menorrhagia, trauma, post-op bleeding, hereditary angioedema — antifibrinolytic; avoid in active thrombosis, renal impairment (dose adjust)"
+    },
+    {
+      "category": "Hemostatics — Capillary Stabilizers",
+      "trade": "Dicynone®",
+      "sci": "Etamsylate 250 mg / 500 mg",
+      "dose": "500 mg TID–QID PO; 250–500 mg IV/IM stat in acute bleeding",
+      "ind": "Capillary bleeding, menorrhagia, post-partum hemorrhage, dental extraction — enhances platelet adhesion; minimal thrombotic risk"
+    },
+    {
+      "category": "Hemostatics — Topical/Systemic",
+      "trade": "Hemostat® / Cyclona®",
+      "sci": "Tranexamic acid / topical hemostatic complex",
+      "dose": "As directed (topical: apply to bleeding site; systemic: see tranexamic dosing)",
+      "ind": "Local bleeding control (dental, epistaxis, surgical), adjunct to systemic therapy — use per product formulation"
+    },
+    {
+      "category": "Hemostatics — Vitamin K",
+      "trade": "Konakion® / Haemokion®",
+      "sci": "Phytomenadione (Vitamin K1) 10 mg/1 mL ampoule or 2 mg tab",
+      "dose": "10 mg IV/IM/SC slow (warfarin reversal); 2–5 mg PO for deficiency; neonatal: 1 mg IM at birth",
+      "ind": "Warfarin reversal, vitamin K deficiency bleeding, neonatal hemorrhage prophylaxis — fat-soluble vitamin; IV: risk of anaphylactoid reactions (give slow, monitor)"
+    },
+    {
+      "category": "Vascular Insufficiency — Venotonics",
+      "trade": "Daflon®",
+      "sci": "Micronized purified flavonoid fraction (Diosmin 90% + Hesperidin 10%) 500 mg",
+      "dose": "1 tab BID (acute hemorrhoids: 3 tabs BID × 4 days, then 2 tabs BID × 3 days); chronic: 1 tab BID",
+      "ind": "Chronic venous insufficiency (leg pain, oedema, heaviness), hemorrhoidal disease, post-phlebitic syndrome — venotonic, lymphatic drainage enhancer; take with meals"
+    },
+    {
+      "category": "Vascular Insufficiency — Capillary Stabilizers",
+      "trade": "Ruta C®",
+      "sci": "Rutoside (Rutin) 50 mg + Ascorbic acid (Vitamin C) 250 mg",
+      "dose": "1–2 caps TID",
+      "ind": "Capillary fragility, venous insufficiency, easy bruising, hemorrhoids — flavonoid + vitamin C synergy; antioxidant and venotonic effects"
+    },
+    {
+      "category": "Anti-edema — Proteolytic Enzymes",
+      "trade": "Maxilase® Syrup / Megalase®",
+      "sci": "Alpha-amylase (fungal) 15,000 IU/5 mL or proteolytic enzyme complex",
+      "dose": "10–15 mL TID (adults); 5 mL TID (children) — dilute in water, take before meals",
+      "ind": "Post-traumatic oedema, post-surgical swelling, sinusitis, bronchitis — mucolytic and anti-inflammatory enzyme; avoid in pancreatic disease"
+    },
+    {
+      "category": "Anti-edema — Proteolytic Enzymes",
+      "trade": "Alphintern® / Alphinterin®",
+      "sci": "Trypsin + Chymotrypsin (bovine pancreatic enzymes)",
+      "dose": "1 tab TID before meals (swallow whole, do not crush)",
+      "ind": "Inflammation, oedema, post-operative swelling, sports injuries, sinusitis — proteolytic anti-inflammatory; avoid in bleeding disorders, with anticoagulants"
+    },
+    {
+      "category": "Anti-edema — Enzyme Combinations",
+      "trade": "Ambezim®",
+      "sci": "Trypsin + Bromelain + Rutoside trihydrate",
+      "dose": "1–2 tabs TID before meals",
+      "ind": "Post-traumatic oedema, post-surgical inflammation, sinusitis, sports injuries — multi-enzyme + flavonoid synergy; enhanced anti-oedema effect"
+    }
+  ]
+}

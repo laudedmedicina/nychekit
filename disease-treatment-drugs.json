@@ -1,0 +1,4696 @@
+{
+  "archivedAt": "2026-07-24",
+  "note": "Disease treatment-drug rows, removed from the Drugs overlay search (now EDA-registry-only). Still present in content.json / DB under each disease.sections[].drugs and on the disease pages. To resurface in the overlay, re-add window.__diseaseDrugs to filterTradrugs in app.js.",
+  "count": 521,
+  "drugs": [
+    {
+      "disease": "Oral Thrush",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Miconazole Gel",
+      "drugClass": "First-line (7 days)",
+      "dose": "2.5% gel: apply 1 mL QID after meals. Avoid eating/drinking 1h after.",
+      "note": ""
+    },
+    {
+      "disease": "Oral Thrush",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Fluconazole",
+      "drugClass": "Oral (Severe/Refractory)",
+      "dose": "50–100 mg OD × 7–14 days. Check drug interactions.",
+      "note": ""
+    },
+    {
+      "disease": "Heart Failure",
+      "category": "adult",
+      "section": "First-Line Drugs — HFrEF",
+      "name": "Sacubitril / Valsartan",
+      "drugClass": "ARNI — Cornerstone therapy",
+      "dose": "Start: 24/26 mg BID → target 97/103 mg BID. Replace ACEi/ARB.",
+      "note": "Reduces mortality by 20% vs enalapril (PARADIGM-HF). Washout 36h from ACEi before starting."
+    },
+    {
+      "disease": "Heart Failure",
+      "category": "adult",
+      "section": "First-Line Drugs — HFrEF",
+      "name": "Carvedilol / Metoprolol succinate",
+      "drugClass": "Beta-blocker",
+      "dose": "Carvedilol: 3.125 mg BID → 25–50 mg BID. Start only when euvolemic.",
+      "note": "Never initiate in acute decompensation. Titrate slowly over weeks."
+    },
+    {
+      "disease": "Heart Failure",
+      "category": "adult",
+      "section": "First-Line Drugs — HFrEF",
+      "name": "Empagliflozin / Dapagliflozin",
+      "drugClass": "SGLT2 Inhibitor — \"Fourth Pillar\"",
+      "dose": "Empagliflozin 10 mg OD. Benefit regardless of DM status.",
+      "note": "Reduces HF hospitalization and CV death (EMPEROR-Reduced)."
+    },
+    {
+      "disease": "Heart Failure",
+      "category": "adult",
+      "section": "First-Line Drugs — HFrEF",
+      "name": "Spironolactone / Eplerenone",
+      "drugClass": "MRA",
+      "dose": "Spironolactone 25 mg OD. Monitor K⁺ and creatinine closely.",
+      "note": "Avoid if K⁺ > 5.0 or eGFR < 30. Eplerenone preferred post-MI."
+    },
+    {
+      "disease": "Atrial Fibrillation",
+      "category": "adult",
+      "section": "Pharmacotherapy",
+      "name": "Apixaban",
+      "drugClass": "DOAC — Anticoagulation (preferred)",
+      "dose": "5 mg BID (2.5 mg BID if ≥ 2 of: age ≥ 80, weight ≤ 60 kg, Cr ≥ 1.5)",
+      "note": "ARISTOTLE: Superior to warfarin in stroke prevention and major bleeding."
+    },
+    {
+      "disease": "Atrial Fibrillation",
+      "category": "adult",
+      "section": "Pharmacotherapy",
+      "name": "Bisoprolol / Metoprolol",
+      "drugClass": "Beta-blocker — Rate control",
+      "dose": "Bisoprolol 2.5–10 mg OD. Target HR < 80 bpm at rest.",
+      "note": ""
+    },
+    {
+      "disease": "Atrial Fibrillation",
+      "category": "adult",
+      "section": "Pharmacotherapy",
+      "name": "Amiodarone",
+      "drugClass": "Class III — Rhythm control",
+      "dose": "Loading: 200 mg TID × 4 wks → 200 mg OD maintenance",
+      "note": "Most effective antiarrhythmic but significant toxicity. Regular monitoring essential."
+    },
+    {
+      "disease": "Acute Coronary Syndrome",
+      "category": "adult",
+      "section": "Dual Antiplatelet + Therapy",
+      "name": "Aspirin + Ticagrelor",
+      "drugClass": "DAPT — Standard of care",
+      "dose": "Aspirin 300 mg load → 75–100 mg OD. Ticagrelor 180 mg load → 90 mg BID",
+      "note": "Continue DAPT for 12 months post-ACS."
+    },
+    {
+      "disease": "Acute Coronary Syndrome",
+      "category": "adult",
+      "section": "Dual Antiplatelet + Therapy",
+      "name": "Enoxaparin / UFH",
+      "drugClass": "Anticoagulation — Acute phase",
+      "dose": "Enoxaparin 1 mg/kg SC BID (adjust for eGFR). UFH if PCI imminent.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Coronary Syndrome",
+      "category": "adult",
+      "section": "Dual Antiplatelet + Therapy",
+      "name": "High-intensity Statin",
+      "drugClass": "HMG-CoA Reductase Inhibitor",
+      "dose": "Atorvastatin 80 mg OD or Rosuvastatin 40 mg OD. Start within 24h.",
+      "note": "Target LDL < 1.4 mmol/L. Add ezetimibe if not at goal."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 1 — Initiate Single-Pill Combination (ESC/ESH 2024)",
+      "name": "Coveram® / Viacoram®",
+      "drugClass": "ACEi + CCB — Preferred SPC (Servier, widely available in Egypt)",
+      "dose": "Perindopril 4/8 mg + Amlodipine 5/10 mg — start 4/5 mg OD AM → titrate to 8/10 mg. Viacoram® is the lower-dose initiator (3.5/2.5 mg).",
+      "note": "ASCOT-BPLA: 24% ↓ CV mortality vs atenolol/HCTZ. Best tolerated combo. Avoid in pregnancy."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 1 — Initiate Single-Pill Combination (ESC/ESH 2024)",
+      "name": "Co-Diovan® / Exforge®",
+      "drugClass": "ARB ± CCB / Thiazide (Novartis)",
+      "dose": "Co-Diovan® = Valsartan 80/160/320 + HCTZ 12.5/25 mg OD. Exforge® = Valsartan 160 + Amlodipine 5/10 mg OD. Exforge HCT® = triple (Valsartan + Amlodipine + HCTZ).",
+      "note": "Use ARB if ACEi-induced cough. Same efficacy, no cough, lower angioedema risk."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 1 — Initiate Single-Pill Combination (ESC/ESH 2024)",
+      "name": "Sevikar® / Sevikar HCT®",
+      "drugClass": "ARB + CCB ± Thiazide (Daiichi-Sankyo — newer, very popular in Egypt)",
+      "dose": "Olmesartan 20/40 mg + Amlodipine 5/10 mg OD. Sevikar HCT® adds HCTZ 12.5/25 mg for triple SPC.",
+      "note": "Olmesartan = strongest BP reduction among ARBs (head-to-head trials). Avoid in chronic diarrhoea (sprue-like enteropathy — rare)."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 1 — Initiate Single-Pill Combination (ESC/ESH 2024)",
+      "name": "Twynsta®",
+      "drugClass": "ARB + CCB (Boehringer Ingelheim)",
+      "dose": "Telmisartan 40/80 mg + Amlodipine 5/10 mg OD.",
+      "note": "Telmisartan = longest half-life (24 h), best for missed-dose forgiveness & early-morning BP surge."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 1 — Initiate Single-Pill Combination (ESC/ESH 2024)",
+      "name": "Cosyrel®",
+      "drugClass": "Beta-blocker + ACEi (Servier)",
+      "dose": "Bisoprolol 5/10 mg + Perindopril 5/10 mg OD.",
+      "note": "First-line if compelling indication for β-blocker: post-MI, HFrEF, angina, AF rate control, young hyperadrenergic patient."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 1 — Initiate Single-Pill Combination (ESC/ESH 2024)",
+      "name": "Erastapex Plus® / Erastapex Trio®",
+      "drugClass": "ARB + HCTZ ± Amlodipine (locally manufactured — affordable)",
+      "dose": "Olmesartan 20/40 + HCTZ 12.5/25 (Plus) or + Amlodipine 5/10 (Trio) OD.",
+      "note": "Egyptian-made, well-priced, increasingly prescribed by Egyptian cardiologists for cost-conscious patients."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 2 — Triple Single-Pill Combination",
+      "name": "Triplixam®",
+      "drugClass": "ACEi + CCB + Thiazide-like (Servier — gold-standard triple in Egypt)",
+      "dose": "Perindopril/Indapamide/Amlodipine — available as 5/1.25/5, 5/1.25/10, 10/2.5/5, 10/2.5/10 mg OD AM.",
+      "note": "Single-pill triple → adherence +50%. Use Indapamide (not HCTZ) — better CV outcomes (HYVET, ADVANCE)."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 2 — Triple Single-Pill Combination",
+      "name": "Sevikar HCT®",
+      "drugClass": "ARB + CCB + Thiazide",
+      "dose": "Olmesartan 40 + Amlodipine 5/10 + HCTZ 12.5/25 mg OD.",
+      "note": "TRINITY trial: 21/14 mmHg ↓ vs duals. Strong choice when ACEi cough intolerable."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 2 — Triple Single-Pill Combination",
+      "name": "Co-Tareg® + Norvasc® combo",
+      "drugClass": "Free triple if SPC unavailable",
+      "dose": "Valsartan/HCTZ (Co-Tareg® 160/12.5–25) + Amlodipine (Norvasc® 5–10) OD.",
+      "note": "Acceptable but inferior adherence vs single-pill triple."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 3 — Resistant Hypertension",
+      "name": "Aldactone® (Spironolactone)",
+      "drugClass": "MRA — 4th-line agent of choice (PATHWAY-2)",
+      "dose": "25 mg OD → 50 mg OD after 4 weeks if needed. Monitor K⁺ & creatinine at 1, 4, 8 weeks.",
+      "note": "PATHWAY-2: superior to bisoprolol & doxazosin. Hold if K⁺ > 5.0 or eGFR < 30. Side-effect: gynaecomastia (~10%) → switch to Eplerenone (Inspra®) 50 mg OD–BID."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 3 — Resistant Hypertension",
+      "name": "Nebilet® (Nebivolol)",
+      "drugClass": "3rd-generation β-blocker with NO release",
+      "dose": "5 mg OD (max 10 mg). Best metabolic profile among β-blockers.",
+      "note": "If MRA contraindicated or hyperadrenergic features. Preserves erectile function vs other β-blockers."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 3 — Resistant Hypertension",
+      "name": "Cardura® XL (Doxazosin)",
+      "drugClass": "α₁-blocker — Add-on if BPH coexists",
+      "dose": "4 mg OD GITS → 8 mg OD. Take at bedtime first dose (postural hypotension).",
+      "note": "Avoid as monotherapy (ALLHAT — ↑ HF). Useful in elderly males with BPH (dual benefit)."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Step 3 — Resistant Hypertension",
+      "name": "Adelphane® / Aldomet® (Methyldopa)",
+      "drugClass": "Central α₂-agonist — rarely used, except pregnancy",
+      "dose": "Methyldopa 250 mg BID-TID → max 3 g/day. Clonidine 0.1 mg BID (taper to avoid rebound).",
+      "note": "Reserve for pregnancy or true refractory cases. Sedation, dry mouth, rebound HTN if stopped abruptly."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Hypertensive Urgency vs Emergency",
+      "name": "Captopril 25 mg PO",
+      "drugClass": "Urgency — onset 15–30 min",
+      "dose": "25 mg PO, may repeat after 1–2 h. Or restart/intensify chronic regimen.",
+      "note": ""
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Hypertensive Urgency vs Emergency",
+      "name": "Amlodipine 5–10 mg PO",
+      "drugClass": "Urgency — gradual onset",
+      "dose": "Norvasc® 5–10 mg OD; useful when starting long-term therapy.",
+      "note": ""
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Hypertensive Urgency vs Emergency",
+      "name": "Trandate® (Labetalol) IV",
+      "drugClass": "α + β-blocker — first-line for most emergencies",
+      "dose": "20 mg IV over 2 min → 20–80 mg q10 min (max 300 mg) OR infusion 0.5–2 mg/min.",
+      "note": "Drug of choice in eclampsia, dissection, stroke. Avoid in asthma, acute HF, bradycardia, cocaine-induced HTN."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Hypertensive Urgency vs Emergency",
+      "name": "Nicardipine IV",
+      "drugClass": "Dihydropyridine CCB",
+      "dose": "Start 5 mg/h IV, titrate by 2.5 mg/h q5–15 min (max 15 mg/h).",
+      "note": "Preferred in ischaemic stroke, post-op HTN. Easy titration, no tachyphylaxis."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Hypertensive Urgency vs Emergency",
+      "name": "Nipride® (Sodium Nitroprusside) IV",
+      "drugClass": "Direct vasodilator — fastest onset",
+      "dose": "0.25–10 µg/kg/min IV infusion. Light-protect line.",
+      "note": "Best in aortic dissection (combine with β-blocker first to ↓ shear stress). Risk of cyanide/thiocyanate toxicity if > 24 h or renal failure."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Hypertensive Urgency vs Emergency",
+      "name": "Tridil® (Nitroglycerin) IV",
+      "drugClass": "Venodilator — preferred in ACS / acute LV failure",
+      "dose": "5–10 µg/min, titrate up by 5 µg/min q5 min (max 200 µg/min).",
+      "note": "Drug of choice when HTN + pulmonary oedema or myocardial ischaemia coexist."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Hypertensive Urgency vs Emergency",
+      "name": "Esmolol IV",
+      "drugClass": "Ultra-short-acting β1-blocker",
+      "dose": "Load 500 µg/kg over 1 min → 50–300 µg/kg/min infusion.",
+      "note": "First-line in aortic dissection (combine before vasodilator). Half-life 9 min — easy to stop if bradycardia."
+    },
+    {
+      "disease": "Hypertension",
+      "category": "adult",
+      "section": "Hypertensive Urgency vs Emergency",
+      "name": "Phentolamine IV",
+      "drugClass": "Non-selective α-blocker",
+      "dose": "5–15 mg IV bolus, repeat q5–10 min.",
+      "note": "Pheochromocytoma crisis, cocaine/amphetamine-induced HTN, MAOI tyramine reaction. NEVER use β-blocker alone in pheo (unopposed α → BP surge)."
+    },
+    {
+      "disease": "Iron Deficiency Anemia",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Ferrous Sulfate",
+      "drugClass": "Oral iron",
+      "dose": "200 mg TID (65mg elemental/tab). Take with Vitamin C. Avoid tea/coffee/calcium × 2h.",
+      "note": ""
+    },
+    {
+      "disease": "Iron Deficiency Anemia",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "IV Iron",
+      "drugClass": "Intolerance / malabsorption / severe",
+      "dose": "Ferric carboxymaltose 750–1000 mg IV. Rapid repletion, bypasses GI side effects.",
+      "note": ""
+    },
+    {
+      "disease": "Hypertriglyceridemia",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Fibrates",
+      "drugClass": "Most effective for TG",
+      "dose": "Fenofibrate 145 mg OD. Lowers TG by 30–50%.",
+      "note": ""
+    },
+    {
+      "disease": "Hypertriglyceridemia",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Prescription Omega-3",
+      "drugClass": "Adjunct",
+      "dose": "Icosapent ethyl 2 g BID. Proven CV benefit in high-risk patients (REDUCE-IT).",
+      "note": ""
+    },
+    {
+      "disease": "Hypercholesterolemia (High LDL)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "High-Intensity Statin",
+      "drugClass": "First-line",
+      "dose": "Atorvastatin 40–80 mg OD or Rosuvastatin 20–40 mg OD. Check LFTs at baseline & 3 months.",
+      "note": ""
+    },
+    {
+      "disease": "Hypercholesterolemia (High LDL)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Ezetimibe",
+      "drugClass": "Add-on if goal not met",
+      "dose": "10 mg OD. Lowers LDL further 15–20%.",
+      "note": ""
+    },
+    {
+      "disease": "Tension Headache",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Simple Analgesics",
+      "drugClass": "Acute",
+      "dose": "Paracetamol 1g or Ibuprofen 400mg at onset. Limit to < 15 days/month.",
+      "note": ""
+    },
+    {
+      "disease": "Tension Headache",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Amitriptyline",
+      "drugClass": "Prophylaxis (Frequent TTH)",
+      "dose": "10–25 mg nocte. First-line preventive.",
+      "note": ""
+    },
+    {
+      "disease": "Migraine",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "NSAID + Antiemetic",
+      "drugClass": "Mild-moderate",
+      "dose": "Ibuprofen 600mg + Metoclopramide 10mg at onset.",
+      "note": ""
+    },
+    {
+      "disease": "Migraine",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Triptans",
+      "drugClass": "Moderate-severe",
+      "dose": "Sumatriptan 50mg PO or Rizatriptan 10mg. Contraindicated in CAD.",
+      "note": ""
+    },
+    {
+      "disease": "Migraine Prophylaxis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Propranolol",
+      "drugClass": "First-line",
+      "dose": "40–80 mg BID. Avoid in asthma.",
+      "note": ""
+    },
+    {
+      "disease": "Migraine Prophylaxis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Topiramate / Amitriptyline",
+      "drugClass": "Alternatives",
+      "dose": "Topiramate 25→50mg BID (teratogenic). Amitriptyline 10mg nocte.",
+      "note": ""
+    },
+    {
+      "disease": "Asthma",
+      "category": "adult",
+      "section": "Step Therapy (GINA 2024)",
+      "name": "Budesonide/Formoterol",
+      "drugClass": "ICS/LABA — MART regimen (preferred)",
+      "dose": "100/6 µg as reliever AND maintenance (SMART therapy).",
+      "note": "GINA recommends ICS-formoterol over SABA alone for all severity levels."
+    },
+    {
+      "disease": "Asthma",
+      "category": "adult",
+      "section": "Step Therapy (GINA 2024)",
+      "name": "Dupilumab / Mepolizumab",
+      "drugClass": "Biologic — Severe eosinophilic asthma",
+      "dose": "Dupilumab 200–300 mg SC q2wks. Mepolizumab 100 mg SC monthly.",
+      "note": "Consider when blood eos ≥ 300/µL or FeNO ≥ 25 ppb with uncontrolled severe asthma."
+    },
+    {
+      "disease": "COPD",
+      "category": "adult",
+      "section": "Pharmacotherapy (GOLD 2024)",
+      "name": "Tiotropium (Spiriva)",
+      "drugClass": "LAMA — Cornerstone therapy",
+      "dose": "18 µg OD via HandiHaler or 2.5 µg via Respimat.",
+      "note": ""
+    },
+    {
+      "disease": "COPD",
+      "category": "adult",
+      "section": "Pharmacotherapy (GOLD 2024)",
+      "name": "FF/UMEC/VI (Trelegy Ellipta)",
+      "drugClass": "ICS/LAMA/LABA — Triple therapy",
+      "dose": "100/62.5/25 µg OD. For frequent exacerbators with blood eos ≥ 300/µL.",
+      "note": "IMPACT trial: significant reduction in exacerbations vs dual therapy."
+    },
+    {
+      "disease": "Community-Acquired Pneumonia",
+      "category": "adult",
+      "section": "Antibiotic Therapy",
+      "name": "Amoxicillin + Clarithromycin",
+      "drugClass": "Mild-moderate CAP",
+      "dose": "Amoxicillin 1 g TID + Clarithromycin 500 mg BID × 5–7 days PO",
+      "note": ""
+    },
+    {
+      "disease": "Community-Acquired Pneumonia",
+      "category": "adult",
+      "section": "Antibiotic Therapy",
+      "name": "Pip-Tazo + Azithromycin",
+      "drugClass": "Severe CAP / ICU",
+      "dose": "Pip-Tazo 4.5 g IV TDS + Azithromycin 500 mg IV OD.",
+      "note": ""
+    },
+    {
+      "disease": "Viral URTI",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Analgesia + Decongestants",
+      "drugClass": "Symptomatic",
+      "dose": "Paracetamol/Ibuprofen PRN. Xylometazoline nasal spray (max 5–7 days).",
+      "note": ""
+    },
+    {
+      "disease": "Viral URTI",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Honey / Fluids",
+      "drugClass": "Evidence-based cough relief",
+      "dose": "1–2 tsp honey (adults/kids >1yr). Rest + hydration.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Pharyngitis / Tonsillitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Penicillin V",
+      "drugClass": "First-line if GAS+ (10 days)",
+      "dose": "500 mg QID × 10 days. Prevents rheumatic fever.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Pharyngitis / Tonsillitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Azithromycin",
+      "drugClass": "Penicillin allergy",
+      "dose": "500 mg OD × 3 days.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Sinusitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Intranasal Steroids",
+      "drugClass": "All cases (14 days)",
+      "dose": "Fluticasone/Mometasone 2 sprays/nostril OD.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Sinusitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Amoxicillin",
+      "drugClass": "Bacterial (5–7 days)",
+      "dose": "500 mg TID. Co-amoxiclav if severe/recurrent.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Bronchitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Supportive Care",
+      "drugClass": "Mainstay",
+      "dose": "Paracetamol, honey, fluids. Salbutamol inhaler if wheezing.",
+      "note": ""
+    },
+    {
+      "disease": "Type 2 Diabetes",
+      "category": "adult",
+      "section": "Evidence-Based Pharmacotherapy",
+      "name": "Metformin",
+      "drugClass": "Biguanide — Foundation therapy",
+      "dose": "500 mg OD → target 1000 mg BID. Hold if eGFR < 30.",
+      "note": ""
+    },
+    {
+      "disease": "Type 2 Diabetes",
+      "category": "adult",
+      "section": "Evidence-Based Pharmacotherapy",
+      "name": "Semaglutide (Ozempic)",
+      "drugClass": "GLP-1 RA — Preferred add-on",
+      "dose": "0.25 mg SC weekly → 0.5 mg → 1 mg. Oral: 3 mg OD escalate monthly.",
+      "note": "SUSTAIN-6: 26% ↓ MACE. First-line with ASCVD."
+    },
+    {
+      "disease": "Type 2 Diabetes",
+      "category": "adult",
+      "section": "Evidence-Based Pharmacotherapy",
+      "name": "Empagliflozin (Jardiance)",
+      "drugClass": "SGLT2 Inhibitor",
+      "dose": "10–25 mg OD before first meal. Avoid if eGFR < 20.",
+      "note": "EMPA-REG: 38% ↓ CV death. Preferred in HFrEF and CKD."
+    },
+    {
+      "disease": "Hypothyroidism",
+      "category": "adult",
+      "section": "Pharmacotherapy",
+      "name": "Levothyroxine (T4)",
+      "drugClass": "Thyroid hormone — First-line",
+      "dose": "1.6 µg/kg/day. Start low (25–50 µg) in elderly/CAD. Increase by 25 µg every 4–6 wks.",
+      "note": "Take fasting, 30–60 min before breakfast. Avoid concurrent iron, calcium, PPIs."
+    },
+    {
+      "disease": "Irritable Bowel Syndrome",
+      "category": "adult",
+      "section": "Stepwise Management",
+      "name": "Dietary Modification",
+      "drugClass": "First-line — Low FODMAP diet",
+      "dose": "2–6 week elimination phase → structured reintroduction. Work with dietitian. 50–75% respond with symptom improvement.",
+      "note": "Not a lifelong diet. Reintroduce tolerated FODMAPs to maximise dietary variety."
+    },
+    {
+      "disease": "Irritable Bowel Syndrome",
+      "category": "adult",
+      "section": "Stepwise Management",
+      "name": "Peppermint Oil (IBGard®)",
+      "drugClass": "Antispasmodic — IBS pain/bloating",
+      "dose": "180–225 mg enteric-coated capsule TID before meals.",
+      "note": "Meta-analysis: NNT = 3 for global symptom improvement. Avoid in GERD (may worsen reflux)."
+    },
+    {
+      "disease": "Irritable Bowel Syndrome",
+      "category": "adult",
+      "section": "Stepwise Management",
+      "name": "Linaclotide / Lubiprostone",
+      "drugClass": "Guanylate cyclase-C agonist — IBS-C",
+      "dose": "Linaclotide 290 µg OD fasting. Lubiprostone 8 µg BID with food.",
+      "note": "Increase spontaneous bowel movements, reduce pain. Diarrhoea is common side effect."
+    },
+    {
+      "disease": "Irritable Bowel Syndrome",
+      "category": "adult",
+      "section": "Stepwise Management",
+      "name": "Rifaximin",
+      "drugClass": "Non-absorbable antibiotic — IBS-D",
+      "dose": "550 mg TID × 14 days. May repeat × 2 courses if relapse.",
+      "note": "TARGET trials: significant improvement in bloating and global symptoms. Minimal systemic absorption."
+    },
+    {
+      "disease": "Irritable Bowel Syndrome",
+      "category": "adult",
+      "section": "Stepwise Management",
+      "name": "Low-dose Amitriptyline",
+      "drugClass": "Neuromodulator — Visceral hypersensitivity",
+      "dose": "10–25 mg at bedtime. Titrate slowly over 2–4 weeks.",
+      "note": "Start low to avoid anticholinergic side effects. Benefit may take 4–6 weeks. Avoid in cardiac conduction disease."
+    },
+    {
+      "disease": "Inflammatory Bowel Disease",
+      "category": "adult",
+      "section": "Treatment Strategy — Treat-to-Target",
+      "name": "Mesalazine / Sulfasalazine",
+      "drugClass": "5-ASA — Mild-moderate UC induction/maintenance",
+      "dose": "Mesalazine 2.4–4.8 g/day PO. Rectal formulations for distal disease.",
+      "note": "Not effective for Crohn's. Monitor renal function annually (interstitial nephritis risk)."
+    },
+    {
+      "disease": "Inflammatory Bowel Disease",
+      "category": "adult",
+      "section": "Treatment Strategy — Treat-to-Target",
+      "name": "Budesonide MMX",
+      "drugClass": "Topical steroid — Mild-moderate Crohn's/UC",
+      "dose": "9 mg OD × 8 weeks. Minimal systemic absorption vs prednisolone.",
+      "note": "For ileocecal Crohn's or left-sided UC. Not for severe disease."
+    },
+    {
+      "disease": "Inflammatory Bowel Disease",
+      "category": "adult",
+      "section": "Treatment Strategy — Treat-to-Target",
+      "name": "Anti-TNF (Infliximab / Adalimumab)",
+      "drugClass": "Biologic — Moderate-severe IBD",
+      "dose": "Infliximab: 5 mg/kg IV at 0, 2, 6 wks → q8wks. Adalimumab: 160/80/40 mg SC loading → 40 mg q2wks.",
+      "note": "Screen for TB/hepatitis B before initiation. Therapeutic drug monitoring (trough levels) guides dose optimisation."
+    },
+    {
+      "disease": "Inflammatory Bowel Disease",
+      "category": "adult",
+      "section": "Treatment Strategy — Treat-to-Target",
+      "name": "Vedolizumab / Ustekinumab",
+      "drugClass": "Gut-selective / IL-12/23 inhibitor — Biologic-experienced",
+      "dose": "Vedolizumab: 300 mg IV at 0, 2, 6 wks → q8wks. Ustekinumab: weight-based IV induction → 90 mg SC q8–12wks.",
+      "note": "Lower infection risk than anti-TNF. Vedolizumab preferred in elderly or high infection risk."
+    },
+    {
+      "disease": "Inflammatory Bowel Disease",
+      "category": "adult",
+      "section": "Treatment Strategy — Treat-to-Target",
+      "name": "JAK Inhibitors (Upadacitinib)",
+      "drugClass": "Oral small molecule — Moderate-severe UC",
+      "dose": "45 mg OD × 8 wks induction → 15–30 mg OD maintenance.",
+      "note": "Rapid onset (2 weeks). Monitor lipids, LFTs, CBC. Avoid in high VTE risk."
+    },
+    {
+      "disease": "Constipation",
+      "category": "adult",
+      "section": "Stepwise Laxative Therapy",
+      "name": "Bulk-forming (Psyllium)",
+      "drugClass": "First-line — Functional constipation",
+      "dose": "3.5 g in 250 mL water OD–TID. Increase fluid intake to avoid obstruction.",
+      "note": "Take with adequate water. May cause bloating initially. Avoid in dysphagia or strictures."
+    },
+    {
+      "disease": "Constipation",
+      "category": "adult",
+      "section": "Stepwise Laxative Therapy",
+      "name": "Osmotic (Macrogol / PEG)",
+      "drugClass": "Second-line — Evidence-based efficacy",
+      "dose": "Macrogol 3350: 13.8 g (1 sachet) in 250 mL water OD. Titrate to effect (max 3 sachets/day).",
+      "note": "Superior to lactulose in RCTs. Safe for long-term use. Minimal electrolyte disturbance."
+    },
+    {
+      "disease": "Constipation",
+      "category": "adult",
+      "section": "Stepwise Laxative Therapy",
+      "name": "Stimulant (Bisacodyl / Senna)",
+      "drugClass": "Rescue / Opioid-induced constipation",
+      "dose": "Bisacodyl 5–10 mg PO at bedtime or 10 mg suppository. Senna 15–30 mg at bedtime.",
+      "note": "Use intermittently. Chronic daily use may cause melanosis coli (benign) or cathartic colon (controversial)."
+    },
+    {
+      "disease": "Constipation",
+      "category": "adult",
+      "section": "Stepwise Laxative Therapy",
+      "name": "Prucalopride",
+      "drugClass": "5-HT₄ agonist — Refractory chronic constipation",
+      "dose": "2 mg OD (1 mg if eGFR < 30). Take with/without food.",
+      "note": "Increases spontaneous complete bowel movements. Avoid in severe hepatic impairment. Headache common initially."
+    },
+    {
+      "disease": "Constipation",
+      "category": "adult",
+      "section": "Stepwise Laxative Therapy",
+      "name": "Naloxegol / Naldemedine",
+      "drugClass": "PAMORA — Opioid-induced constipation",
+      "dose": "Naloxegol 25 mg OD fasting. Naldemedine 0.2 mg OD.",
+      "note": "Peripherally-acting μ-opioid receptor antagonists. Do NOT reverse central analgesia. Avoid in bowel obstruction."
+    },
+    {
+      "disease": "Diarrhea",
+      "category": "adult",
+      "section": "Symptomatic & Targeted Therapy",
+      "name": "Oral Rehydration Solution (ORS)",
+      "drugClass": "First-line — All acute diarrhoea",
+      "dose": "WHO-ORS: 1 L clean water + 6 tsp sugar + ½ tsp salt. Sip frequently. Target: urine output > 0.5 mL/kg/hr.",
+      "note": "Prevents/treats dehydration. Superior to sports drinks (correct Na⁺:glucose ratio for optimal absorption)."
+    },
+    {
+      "disease": "Diarrhea",
+      "category": "adult",
+      "section": "Symptomatic & Targeted Therapy",
+      "name": "Loperamide",
+      "drugClass": "Antimotility — Non-infectious / traveller's diarrhoea",
+      "dose": "4 mg initially, then 2 mg after each loose stool (max 16 mg/day).",
+      "note": "AVOID in bloody diarrhoea, fever, or suspected C. difficile (risk of toxic megacolon). Safe in IBS-D."
+    },
+    {
+      "disease": "Diarrhea",
+      "category": "adult",
+      "section": "Symptomatic & Targeted Therapy",
+      "name": "Rifaximin",
+      "drugClass": "Non-absorbable antibiotic — Traveller's diarrhoea / IBS-D",
+      "dose": "200 mg TID × 3 days (traveller's) or 550 mg TID × 14 days (IBS-D).",
+      "note": "Minimal systemic absorption. Effective against ETEC. Not for invasive pathogens (Shigella, Campylobacter)."
+    },
+    {
+      "disease": "Diarrhea",
+      "category": "adult",
+      "section": "Symptomatic & Targeted Therapy",
+      "name": "Bismuth Subsalicylate",
+      "drugClass": "Antimicrobial / antisecretory — Traveller's prophylaxis/treatment",
+      "dose": "524 mg (2 tabs) QID. Can be used prophylactically (2 tabs QID during travel).",
+      "note": "Avoid in aspirin allergy, anticoagulation, children (Reye's risk). May darken tongue/stool (benign)."
+    },
+    {
+      "disease": "Diarrhea",
+      "category": "adult",
+      "section": "Symptomatic & Targeted Therapy",
+      "name": "Budesonide",
+      "drugClass": "Topical steroid — Microscopic colitis",
+      "dose": "9 mg OD × 6–8 weeks, then taper to lowest effective dose.",
+      "note": "First-line for collagenous/lymphocytic colitis. Superior to mesalazine. Monitor for adrenal suppression with long-term use."
+    },
+    {
+      "disease": "Abdominal Distention",
+      "category": "adult",
+      "section": "Management Strategies",
+      "name": "Dietary Modification",
+      "drugClass": "First-line — Low FODMAP / reduce gas-producing foods",
+      "dose": "Eliminate beans, onions, cruciferous vegetables, carbonated drinks, sugar alcohols (sorbitol, xylitol). Reintroduce systematically.",
+      "note": "Food/symptom diary helps identify triggers. Work with dietitian to avoid nutritional deficiencies."
+    },
+    {
+      "disease": "Abdominal Distention",
+      "category": "adult",
+      "section": "Management Strategies",
+      "name": "Simethicone",
+      "drugClass": "Antifoaming agent — Symptomatic relief",
+      "dose": "40–125 mg after meals and at bedtime (max 500 mg/day).",
+      "note": "Breaks up gas bubbles. Safe, minimal absorption. Modest efficacy in RCTs but low risk."
+    },
+    {
+      "disease": "Abdominal Distention",
+      "category": "adult",
+      "section": "Management Strategies",
+      "name": "Rifaximin",
+      "drugClass": "Non-absorbable antibiotic — Suspected SIBO",
+      "dose": "550 mg TID × 14 days. May repeat course if relapse.",
+      "note": "Consider if bloating + diarrhoea + risk factors (PPI use, prior bowel surgery, diabetes). Confirm SIBO with breath test if available."
+    },
+    {
+      "disease": "Abdominal Distention",
+      "category": "adult",
+      "section": "Management Strategies",
+      "name": "Prokinetics (Prucalopride / Domperidone)",
+      "drugClass": "Motility enhancement — Gastroparesis / slow transit",
+      "dose": "Prucalopride 2 mg OD. Domperidone 10 mg TID before meals (cardiac risk: avoid if QT prolongation).",
+      "note": "Use only after excluding mechanical obstruction. Prucalopride preferred for lower GI; domperidone for upper GI symptoms."
+    },
+    {
+      "disease": "Abdominal Distention",
+      "category": "adult",
+      "section": "Management Strategies",
+      "name": "Pelvic Floor Biofeedback",
+      "drugClass": "Non-pharmacologic — Abdominophrenic dyssynergia",
+      "dose": "6–8 sessions with trained therapist. Teaches diaphragmatic breathing + abdominal muscle coordination.",
+      "note": "Highly effective for functional distention with paradoxical muscle activation. Refer to GI motility specialist."
+    },
+    {
+      "disease": "Liver Cirrhosis",
+      "category": "adult",
+      "section": "Pharmacotherapy by Complication",
+      "name": "Spironolactone + Furosemide",
+      "drugClass": "Diuretics — Ascites",
+      "dose": "Spiro 100 mg : Furo 40 mg ratio. Max weight loss: 500 g/day.",
+      "note": "Restrict Na < 90 mmol/day. Stop if Na⁺ < 125 (HRS risk)."
+    },
+    {
+      "disease": "Liver Cirrhosis",
+      "category": "adult",
+      "section": "Pharmacotherapy by Complication",
+      "name": "Rifaximin + Lactulose",
+      "drugClass": "Hepatic encephalopathy prevention",
+      "dose": "Rifaximin 550 mg BID + Lactulose 15–30 mL BID–TID. Target 2–3 soft stools/day.",
+      "note": ""
+    },
+    {
+      "disease": "GERD / Reflux Disease",
+      "category": "adult",
+      "section": "Pharmacotherapy",
+      "name": "Omeprazole / Lansoprazole",
+      "drugClass": "PPI — First-line",
+      "dose": "Omeprazole 20–40 mg OD, 30–60 min before breakfast. 4–8 week course.",
+      "note": "Long-term risks: hypomagnesemia, B12 deficiency, C. diff, fractures."
+    },
+    {
+      "disease": "GERD / Reflux Disease",
+      "category": "adult",
+      "section": "Pharmacotherapy",
+      "name": "Vonoprazan",
+      "drugClass": "P-CAB (Potassium-competitive acid blocker)",
+      "dose": "10–20 mg OD. Faster onset, not affected by CYP2C19 polymorphism.",
+      "note": ""
+    },
+    {
+      "disease": "H. Pylori Eradication",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Bismuth Quadruple Therapy",
+      "drugClass": "Preferred empiric (14 days)",
+      "dose": "PPI BID + Bismuth 525 mg QID + Metronidazole 500 mg TID + Tetracycline 500 mg QID.",
+      "note": ""
+    },
+    {
+      "disease": "H. Pylori Eradication",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Clarithromycin Triple",
+      "drugClass": "If local resistance < 15%",
+      "dose": "PPI BID + Clarithromycin 500 mg BID + Amoxicillin 1 g BID × 14 days.",
+      "note": ""
+    },
+    {
+      "disease": "Dyspepsia / Gastritis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "PPI Trial",
+      "drugClass": "First-line (4–8 weeks)",
+      "dose": "Omeprazole 20 mg OD. Take 30 min before breakfast.",
+      "note": ""
+    },
+    {
+      "disease": "Dyspepsia / Gastritis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Lifestyle",
+      "drugClass": "Adjunct",
+      "dose": "Small frequent meals, avoid late eating, reduce alcohol/coffee, stop NSAIDs.",
+      "note": ""
+    },
+    {
+      "disease": "Peptic Ulcer Disease",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "PPI Therapy",
+      "drugClass": "Healing (4–8 weeks)",
+      "dose": "Omeprazole 40 mg OD. Duodenal: 4 wks. Gastric: 8 wks.",
+      "note": ""
+    },
+    {
+      "disease": "Peptic Ulcer Disease",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "H. pylori Eradication",
+      "drugClass": "If positive",
+      "dose": "Follow 14-day quadruple therapy protocol.",
+      "note": ""
+    },
+    {
+      "disease": "Uncomplicated UTI (Female)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Nitrofurantoin MR",
+      "drugClass": "First-line (5 days)",
+      "dose": "100 mg BID × 5 days. Take with food. Contraindicated if eGFR < 45.",
+      "note": ""
+    },
+    {
+      "disease": "Uncomplicated UTI (Female)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Fosfomycin Trometamol",
+      "drugClass": "Single-dose alternative",
+      "dose": "3 g sachet PO × 1. Dissolve in 100 mL water. Slower onset but high compliance.",
+      "note": ""
+    },
+    {
+      "disease": "Uncomplicated UTI (Female)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Trimethoprim",
+      "drugClass": "If local resistance < 20%",
+      "dose": "200 mg BID × 3 days. Avoid in 1st trimester pregnancy.",
+      "note": ""
+    },
+    {
+      "disease": "UTI (Male / Complicated)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Ciprofloxacin",
+      "drugClass": "First-line (Prostate penetration)",
+      "dose": "500 mg BID × 7–14 days. Adjust if prostatitis suspected (14–28 days).",
+      "note": ""
+    },
+    {
+      "disease": "UTI (Male / Complicated)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Trimethoprim",
+      "drugClass": "Culture-guided alternative",
+      "dose": "200 mg BID × 14 days.",
+      "note": ""
+    },
+    {
+      "disease": "UTI (Male / Complicated)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Co-amoxiclav",
+      "drugClass": "If fluoroquinolone contraindicated",
+      "dose": "625 mg TDS × 7–10 days. Poor prostate penetration; use only for simple lower UTI.",
+      "note": ""
+    },
+    {
+      "disease": "Recurrent UTI",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Postcoital Prophylaxis",
+      "drugClass": "If triggered by intercourse",
+      "dose": "Nitrofurantoin 50–100 mg or Cefalexin 250 mg single dose after intercourse.",
+      "note": ""
+    },
+    {
+      "disease": "Recurrent UTI",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Continuous Prophylaxis",
+      "drugClass": "If postcoital fails",
+      "dose": "Nitrofurantoin 50–100 mg nocte × 6 months. Reassess after course.",
+      "note": ""
+    },
+    {
+      "disease": "Recurrent UTI",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Topical Vaginal Estrogen",
+      "drugClass": "Postmenopausal women",
+      "dose": "Estriol cream 0.5 g 2–3×/week. Restores lactobacilli flora, reduces recurrence.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Pyelonephritis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Ciprofloxacin",
+      "drugClass": "Oral outpatient (14 days)",
+      "dose": "500 mg BID × 14 days. Ensure good oral intake.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Pyelonephritis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Ceftriaxone → Oral step-down",
+      "drugClass": "Inpatient",
+      "dose": "Ceftriaxone 2 g IV OD × 2–3 days → Co-amoxiclav or Cipro to complete 14 days.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Pyelonephritis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Supportive",
+      "drugClass": "Analgesia + Hydration",
+      "dose": "Paracetamol 1g QDS + IV fluids. Avoid NSAIDs if AKI.",
+      "note": ""
+    },
+    {
+      "disease": "Urinary Tract Infection",
+      "category": "adult",
+      "section": "Antibiotic Therapy",
+      "name": "Nitrofurantoin",
+      "drugClass": "Uncomplicated lower UTI — First-line",
+      "dose": "100 mg MR BID × 5 days. Take with food. Avoid if eGFR < 45.",
+      "note": "Never use if pyelonephritis suspected — no upper tract coverage."
+    },
+    {
+      "disease": "Urinary Tract Infection",
+      "category": "adult",
+      "section": "Antibiotic Therapy",
+      "name": "Ciprofloxacin",
+      "drugClass": "Complicated UTI / Pyelonephritis",
+      "dose": "500 mg BID × 7–10 days (pyelonephritis).",
+      "note": ""
+    },
+    {
+      "disease": "Urinary Tract Infection",
+      "category": "adult",
+      "section": "Antibiotic Therapy",
+      "name": "Ceftriaxone / Pip-Tazo",
+      "drugClass": "Urosepsis — IV therapy",
+      "dose": "Ceftriaxone 2 g IV OD or Pip-Tazo 4.5 g IV TDS. De-escalate per sensitivities.",
+      "note": ""
+    },
+    {
+      "disease": "Intestinal Worms",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Albendazole",
+      "drugClass": "Broad-spectrum",
+      "dose": "400 mg PO single dose. Repeat in 2 weeks for heavy infestation.",
+      "note": ""
+    },
+    {
+      "disease": "Intestinal Worms",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Mebendazole",
+      "drugClass": "Alternative",
+      "dose": "100 mg BID × 3 days. Well-tolerated, safe in pregnancy (after 1st trimester).",
+      "note": ""
+    },
+    {
+      "disease": "Enterobius (Pinworm)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Mebendazole",
+      "drugClass": "First-line",
+      "dose": "100 mg PO single dose. Repeat × 1 in 2 weeks to kill newly hatched worms.",
+      "note": ""
+    },
+    {
+      "disease": "Enterobius (Pinworm)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Hygiene Measures",
+      "drugClass": "Prevent reinfection",
+      "dose": "Wash bedding at 60°C. Keep nails short. Morning shower. Avoid shaking linen.",
+      "note": ""
+    },
+    {
+      "disease": "Strongyloidiasis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Ivermectin",
+      "drugClass": "Drug of choice",
+      "dose": "200 µg/kg/day PO × 1–2 days. Cure rate > 90%.",
+      "note": ""
+    },
+    {
+      "disease": "Strongyloidiasis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Albendazole",
+      "drugClass": "Alternative (lower efficacy)",
+      "dose": "400 mg BID × 7 days.",
+      "note": ""
+    },
+    {
+      "disease": "Tinea Capitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Terbinafine Oral",
+      "drugClass": "Trichophyton tonsurans",
+      "dose": "250 mg OD × 2–4 weeks (adults). Check baseline LFTs.",
+      "note": ""
+    },
+    {
+      "disease": "Tinea Capitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Selenium Sulfide Shampoo",
+      "drugClass": "Adjunct",
+      "dose": "Use 2–3×/week to reduce spore shedding and transmission.",
+      "note": ""
+    },
+    {
+      "disease": "Candidiasis (Intertrigo)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Topical Nystatin / Azoles",
+      "drugClass": "First-line",
+      "dose": "Clotrimazole 1% or Nystatin cream BID × 2 weeks.",
+      "note": ""
+    },
+    {
+      "disease": "Candidiasis (Intertrigo)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Barrier Cream + Keep Dry",
+      "drugClass": "Prevent recurrence",
+      "dose": "Zinc oxide paste. Use absorbent cloth in folds. Treat underlying diabetes/obesity.",
+      "note": ""
+    },
+    {
+      "disease": "Impetigo",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Mupirocin 2% Ointment",
+      "drugClass": "Localised (5 days)",
+      "dose": "Apply TID × 5 days. Cover 1 cm beyond lesion.",
+      "note": ""
+    },
+    {
+      "disease": "Impetigo",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Flucloxacillin Oral",
+      "drugClass": "Widespread (7 days)",
+      "dose": "500 mg QID × 7 days. Clarithromycin if penicillin allergic.",
+      "note": ""
+    },
+    {
+      "disease": "Cellulitis (Mild)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Flucloxacillin",
+      "drugClass": "First-line (5–7 days)",
+      "dose": "500 mg QID × 5–7 days.",
+      "note": ""
+    },
+    {
+      "disease": "Cellulitis (Mild)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Cephalexin / Clindamycin",
+      "drugClass": "Alternatives",
+      "dose": "Cephalexin 500 mg QID or Clindamycin 300 mg TID (penicillin allergy).",
+      "note": ""
+    },
+    {
+      "disease": "Furunculosis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Incision & Drainage",
+      "drugClass": "Primary treatment",
+      "dose": "Elliptical incision. Pack cavity. Send pus for culture.",
+      "note": ""
+    },
+    {
+      "disease": "Furunculosis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Oral Antibiotics",
+      "drugClass": "If cellulitis / systemic signs",
+      "dose": "Flucloxacillin 500 mg QID or Doxycycline 100 mg BID (MRSA risk) × 7 days.",
+      "note": ""
+    },
+    {
+      "disease": "Herpes Zoster (Shingles)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Valacyclovir",
+      "drugClass": "First-line (7 days)",
+      "dose": "1 g TID × 7 days. Better bioavailability than acyclovir.",
+      "note": ""
+    },
+    {
+      "disease": "Herpes Zoster (Shingles)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Neuropathic Pain Agents",
+      "drugClass": "PHN prevention",
+      "dose": "Amitriptyline 10 mg nocte or Gabapentin 100 mg nocte. Titrate as needed.",
+      "note": ""
+    },
+    {
+      "disease": "Atopic Dermatitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Topical Calcineurin Inhibitors",
+      "drugClass": "Face/neck/sensitive areas",
+      "dose": "Tacrolimus 0.1% ointment BID. No skin atrophy risk.",
+      "note": ""
+    },
+    {
+      "disease": "Atopic Dermatitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Dupilumab",
+      "drugClass": "Severe refractory (Biologic)",
+      "dose": "300 mg SC q2wks. IL-4/IL-13 inhibitor. Dermatology referral.",
+      "note": ""
+    },
+    {
+      "disease": "Contact Dermatitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Avoidance + Barriers",
+      "drugClass": "Primary treatment",
+      "dose": "Identify & remove trigger. Nitrile gloves, barrier creams.",
+      "note": ""
+    },
+    {
+      "disease": "Contact Dermatitis",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Topical Steroids",
+      "drugClass": "Acute flare",
+      "dose": "Potent steroid (Betamethasone 0.05%) × 7–14 days. Taper rapidly once clear.",
+      "note": ""
+    },
+    {
+      "disease": "Urticaria",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Non-Sedating H1 Antihistamines",
+      "drugClass": "First-line (up-dose if needed)",
+      "dose": "Cetirizine 10 mg OD or Fexofenadine 180 mg OD. Can increase to 4× dose in chronic.",
+      "note": ""
+    },
+    {
+      "disease": "Urticaria",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Omalizumab",
+      "drugClass": "Chronic spontaneous (refractory)",
+      "dose": "300 mg SC q4wks. Anti-IgE. Allergy clinic referral.",
+      "note": ""
+    },
+    {
+      "disease": "Chronic Kidney Disease",
+      "category": "adult",
+      "section": "Pharmacotherapy",
+      "name": "Dapagliflozin (Farxiga)",
+      "drugClass": "SGLT2 Inhibitor — Nephroprotective",
+      "dose": "10 mg OD. Use from eGFR ≥ 20. Continue until dialysis once started.",
+      "note": "DAPA-CKD: 44% ↓ risk of sustained ≥ 50% eGFR decline, ESKD, or renal/CV death."
+    },
+    {
+      "disease": "Chronic Kidney Disease",
+      "category": "adult",
+      "section": "Pharmacotherapy",
+      "name": "Finerenone (Kerendia)",
+      "drugClass": "Non-steroidal MRA",
+      "dose": "10–20 mg OD (dose by eGFR). Monitor K⁺ at 4 weeks. Avoid if K⁺ > 5.0.",
+      "note": ""
+    },
+    {
+      "disease": "Hyperuricosuric Stones",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Potassium Citrate",
+      "drugClass": "Urine alkalinisation",
+      "dose": "10–20 mEq TID with meals. Target urine pH 6.0–6.5. Dissolves stones.",
+      "note": ""
+    },
+    {
+      "disease": "Hyperuricosuric Stones",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Allopurinol",
+      "drugClass": "If hyperuricaemia persists",
+      "dose": "100 mg OD, titrate to serum uric acid < 6 mg/dL.",
+      "note": ""
+    },
+    {
+      "disease": "Calcium Oxalate Stones",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Thiazide Diuretics",
+      "drugClass": "Reduce urinary calcium",
+      "dose": "Hydrochlorothiazide 25 mg OD. Monitor Na⁺, K⁺, glucose.",
+      "note": ""
+    },
+    {
+      "disease": "Calcium Oxalate Stones",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Potassium Citrate",
+      "drugClass": "If hypocitraturia",
+      "dose": "10–20 mEq TID. Citrate binds calcium, preventing crystallisation.",
+      "note": ""
+    },
+    {
+      "disease": "Varicose Veins",
+      "category": "adult",
+      "section": "Conservative & Venoactive Therapy",
+      "name": "Graduated Elastic Compression Stockings",
+      "drugClass": "First-line — symptom control",
+      "dose": "Class I–II (18–24 mmHg), knee-high, worn during the day.",
+      "note": "Mainstay where intervention is declined/unsuitable. Check ABPI to exclude PAD before fitting."
+    },
+    {
+      "disease": "Varicose Veins",
+      "category": "adult",
+      "section": "Conservative & Venoactive Therapy",
+      "name": "Daflon 500 mg",
+      "drugClass": "MPFF — Diosmin 450 mg + Hesperidin 50 mg",
+      "dose": "2 tablets/day (or 1 tab BID) with meals.",
+      "note": "Venoactive: reduces oedema, heaviness, cramps and aids venous-ulcer healing (ESVS 2022 supports MPFF for symptom relief)."
+    },
+    {
+      "disease": "Varicose Veins",
+      "category": "adult",
+      "section": "Conservative & Venoactive Therapy",
+      "name": "Veno-West tab",
+      "drugClass": "Venotonic (diosmin-based)",
+      "dose": "As directed (commonly 1 tab BID).",
+      "note": "Adjunct venotonic for venous symptoms and oedema."
+    },
+    {
+      "disease": "Varicose Veins",
+      "category": "adult",
+      "section": "Conservative & Venoactive Therapy",
+      "name": "Rutin Vasc C tab",
+      "drugClass": "Rutoside + Vitamin C — capillary stabiliser",
+      "dose": "1 tab BID–TID.",
+      "note": "Flavonoid + ascorbate: reduces capillary fragility and venous oedema."
+    },
+    {
+      "disease": "Varicose Veins",
+      "category": "adult",
+      "section": "Topical / Local Therapy",
+      "name": "Hemoclar cream",
+      "drugClass": "Pentosan polysulfate (heparinoid)",
+      "dose": "Apply to affected area BID.",
+      "note": "For superficial thrombophlebitis, bruising and localised venous inflammation."
+    },
+    {
+      "disease": "Varicose Veins",
+      "category": "adult",
+      "section": "Topical / Local Therapy",
+      "name": "Reparil-N gel",
+      "drugClass": "Aescin + Diethylamine salicylate",
+      "dose": "Apply a thin layer 2–3×/day.",
+      "note": "Anti-oedema / anti-inflammatory — eases heaviness and superficial phlebitis."
+    },
+    {
+      "disease": "Varicose Veins",
+      "category": "adult",
+      "section": "Topical / Local Therapy",
+      "name": "Extrauma Forte / DNA gel",
+      "drugClass": "Heparinoid / regenerative topical",
+      "dose": "Apply BID over inflamed superficial veins.",
+      "note": "Adjunct for superficial venous inflammation and haematoma resorption."
+    },
+    {
+      "disease": "Diabetic Foot",
+      "category": "adult",
+      "section": "Wound Care & Dressings",
+      "name": "HayLo4 Start ointment",
+      "drugClass": "Hyaluronic acid — no infection",
+      "dose": "Apply to clean granulating ulcer at each dressing change.",
+      "note": "Promotes granulation and epithelialisation in clean, non-infected ulcers."
+    },
+    {
+      "disease": "Diabetic Foot",
+      "category": "adult",
+      "section": "Wound Care & Dressings",
+      "name": "HayLo4 Control",
+      "drugClass": "Hyaluronic acid + antimicrobial",
+      "dose": "Apply to critically colonised / infected ulcer.",
+      "note": "Use when local infection is present; step down to Start once clean."
+    },
+    {
+      "disease": "Diabetic Foot",
+      "category": "adult",
+      "section": "Wound Care & Dressings",
+      "name": "Vaseline (paraffin) Gauze — Dermatrol",
+      "drugClass": "Non-adherent contact layer",
+      "dose": "Cover the ulcer bed, then a sterile absorbent secondary gauze.",
+      "note": "Secondary dressing: sterile gauze (e.g. Dura-Med). Prevents the dressing sticking to the wound bed."
+    },
+    {
+      "disease": "Diabetic Foot",
+      "category": "adult",
+      "section": "Wound Care & Dressings",
+      "name": "Vaseline / emollient (daily)",
+      "drugClass": "Skin protection",
+      "dose": "Apply to surrounding skin daily after washing and drying.",
+      "note": "Keeps periwound skin supple; avoid applying between the toes."
+    },
+    {
+      "disease": "Diabetic Foot",
+      "category": "adult",
+      "section": "Offloading (cornerstone)",
+      "name": "Offloading device",
+      "drugClass": "Pressure redistribution — gold standard",
+      "dose": "Total-contact cast or non-removable knee-high walker.",
+      "note": "Single most important factor in plantar-ulcer healing (IWGDF)."
+    },
+    {
+      "disease": "Diabetic Foot",
+      "category": "adult",
+      "section": "Offloading (cornerstone)",
+      "name": "Felted foam padding",
+      "drugClass": "Adjunct offloading",
+      "dose": "Apply around the ulcer to redistribute plantar pressure.",
+      "note": "Useful interim/adjunct offloading between specialist visits."
+    },
+    {
+      "disease": "Diabetic Foot",
+      "category": "adult",
+      "section": "Neuropathy & Systemic Support",
+      "name": "Betolvex (Vitamin B12 — hydroxocobalamin)",
+      "drugClass": "Neurotropic — IM",
+      "dose": "IM course per regimen.",
+      "note": "Supports diabetic peripheral neuropathy."
+    },
+    {
+      "disease": "Diabetic Foot",
+      "category": "adult",
+      "section": "Neuropathy & Systemic Support",
+      "name": "Becozyme (B-complex)",
+      "drugClass": "Neurotropic — IV/oral",
+      "dose": "IV/oral as directed.",
+      "note": "B-vitamin support adjunct."
+    },
+    {
+      "disease": "Diabetic Foot",
+      "category": "adult",
+      "section": "Neuropathy & Systemic Support",
+      "name": "Glycaemic optimisation + antibiotics if infected",
+      "drugClass": "Core",
+      "dose": "Target individualised glucose; antibiotics by IWGDF/IDSA severity.",
+      "note": "Mild: cover Staph/Strep; moderate–severe: broaden to Gram-negative ± anaerobes. Antibiotics do NOT replace offloading/debridement."
+    },
+    {
+      "disease": "Anal Fissure",
+      "category": "adult",
+      "section": "Conservative (first-line)",
+      "name": "Fibre supplementation + fluids",
+      "drugClass": "Cornerstone",
+      "dose": "Aim ~25–30 g fibre/day with adequate fluids; warm sitz baths after defecation.",
+      "note": "Softens/bulks stool and relaxes the sphincter — heals most acute fissures."
+    },
+    {
+      "disease": "Anal Fissure",
+      "category": "adult",
+      "section": "Conservative (first-line)",
+      "name": "Laxatives (osmotic)",
+      "drugClass": "Stool softener",
+      "dose": "Macrogol or lactulose titrated to soft, comfortable stool.",
+      "note": "Prevents re-injury from hard stool."
+    },
+    {
+      "disease": "Anal Fissure",
+      "category": "adult",
+      "section": "Topical Therapy",
+      "name": "Lignocaine 2% gel",
+      "drugClass": "Topical anaesthetic",
+      "dose": "Apply to anal verge before defecation and PRN.",
+      "note": "Symptomatic pain relief; does not heal the fissure alone."
+    },
+    {
+      "disease": "Anal Fissure",
+      "category": "adult",
+      "section": "Topical Therapy",
+      "name": "Procto-Glyvenol cream 15 g",
+      "drugClass": "Tribenoside + Lidocaine",
+      "dose": "Apply BID and after bowel motions.",
+      "note": "Eases pain, itching and inflammation."
+    },
+    {
+      "disease": "Anal Fissure",
+      "category": "adult",
+      "section": "Topical Therapy",
+      "name": "Nitroglycerine (GTN) 0.2–0.4% ointment",
+      "drugClass": "Sphincter relaxant — first-line healer",
+      "dose": "Apply to anal canal BID × 6–8 weeks.",
+      "note": "Chemical sphincterotomy: relaxes internal sphincter and improves perfusion. SE: headache. Alternative: topical diltiazem 2% (fewer headaches). Refractory → botulinum toxin or lateral internal sphincterotomy."
+    },
+    {
+      "disease": "Abscess Drainage",
+      "category": "adult",
+      "section": "Antibiotics (only if indicated)",
+      "name": "Septrin DS",
+      "drugClass": "Trimethoprim-Sulfamethoxazole 800/160 — covers CA-MRSA",
+      "dose": "1 tab BID × 5–7 days.",
+      "note": "For abscess with cellulitis/systemic signs where MRSA is a concern (IDSA)."
+    },
+    {
+      "disease": "Abscess Drainage",
+      "category": "adult",
+      "section": "Antibiotics (only if indicated)",
+      "name": "Ceporex 500 mg",
+      "drugClass": "Cephalexin — Strep / non-purulent cellulitis",
+      "dose": "500 mg QID × 5–7 days.",
+      "note": "Good streptococcal cover; does NOT cover MRSA."
+    },
+    {
+      "disease": "Abscess Drainage",
+      "category": "adult",
+      "section": "Antibiotics (only if indicated)",
+      "name": "Dalacin C 300 mg",
+      "drugClass": "Clindamycin — MRSA / penicillin allergy",
+      "dose": "300 mg QID.",
+      "note": "Covers MRSA, Strep and anaerobes; option in penicillin allergy. Watch for C. difficile."
+    },
+    {
+      "disease": "Abscess Drainage",
+      "category": "adult",
+      "section": "Anti-oedema Adjunct",
+      "name": "Alphintern tab",
+      "drugClass": "Trypsin + Chymotrypsin — proteolytic enzyme",
+      "dose": "1 tab TID before meals (swallow whole).",
+      "note": "Reduces post-procedure oedema and inflammation."
+    },
+    {
+      "disease": "Abscess Drainage",
+      "category": "adult",
+      "section": "Anti-oedema Adjunct",
+      "name": "Ambezim tab",
+      "drugClass": "Trypsin + Bromelain + Rutoside",
+      "dose": "1–2 tab TID before meals.",
+      "note": "Alternative anti-oedema enzyme + flavonoid combination."
+    },
+    {
+      "disease": "Osteoarthritis",
+      "category": "adult",
+      "section": "Core & Systemic Therapy",
+      "name": "Exercise + Weight management",
+      "drugClass": "First-line — strong recommendation",
+      "dose": "Muscle strengthening + aerobic exercise; 5–10% weight loss if overweight.",
+      "note": "Most effective long-term intervention (NICE/ACR). Offer to every patient."
+    },
+    {
+      "disease": "Osteoarthritis",
+      "category": "adult",
+      "section": "Core & Systemic Therapy",
+      "name": "Oral NSAID",
+      "drugClass": "If topical insufficient",
+      "dose": "Lowest effective dose, shortest duration; co-prescribe a PPI.",
+      "note": "Consider GI/renal/CV risk. Duloxetine is an option for chronic OA pain."
+    },
+    {
+      "disease": "Osteoarthritis",
+      "category": "adult",
+      "section": "Core & Systemic Therapy",
+      "name": "Genuphil tab",
+      "drugClass": "Glucosamine + Chondroitin (SYSADOA)",
+      "dose": "1 tab/day.",
+      "note": "Symptomatic slow-acting agent; evidence modest (OARSI conditional; NICE does not routinely recommend) — trial as adjunct."
+    },
+    {
+      "disease": "Osteoarthritis",
+      "category": "adult",
+      "section": "Core & Systemic Therapy",
+      "name": "Dorofen tab",
+      "drugClass": "Glucosamine sulfate 1500 mg",
+      "dose": "1 tab (1500 mg) once daily.",
+      "note": "Symptom relief over weeks; adjunct to core therapy."
+    },
+    {
+      "disease": "Osteoarthritis",
+      "category": "adult",
+      "section": "Core & Systemic Therapy",
+      "name": "SansoBiflex Plus tab",
+      "drugClass": "Glucosamine + Chondroitin + MSM",
+      "dose": "As directed.",
+      "note": "Nutraceutical adjunct for joint symptoms."
+    },
+    {
+      "disease": "Osteoarthritis",
+      "category": "adult",
+      "section": "Topical / Local Therapy",
+      "name": "Ost-Forte cream",
+      "drugClass": "Topical NSAID / counterirritant — first-line topical",
+      "dose": "Apply to the affected joint TID.",
+      "note": "Topical NSAIDs are first-line for knee and hand OA (NICE) with fewer systemic effects."
+    },
+    {
+      "disease": "Osteoarthritis",
+      "category": "adult",
+      "section": "Topical / Local Therapy",
+      "name": "Ost-Forte gel",
+      "drugClass": "Topical anti-inflammatory",
+      "dose": "Apply to the affected joint BID–TID.",
+      "note": "Gel formulation for localised pain."
+    },
+    {
+      "disease": "Osteoarthritis",
+      "category": "adult",
+      "section": "Topical / Local Therapy",
+      "name": "Cosamine cream",
+      "drugClass": "Glucosamine-containing topical",
+      "dose": "Apply to the affected joint BID.",
+      "note": "Local symptomatic relief adjunct."
+    },
+    {
+      "disease": "Osteoarthritis",
+      "category": "adult",
+      "section": "Topical / Local Therapy",
+      "name": "RX Massage gel",
+      "drugClass": "Topical analgesic (menthol / methyl salicylate)",
+      "dose": "Massage into the joint PRN.",
+      "note": "Counterirritant adjunct for localised pain; not disease-modifying."
+    },
+    {
+      "disease": "Stye (Hordeolum)",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Warm compress + lid hygiene",
+      "drugClass": "First-line",
+      "dose": "Warm compress 5–10 min, 3–4×/day; gently clean the lid margin.",
+      "note": "Promotes spontaneous drainage; mainstay of care."
+    },
+    {
+      "disease": "Stye (Hordeolum)",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Tobrin eye ointment (Tobramycin)",
+      "drugClass": "Topical antibiotic",
+      "dose": "Apply to lid margin BID if purulent/persistent.",
+      "note": "Topical cover for the lid."
+    },
+    {
+      "disease": "Stye (Hordeolum)",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Hibiotic 1 g (Amoxicillin/Clavulanate)",
+      "drugClass": "Oral antibiotic — only if spreading",
+      "dose": "1 g BID.",
+      "note": "Reserve for preseptal cellulitis / significant spread."
+    },
+    {
+      "disease": "Stye (Hordeolum)",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Brufen 400 mg (Ibuprofen)",
+      "drugClass": "Analgesia",
+      "dose": "400 mg every 6–8 h PRN with food.",
+      "note": "For pain/swelling. Do NOT squeeze the stye or remove the lash."
+    },
+    {
+      "disease": "Chalazion",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Warm compress + lid massage",
+      "drugClass": "First-line",
+      "dose": "Warm compress 10 min then massage toward the lid margin, 2–4×/day for several weeks.",
+      "note": "Most chalazia resolve conservatively."
+    },
+    {
+      "disease": "Chalazion",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Refer if persistent",
+      "drugClass": "If > 4–6 weeks",
+      "dose": "Incision & curettage or intralesional steroid injection.",
+      "note": "For cosmetically/visually significant or persistent lesions."
+    },
+    {
+      "disease": "Otitis Externa",
+      "category": "adult",
+      "section": "Antibiotic + Steroid Drops",
+      "name": "Dropiflox / Ciprocort ear drops",
+      "drugClass": "Ciprofloxacin + corticosteroid",
+      "dose": "Per product, usually BID × 7 days.",
+      "note": "First-line topical for bacterial otitis externa."
+    },
+    {
+      "disease": "Otitis Externa",
+      "category": "adult",
+      "section": "Antibiotic + Steroid Drops",
+      "name": "Pepo-Otic ear drops",
+      "drugClass": "Antibiotic + steroid",
+      "dose": "Per product.",
+      "note": "Alternative antibiotic-steroid combination."
+    },
+    {
+      "disease": "Otitis Externa",
+      "category": "adult",
+      "section": "Topical Antifungal (otomycosis)",
+      "name": "Candistan ear drops (Clotrimazole)",
+      "drugClass": "Topical antifungal",
+      "dose": "Apply per product after aural toilet.",
+      "note": "For fungal otitis externa; ensure canal cleared of debris."
+    },
+    {
+      "disease": "Otitis Externa",
+      "category": "adult",
+      "section": "Topical Antifungal (otomycosis)",
+      "name": "Locastan",
+      "drugClass": "Topical antifungal",
+      "dose": "Per product.",
+      "note": "Alternative antifungal preparation."
+    },
+    {
+      "disease": "Otitis Externa",
+      "category": "adult",
+      "section": "Antifungal + Antibiotic + Steroid",
+      "name": "Otal ear drops",
+      "drugClass": "Combination (antifungal + antibiotic + steroid)",
+      "dose": "Per product.",
+      "note": "For mixed/uncertain infection."
+    },
+    {
+      "disease": "Otitis Externa",
+      "category": "adult",
+      "section": "Antifungal + Antibiotic + Steroid",
+      "name": "Viotic ear drops",
+      "drugClass": "Combination drops",
+      "dose": "Per product.",
+      "note": "Alternative broad combination."
+    },
+    {
+      "disease": "Otitis Externa",
+      "category": "adult",
+      "section": "Severe Otitis Externa",
+      "name": "Aural toilet + ear wick/packing",
+      "drugClass": "Procedure",
+      "dose": "Microsuction/cleaning; insert a wick if the canal is occluded.",
+      "note": "Allows drops to reach the canal."
+    },
+    {
+      "disease": "Otitis Externa",
+      "category": "adult",
+      "section": "Severe Otitis Externa",
+      "name": "Ribbon gauze + Glycerine–Ichthammol (Ichthyol) 10%",
+      "drugClass": "Medicated wick",
+      "dose": "Ribbon gauze soaked in glycerine-ichthammol 10% (drops/ointment) as a wick.",
+      "note": "Anti-inflammatory, hygroscopic dressing for the swollen canal."
+    },
+    {
+      "disease": "Otitis Externa",
+      "category": "adult",
+      "section": "Severe Otitis Externa",
+      "name": "Ciprofloxacin 500 mg tab",
+      "drugClass": "Systemic antibiotic — spreading infection",
+      "dose": "500 mg every 12 h.",
+      "note": "Add when infection spreads beyond the canal or for at-risk patients."
+    },
+    {
+      "disease": "Sore Throat",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Lary Pro lozenges",
+      "drugClass": "Topical anti-inflammatory / anaesthetic",
+      "dose": "Dissolve in mouth as directed.",
+      "note": "Symptomatic relief; combine with analgesia and fluids."
+    },
+    {
+      "disease": "Sore Throat",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Analgesia (Paracetamol / Ibuprofen)",
+      "drugClass": "Symptomatic",
+      "dose": "Regular paracetamol ± ibuprofen.",
+      "note": "Mainstay for viral sore throat."
+    },
+    {
+      "disease": "Sore Throat",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Hibiotic 1 g (Amoxicillin/Clavulanate)",
+      "drugClass": "Antibiotic — if bacterial",
+      "dose": "1 g BID.",
+      "note": "Only when bacterial likely (high score). Avoid aminopenicillins if EBV suspected."
+    },
+    {
+      "disease": "Sore Throat",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Azithromycin 500 mg",
+      "drugClass": "Macrolide — penicillin allergy",
+      "dose": "500 mg OD × 3 days.",
+      "note": "Alternative in true penicillin allergy."
+    },
+    {
+      "disease": "Tinnitus",
+      "category": "adult",
+      "section": "Management",
+      "name": "Treat the underlying cause",
+      "drugClass": "First step",
+      "dose": "Remove ear wax, stop/review ototoxic drugs, manage hearing loss (hearing aids) and ear disease.",
+      "note": "No drug reliably cures idiopathic subjective tinnitus."
+    },
+    {
+      "disease": "Tinnitus",
+      "category": "adult",
+      "section": "Management",
+      "name": "Sound therapy + CBT",
+      "drugClass": "For distress/habituation",
+      "dose": "Sound enrichment/maskers; cognitive behavioural therapy.",
+      "note": "Best evidence for reducing tinnitus-related distress."
+    },
+    {
+      "disease": "Gingivitis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Oral hygiene + professional scaling",
+      "drugClass": "First-line — cornerstone",
+      "dose": "Twice-daily brushing + interdental cleaning; dental scaling/polish.",
+      "note": "Mechanical plaque control is the definitive treatment."
+    },
+    {
+      "disease": "Gingivitis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Orovex 120 mL / Tantum Verde / Hexitol mouthwash",
+      "drugClass": "Antiseptic / anti-inflammatory mouthwash",
+      "dose": "Rinse BID (short courses).",
+      "note": "Orovex/Hexitol (antiseptic, chlorhexidine — may stain); Tantum Verde (benzydamine, anti-inflammatory)."
+    },
+    {
+      "disease": "Gingivitis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Oracure gel",
+      "drugClass": "Topical gum gel",
+      "dose": "Apply to inflamed gums as directed.",
+      "note": "Soothes localised gingival inflammation."
+    },
+    {
+      "disease": "Gingivitis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Vitacid C 500 mg sachets",
+      "drugClass": "Vitamin C — adjunct",
+      "dose": "1 sachet once daily.",
+      "note": "Supports gingival health; correct any deficiency."
+    },
+    {
+      "disease": "Allergic Rhinitis",
+      "category": "adult",
+      "section": "Intranasal Corticosteroids (first-line)",
+      "name": "Ticanase / Nasonex nasal spray",
+      "drugClass": "Intranasal corticosteroid (triamcinolone / mometasone)",
+      "dose": "2 sprays/nostril once daily.",
+      "note": "Most effective therapy. Use consistently; benefit builds over days."
+    },
+    {
+      "disease": "Allergic Rhinitis",
+      "category": "adult",
+      "section": "Intranasal Corticosteroids (first-line)",
+      "name": "Fluticasone / Mometasone",
+      "drugClass": "Intranasal corticosteroid",
+      "dose": "2 sprays/nostril OD.",
+      "note": "Correct technique (aim away from septum) improves efficacy."
+    },
+    {
+      "disease": "Allergic Rhinitis",
+      "category": "adult",
+      "section": "Steroid + Antihistamine Spray",
+      "name": "Ticanase Plus / Azelast Plus nasal spray",
+      "drugClass": "Azelastine + Fluticasone (combination)",
+      "dose": "1 spray/nostril BID.",
+      "note": "For moderate–severe or inadequately controlled symptoms — faster onset than steroid alone."
+    },
+    {
+      "disease": "Allergic Rhinitis",
+      "category": "adult",
+      "section": "Oral Antihistamine & Adjuncts",
+      "name": "Telfast 120 mg (Fexofenadine)",
+      "drugClass": "Non-sedating oral antihistamine",
+      "dose": "120 mg once daily.",
+      "note": "For sneezing/itch/rhinorrhoea; non-sedating."
+    },
+    {
+      "disease": "Allergic Rhinitis",
+      "category": "adult",
+      "section": "Oral Antihistamine & Adjuncts",
+      "name": "Cetirizine 10 mg",
+      "drugClass": "Oral antihistamine",
+      "dose": "10 mg OD.",
+      "note": "Alternative for mild intermittent symptoms."
+    },
+    {
+      "disease": "Allergic Rhinitis",
+      "category": "adult",
+      "section": "Oral Antihistamine & Adjuncts",
+      "name": "Physiomer Hypertonic",
+      "drugClass": "Hypertonic saline nasal rinse",
+      "dose": "Per nostril as needed.",
+      "note": "Decongests and clears allergens/mucus; useful adjunct."
+    },
+    {
+      "disease": "Allergic Rhinitis",
+      "category": "adult",
+      "section": "Oral Antihistamine & Adjuncts",
+      "name": "Brufen 400 mg (Ibuprofen)",
+      "drugClass": "Analgesia — adjunct",
+      "dose": "400 mg PRN with food.",
+      "note": "For associated headache/sinus discomfort."
+    },
+    {
+      "disease": "Vertigo (BPPV)",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Epley Manoeuvre",
+      "drugClass": "First-line cure (BPPV)",
+      "dose": "Canalith repositioning; repeat 2–3× per session.",
+      "note": "Cure rate > 80%; preferred over drugs for BPPV."
+    },
+    {
+      "disease": "Vertigo (BPPV)",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Betahistine — Betaserc / Verserc / Microserc 16 mg",
+      "drugClass": "Anti-vertigo (esp. Ménière)",
+      "dose": "16 mg three times daily.",
+      "note": "Reduces frequency/severity of vertigo, particularly in Ménière disease."
+    },
+    {
+      "disease": "Vertigo (BPPV)",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Cinnarizine — Stugeron 25 mg",
+      "drugClass": "Vestibular sedative",
+      "dose": "25 mg three times daily.",
+      "note": "Short-term symptomatic relief; avoid prolonged use (delays vestibular compensation)."
+    },
+    {
+      "disease": "Vertigo (BPPV)",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Prochlorperazine",
+      "drugClass": "Symptomatic (≤ 3 days)",
+      "dose": "5 mg TDS.",
+      "note": "Acute nausea/vertigo only; do not use long-term."
+    },
+    {
+      "disease": "Aphthous Ulcer",
+      "category": "adult",
+      "section": "Topical Soothing / Analgesia",
+      "name": "Oracure gel",
+      "drugClass": "Topical analgesic / protective gel",
+      "dose": "Apply to the ulcer 2–3×/day.",
+      "note": "Eases pain and protects the ulcer base."
+    },
+    {
+      "disease": "Aphthous Ulcer",
+      "category": "adult",
+      "section": "Topical Soothing / Analgesia",
+      "name": "BBC spray",
+      "drugClass": "Topical oral anaesthetic spray",
+      "dose": "Spray to the affected area before meals/PRN.",
+      "note": "Quick numbing to maintain oral intake."
+    },
+    {
+      "disease": "Aphthous Ulcer",
+      "category": "adult",
+      "section": "Topical Soothing / Analgesia",
+      "name": "Aftamed oral gel / mouthwash",
+      "drugClass": "Hyaluronic acid — barrier/healing",
+      "dose": "Apply gel or rinse as directed.",
+      "note": "Forms a protective film and supports mucosal healing."
+    },
+    {
+      "disease": "Aphthous Ulcer",
+      "category": "adult",
+      "section": "Topical Steroid & Antiseptic",
+      "name": "Topical Corticosteroids",
+      "drugClass": "Reduce pain/duration",
+      "dose": "Triamcinolone dental paste 0.1% or hydrocortisone pellets 2.5 mg — apply QID at onset.",
+      "note": "Most effective at first sign of an ulcer."
+    },
+    {
+      "disease": "Aphthous Ulcer",
+      "category": "adult",
+      "section": "Topical Steroid & Antiseptic",
+      "name": "Chlorhexidine Gluconate",
+      "drugClass": "Prevent secondary infection",
+      "dose": "0.2% mouthwash BID.",
+      "note": "May stain teeth with prolonged use."
+    },
+    {
+      "disease": "Candidal Vaginitis",
+      "category": "adult",
+      "section": "Oral Antifungal",
+      "name": "Diflucan / Treflucan / Fungican 150 mg (Fluconazole)",
+      "drugClass": "Oral azole — single dose",
+      "dose": "150 mg PO once.",
+      "note": "Do NOT repeat for uncomplicated infection. Avoid in pregnancy (use topical instead)."
+    },
+    {
+      "disease": "Candidal Vaginitis",
+      "category": "adult",
+      "section": "Topical / Local",
+      "name": "Monicure 400 mg vaginal pessary (Miconazole)",
+      "drugClass": "Topical azole pessary",
+      "dose": "400 mg at bedtime for 3 nights.",
+      "note": "Preferred in pregnancy; topical course alternative to oral."
+    },
+    {
+      "disease": "Candidal Vaginitis",
+      "category": "adult",
+      "section": "Topical / Local",
+      "name": "Amrizole N vaginal suppository",
+      "drugClass": "Metronidazole + Nystatin",
+      "dose": "One supp daily for 10 days.",
+      "note": "For mixed candidal/anaerobic infection."
+    },
+    {
+      "disease": "Candidal Vaginitis",
+      "category": "adult",
+      "section": "Topical / Local",
+      "name": "Gyno-Daktarin cream (Miconazole)",
+      "drugClass": "Vaginal antifungal cream",
+      "dose": "Once daily for 7 days (intravaginal ± vulval).",
+      "note": "Soothes vulval symptoms; weakens latex condoms/diaphragms."
+    },
+    {
+      "disease": "Candidal Vaginitis",
+      "category": "adult",
+      "section": "Vaginal Douching",
+      "name": "Bidalkine sachets",
+      "drugClass": "Vaginal wash/douche",
+      "dose": "Twice daily as directed.",
+      "note": "Adjunct hygiene; routine douching is generally discouraged as it disrupts normal flora."
+    },
+    {
+      "disease": "Bacterial Vaginosis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Flagyl 500 mg (Metronidazole)",
+      "drugClass": "First-line oral antibiotic",
+      "dose": "500 mg every 12 h for 7 days.",
+      "note": "No alcohol during and 48 h after. Topical metronidazole/clindamycin gel are alternatives."
+    },
+    {
+      "disease": "Bacterial Vaginosis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Amrizole vaginal suppository (Metronidazole)",
+      "drugClass": "Topical antibiotic",
+      "dose": "One supp once daily for 7 days.",
+      "note": "Intravaginal option."
+    },
+    {
+      "disease": "Bacterial Vaginosis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Vaginal douching",
+      "drugClass": "Adjunct",
+      "dose": "As directed.",
+      "note": "Generally discouraged — disrupts protective lactobacilli."
+    },
+    {
+      "disease": "Trichomoniasis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Flagyl 500 mg (Metronidazole)",
+      "drugClass": "First-line — patient AND partner",
+      "dose": "500 mg twice daily for 7 days (treat the husband/partner with the same course).",
+      "note": "Avoid alcohol during and 48 h after. Abstain until both treated."
+    },
+    {
+      "disease": "Trichomoniasis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Amrizole (Metronidazole)",
+      "drugClass": "Alternative metronidazole preparation",
+      "dose": "Per course.",
+      "note": "Same nitroimidazole class."
+    },
+    {
+      "disease": "Trichomoniasis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Vaginal douching",
+      "drugClass": "Adjunct",
+      "dose": "As directed.",
+      "note": "Adjunct only; systemic metronidazole is essential (topical alone is inadequate for trichomonas)."
+    },
+    {
+      "disease": "Dysmenorrhea",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Ponstan Forte 500 mg (Mefenamic acid)",
+      "drugClass": "NSAID — first-line",
+      "dose": "500 mg three times daily, starting at onset of pain/menses.",
+      "note": "Inhibits prostaglandins; take with food. Most effective started early."
+    },
+    {
+      "disease": "Dysmenorrhea",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Viscerlagine (Tiemonium)",
+      "drugClass": "Antispasmodic — adjunct",
+      "dose": "As directed.",
+      "note": "Eases smooth-muscle cramping. Consider hormonal contraception if NSAIDs insufficient; heat helps."
+    },
+    {
+      "disease": "Premenstrual Syndrome",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Ponstan Forte 500 mg (Mefenamic acid)",
+      "drugClass": "NSAID — pain/cramps",
+      "dose": "500 mg TID during symptomatic days.",
+      "note": "For pain, headache and cramps."
+    },
+    {
+      "disease": "Premenstrual Syndrome",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Voltaren Emulgel (Diclofenac topical)",
+      "drugClass": "Topical NSAID — breast pain",
+      "dose": "Apply to the breast for cyclical mastalgia.",
+      "note": "Eases cyclical breast tenderness."
+    },
+    {
+      "disease": "Premenstrual Syndrome",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Agnucaston (Vitex agnus-castus)",
+      "drugClass": "Herbal — cyclical symptoms",
+      "dose": "One tablet once daily for 3 months.",
+      "note": "Evidence for breast tenderness/PMS symptoms; give a 3-month trial. Avoid in pregnancy."
+    },
+    {
+      "disease": "Mastitis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Effective milk removal + analgesia",
+      "drugClass": "Cornerstone",
+      "dose": "Continue breastfeeding/expressing; ibuprofen/paracetamol; warm compress before feeds.",
+      "note": "Do not stop feeding — milk stasis worsens mastitis."
+    },
+    {
+      "disease": "Mastitis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Hibiotic 1 g (Amoxicillin/Clavulanate)",
+      "drugClass": "Antibiotic — if indicated",
+      "dose": "1 g BID for 10–14 days.",
+      "note": "Cover Staph aureus (flucloxacillin is the classic first-line; co-amoxiclav acceptable). Use if systemic/not improving."
+    },
+    {
+      "disease": "Mastitis",
+      "category": "adult",
+      "section": "Treatment",
+      "name": "Alphintern tab",
+      "drugClass": "Trypsin + Chymotrypsin — anti-oedema enzyme",
+      "dose": "One tab three times daily before meals.",
+      "note": "Adjunct to reduce inflammation/oedema."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Emollients (First-line / Cornerstone)",
+      "name": "Starline Emollient cream",
+      "drugClass": "Emollient / moisturiser",
+      "dose": "Apply liberally several times daily and after bathing.",
+      "note": "Use even when skin is clear; also as a soap substitute. The single most important treatment."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Emollients (First-line / Cornerstone)",
+      "name": "Bioderma Atoderm cream",
+      "drugClass": "Emollient — very dry / atopic skin",
+      "dose": "Apply twice daily and as needed.",
+      "note": "Restores the skin barrier; fragrance-free."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Emollients (First-line / Cornerstone)",
+      "name": "CeraVe Moisturizing Cream / La Roche-Posay Lipikar",
+      "drugClass": "Ceramide barrier emollient",
+      "dose": "Apply twice daily.",
+      "note": "Maintenance moisturisers for barrier repair."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Emollients (First-line / Cornerstone)",
+      "name": "Lipikar Baume AP+ (anti-scratching balm)",
+      "drugClass": "Emollient balm",
+      "dose": "Apply to itchy areas.",
+      "note": "Soothes itch; suitable for children."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Emollients (First-line / Cornerstone)",
+      "name": "Bepanthen cream",
+      "drugClass": "Dexpanthenol",
+      "dose": "Apply to delicate areas.",
+      "note": "Can be used on the face."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Topical Corticosteroid (Flares)",
+      "name": "Perderm 0.05% cream",
+      "drugClass": "Topical corticosteroid",
+      "dose": "Thin layer once–twice daily to active areas for ~1–2 weeks, then step down.",
+      "note": "Match potency to site/severity. Avoid potent steroids on the face/flexures long term."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Topical Corticosteroid (Flares)",
+      "name": "Topisonide 0.05% cream",
+      "drugClass": "Topical corticosteroid",
+      "dose": "Once–twice daily to flares.",
+      "note": "Alternative; use the lowest effective potency and taper as it settles."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Topical Soothing / Barrier Adjuncts",
+      "name": "Panthenol cream / Mondo cream",
+      "drugClass": "Soothing / barrier",
+      "dose": "Apply to dry, itchy skin.",
+      "note": "Adjuncts between steroid courses."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Topical Soothing / Barrier Adjuncts",
+      "name": "Carbamide (urea) cream",
+      "drugClass": "Keratolytic-hydrating",
+      "dose": "Apply BID to thickened/lichenified areas.",
+      "note": "Urea hydrates and softens chronically thickened skin."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "If Secondary Bacterial Infection",
+      "name": "Fucicort cream",
+      "drugClass": "Fusidic acid + betamethasone",
+      "dose": "Apply twice daily for up to ~1–2 weeks.",
+      "note": "For localised infected/inflamed eczema (Staph). Short courses limit fusidic-acid resistance."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "If Secondary Bacterial Infection",
+      "name": "Fusi-zon cream / Pandermal cream",
+      "drugClass": "Fusidic acid (± steroid) topical",
+      "dose": "Apply twice daily.",
+      "note": "Alternatives for localised infected eczema. Widespread infection → oral flucloxacillin."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Oral Antihistamine (Itch)",
+      "name": "Zyrtec 10 mg / Claritin / Telfast 120–180 mg / Aerius 5 mg / Levcet 5 mg",
+      "drugClass": "Non-sedating antihistamine (cetirizine / loratadine / fexofenadine / desloratadine / levocetirizine)",
+      "dose": "One tablet once daily.",
+      "note": "Adjunct for itch only — antihistamines do not treat the eczema itself. A sedating agent at night may aid sleep during flares."
+    },
+    {
+      "disease": "Eczema / Dermatitis",
+      "category": "adult",
+      "section": "Oral Antihistamine (Itch)",
+      "name": "Fenistil oral drops (dimetindene)",
+      "drugClass": "Antihistamine — young children",
+      "dose": "Per weight/age.",
+      "note": "Option for itch in children under 2 years."
+    },
+    {
+      "disease": "Napkin (Diaper) Dermatitis",
+      "category": "adult",
+      "section": "Barrier / Soothing (First-line)",
+      "name": "Zinc oxide cream / Desitin nappy cream / Sudocrem",
+      "drugClass": "Barrier / soothing paste",
+      "dose": "Apply a thick layer at every change.",
+      "note": "Protects skin from urine/faeces. Frequent changes, gentle cleansing and air-drying are key."
+    },
+    {
+      "disease": "Napkin (Diaper) Dermatitis",
+      "category": "adult",
+      "section": "If Candidal (folds + satellites)",
+      "name": "Dermatin-cort cream",
+      "drugClass": "Clotrimazole + hydrocortisone",
+      "dose": "Apply twice daily, short term.",
+      "note": "Antifungal + mild steroid for an inflamed candidal rash."
+    },
+    {
+      "disease": "Napkin (Diaper) Dermatitis",
+      "category": "adult",
+      "section": "If Candidal (folds + satellites)",
+      "name": "Miconaz-H gel",
+      "drugClass": "Miconazole + hydrocortisone",
+      "dose": "Apply twice daily.",
+      "note": "Alternative; stop the steroid once settled and continue the antifungal until clear."
+    },
+    {
+      "disease": "Pityriasis Alba",
+      "category": "adult",
+      "section": "General Measures + Vitamins",
+      "name": "Emollients + broad-spectrum sunscreen",
+      "drugClass": "Cornerstone",
+      "dose": "Emollient daily; SPF 30+ to reduce contrast.",
+      "note": "Sun protection lessens the colour contrast while the patch repigments."
+    },
+    {
+      "disease": "Pityriasis Alba",
+      "category": "adult",
+      "section": "General Measures + Vitamins",
+      "name": "Vitamount syrup / Hi-Vit caps / A-Viton caps",
+      "drugClass": "Vitamin supplement",
+      "dose": "Once daily.",
+      "note": "Nutritional adjunct (most useful if dietary deficiency)."
+    },
+    {
+      "disease": "Pityriasis Alba",
+      "category": "adult",
+      "section": "Topical Anti-inflammatory",
+      "name": "Perderm or Topisonide cream",
+      "drugClass": "Low/mild-potency topical steroid",
+      "dose": "Thin layer once daily in short courses.",
+      "note": "Reduces inflammation/scaling. Avoid prolonged potent steroid on the face."
+    },
+    {
+      "disease": "Pityriasis Alba",
+      "category": "adult",
+      "section": "Steroid-sparing Alternative",
+      "name": "Elidel cream (pimecrolimus) / Tacrolimus ointment",
+      "drugClass": "Topical calcineurin inhibitor",
+      "dose": "Apply twice daily.",
+      "note": "Preferred for facial/long-term use — no skin-atrophy risk. Transient stinging is common."
+    },
+    {
+      "disease": "Herpes Labialis",
+      "category": "adult",
+      "section": "Topical Antiviral",
+      "name": "Acyclovir 5% cream / Zovirax cream",
+      "drugClass": "Topical aciclovir",
+      "dose": "Apply 5 times daily for 4–5 days, starting at the prodrome.",
+      "note": "Modest benefit; most useful if started very early."
+    },
+    {
+      "disease": "Herpes Labialis",
+      "category": "adult",
+      "section": "Systemic Antiviral (frequent / severe)",
+      "name": "Zovirax 400 mg (aciclovir)",
+      "drugClass": "Oral antiviral",
+      "dose": "400 mg three times daily for 5–7 days; start at the prodrome.",
+      "note": "More effective than topical for frequent/severe attacks. Valaciclovir is an alternative. Consider suppressive therapy if very frequent."
+    },
+    {
+      "disease": "Tinea Versicolor",
+      "category": "adult",
+      "section": "Limited Disease (Topical)",
+      "name": "Dermatin cream (clotrimazole) / Miconaz (miconazole) / Lamisil cream (terbinafine)",
+      "drugClass": "Topical antifungal",
+      "dose": "Apply once–twice daily for 2–4 weeks.",
+      "note": "First-line for small areas. Add a ketoconazole shampoo as a body wash."
+    },
+    {
+      "disease": "Tinea Versicolor",
+      "category": "adult",
+      "section": "Extensive Disease (Shampoo + Systemic)",
+      "name": "Nizapex / Nizoral shampoo (ketoconazole)",
+      "drugClass": "Antifungal shampoo / body wash",
+      "dose": "Apply to wet skin, leave 5–10 min, then rinse — daily for 1–2 weeks.",
+      "note": "Use over the whole affected area (selenium sulfide is an alternative). Good for prophylaxis monthly."
+    },
+    {
+      "disease": "Tinea Versicolor",
+      "category": "adult",
+      "section": "Extensive Disease (Shampoo + Systemic)",
+      "name": "Diflucan 150 mg (fluconazole)",
+      "drugClass": "Oral antifungal",
+      "dose": "150 mg weekly for 2–4 weeks.",
+      "note": "For widespread/recurrent disease."
+    },
+    {
+      "disease": "Tinea Versicolor",
+      "category": "adult",
+      "section": "Extensive Disease (Shampoo + Systemic)",
+      "name": "Flucoral / Fungican (oral azole)",
+      "drugClass": "Oral antifungal",
+      "dose": "Two capsules, then repeat after 1 week.",
+      "note": "Alternative systemic course for extensive disease. (Terbinafine is NOT effective here.)"
+    },
+    {
+      "disease": "Erythrasma",
+      "category": "adult",
+      "section": "Topical Antibiotic (First-line)",
+      "name": "Fucidin (fusidic acid) cream",
+      "drugClass": "Topical antibiotic",
+      "dose": "Apply twice daily for ~2 weeks.",
+      "note": "Topical clindamycin/erythromycin or an antibacterial wash are alternatives."
+    },
+    {
+      "disease": "Erythrasma",
+      "category": "adult",
+      "section": "Systemic Antibiotic (extensive / refractory)",
+      "name": "Clarithro 500 mg (clarithromycin)",
+      "drugClass": "Macrolide antibiotic",
+      "dose": "500 mg (single dose or BID short course).",
+      "note": "For widespread or refractory disease. Erythromycin is the classic alternative."
+    },
+    {
+      "disease": "Tinea Corporis / Cruris",
+      "category": "adult",
+      "section": "Localised Disease (Topical)",
+      "name": "Lamisil cream (terbinafine)",
+      "drugClass": "Topical antifungal — first-line",
+      "dose": "Apply once–twice daily for 2–4 weeks, continuing 1–2 weeks after the rash clears.",
+      "note": "Clotrimazole/miconazole are alternatives. Treat a margin of normal-looking skin too."
+    },
+    {
+      "disease": "Tinea Corporis / Cruris",
+      "category": "adult",
+      "section": "Extensive / Refractory (Systemic)",
+      "name": "Lamisil 250 mg or Terbin 250 mg (terbinafine)",
+      "drugClass": "Oral antifungal",
+      "dose": "250 mg once daily for 1–4 weeks (typically 2–4 weeks).",
+      "note": "For widespread disease or topical failure. Itraconazole/fluconazole are alternatives."
+    },
+    {
+      "disease": "Tinea Corporis / Cruris",
+      "category": "adult",
+      "section": "Prevention",
+      "name": "Hygiene measures",
+      "drugClass": "Adjunct",
+      "dose": "Loose cotton clothing; dry the groin/feet thoroughly; do not share towels.",
+      "note": "Treat tinea pedis and tinea of nails as a reservoir to prevent recurrence."
+    },
+    {
+      "disease": "Tinea Pedis",
+      "category": "adult",
+      "section": "Topical Antifungal (First-line)",
+      "name": "Miconaz powder (miconazole)",
+      "drugClass": "Topical antifungal powder",
+      "dose": "Apply twice daily to feet, web spaces and into shoes/socks.",
+      "note": "Powder keeps the web spaces dry. Terbinafine/clotrimazole creams are also effective over 1–4 weeks."
+    },
+    {
+      "disease": "Tinea Pedis",
+      "category": "adult",
+      "section": "Systemic (refractory / moccasin / with nails)",
+      "name": "Lamisil 250 mg (terbinafine)",
+      "drugClass": "Oral antifungal",
+      "dose": "250 mg once daily for 1–2 weeks (longer for moccasin type).",
+      "note": "For extensive/resistant disease or coexisting onychomycosis."
+    },
+    {
+      "disease": "Tinea Pedis",
+      "category": "adult",
+      "section": "Foot Care",
+      "name": "Hygiene measures",
+      "drugClass": "Adjunct",
+      "dose": "Dry between toes, breathable footwear, change socks daily, treat shoes.",
+      "note": "Reduces recurrence and reinfection of the groin."
+    },
+    {
+      "disease": "Onychomycosis",
+      "category": "adult",
+      "section": "Topical (superficial / early / oral contraindicated)",
+      "name": "Fungibacid nail solution",
+      "drugClass": "Topical antifungal nail solution",
+      "dose": "Apply to affected nails once daily; continue for months (about a month minimum, longer until grown out).",
+      "note": "For superficial/early disease or as an adjunct; cure rates lower than oral."
+    },
+    {
+      "disease": "Onychomycosis",
+      "category": "adult",
+      "section": "Systemic (confirmed dermatophyte)",
+      "name": "Lamisil 250 mg (terbinafine)",
+      "drugClass": "Oral antifungal — first-line",
+      "dose": "250 mg once daily — fingernails ~6 weeks, toenails ~12 weeks.",
+      "note": "Confirm the diagnosis first; consider baseline LFTs. (Itraconazole pulses are an alternative.)"
+    },
+    {
+      "disease": "Sunburn",
+      "category": "adult",
+      "section": "Topical Soothing / Anti-burn",
+      "name": "Silverburn cream (silver sulfadiazine)",
+      "drugClass": "Topical antimicrobial — broken/blistered skin",
+      "dose": "Apply twice daily to de-roofed blisters/broken skin.",
+      "note": "Prevents infection of broken skin. Avoid on the face and in sulfa allergy; not for large areas long term."
+    },
+    {
+      "disease": "Sunburn",
+      "category": "adult",
+      "section": "Topical Soothing / Anti-burn",
+      "name": "Mebo / Biaphine (trolamine) / Peano Balm / Fito cream",
+      "drugClass": "Burn-soothing emollient",
+      "dose": "Apply to intact erythematous skin as needed.",
+      "note": "Soothe and hydrate. Cool compresses and aloe vera also help."
+    },
+    {
+      "disease": "Sunburn",
+      "category": "adult",
+      "section": "Systemic Analgesia",
+      "name": "Melocam 7.5 mg (meloxicam)",
+      "drugClass": "NSAID",
+      "dose": "7.5 mg once daily with food.",
+      "note": "Reduces pain/inflammation; ensure good hydration. Paracetamol is an alternative/adjunct."
+    },
+    {
+      "disease": "Scabies",
+      "category": "adult",
+      "section": "Topical Scabicide (First-line)",
+      "name": "Ectomethrin (permethrin)",
+      "drugClass": "Topical scabicide",
+      "dose": "2.5% for children, 5% for adults — apply to the WHOLE body, leave on 8–12 h (overnight), then wash off; REPEAT after 7 days.",
+      "note": "Treat every household/close contact at the same time. Reapply to hands after washing."
+    },
+    {
+      "disease": "Scabies",
+      "category": "adult",
+      "section": "Topical Scabicide (First-line)",
+      "name": "Plex anti-scabies soap",
+      "drugClass": "Adjunct cleansing wash",
+      "dose": "Use as a wash.",
+      "note": "Adjunct only — NOT a substitute for permethrin."
+    },
+    {
+      "disease": "Scabies",
+      "category": "adult",
+      "section": "Oral (extensive / crusted / failed topical)",
+      "name": "Iverzine 6 mg (ivermectin)",
+      "drugClass": "Oral antiparasitic",
+      "dose": "Single oral dose (~200 mcg/kg), REPEAT after 1–2 weeks.",
+      "note": "For crusted/widespread disease or treatment failure. Take with food."
+    },
+    {
+      "disease": "Scabies",
+      "category": "adult",
+      "section": "Itch, Contacts & Hygiene",
+      "name": "Zyrtec syrup 100 mL (children) / Zyrtec 10 mg tab (adults)",
+      "drugClass": "Antihistamine (cetirizine)",
+      "dose": "Age-based once daily.",
+      "note": "For post-scabetic itch (may continue weeks after cure). A mild steroid/emollient also helps."
+    },
+    {
+      "disease": "Scabies",
+      "category": "adult",
+      "section": "Itch, Contacts & Hygiene",
+      "name": "Decontamination",
+      "drugClass": "Adjunct",
+      "dose": "Machine-wash bedding/clothing hot (≥ 60°C) and hot-iron, or seal in a bag for 72 h.",
+      "note": "Treat all contacts the same day to prevent re-infestation."
+    },
+    {
+      "disease": "Heel Fissures",
+      "category": "adult",
+      "section": "Topical Emollient / Keratolytic",
+      "name": "Foot Smart cream / Fitamart cream",
+      "drugClass": "Urea / keratolytic moisturiser",
+      "dose": "Apply twice daily to the heels (best after soaking and filing the callus).",
+      "note": "Softens hyperkeratosis and heals fissures. Occlude overnight with cotton socks for better effect."
+    },
+    {
+      "disease": "Warts (Verruca)",
+      "category": "adult",
+      "section": "Topical Keratolytic (First-line)",
+      "name": "Collomak solution 10 mL / Callo paint 20%",
+      "drugClass": "Salicylic acid (± lactic acid) — chemical keratolytic",
+      "dose": "Apply once daily to the wart only (see steps); review every few days.",
+      "note": "Be patient — typically 6–12 weeks. Cryotherapy can be combined."
+    },
+    {
+      "disease": "Acne Vulgaris",
+      "category": "adult",
+      "section": "Skincare / Cleanser",
+      "name": "Avène Cleanance gel",
+      "drugClass": "Non-comedogenic cleanser",
+      "dose": "Twice daily.",
+      "note": "Gentle cleansing; avoid scrubbing. Use an oil-free moisturiser and sunscreen."
+    },
+    {
+      "disease": "Acne Vulgaris",
+      "category": "adult",
+      "section": "Topical Therapy",
+      "name": "Acretin / Tretinoin 0.025%",
+      "drugClass": "Topical retinoid",
+      "dose": "A pea-sized amount at night to dry skin.",
+      "note": "Comedolytic; expect initial dryness/irritation; photosensitises (use sunscreen). AVOID in pregnancy/breastfeeding."
+    },
+    {
+      "disease": "Acne Vulgaris",
+      "category": "adult",
+      "section": "Topical Therapy",
+      "name": "Acne-biotic lotion 15 mL / Clinda-sol gel (clindamycin)",
+      "drugClass": "Topical antibiotic",
+      "dose": "Apply twice daily.",
+      "note": "Use WITH benzoyl peroxide/retinoid — never alone — to limit resistance, for ≤ 12 weeks."
+    },
+    {
+      "disease": "Acne Vulgaris",
+      "category": "adult",
+      "section": "Adjunct",
+      "name": "Vita-Zinc caps",
+      "drugClass": "Zinc supplement",
+      "dose": "Once daily.",
+      "note": "Adjunct with modest evidence for inflammatory acne."
+    },
+    {
+      "disease": "Striae (Stretch Marks)",
+      "category": "adult",
+      "section": "Topical Therapy",
+      "name": "Biobalance stretch-mark cream",
+      "drugClass": "Emollient / centella-type cream",
+      "dose": "Massage in twice daily.",
+      "note": "Hydrates; best used early and consistently. Massage itself may help."
+    },
+    {
+      "disease": "Striae (Stretch Marks)",
+      "category": "adult",
+      "section": "Topical Therapy",
+      "name": "Bepanthen cream + Adapalene gel",
+      "drugClass": "Dexpanthenol + topical retinoid",
+      "dose": "Apply at night to early (red) striae.",
+      "note": "The retinoid may improve early striae. Do NOT use in pregnancy/breastfeeding."
+    },
+    {
+      "disease": "Community-Acquired Pneumonia (Mild)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Amoxicillin + Clarithromycin",
+      "drugClass": "Standard OPD (5–7 days)",
+      "dose": "Amoxicillin 1g TID + Clarithromycin 500mg BID.",
+      "note": ""
+    },
+    {
+      "disease": "Community-Acquired Pneumonia (Mild)",
+      "category": "adult",
+      "section": "Treatment Protocol",
+      "name": "Doxycycline",
+      "drugClass": "Alternative / Macrolide resistant",
+      "dose": "100 mg OD × 7 days. Covers atypicals well.",
+      "note": ""
+    },
+    {
+      "disease": "Croup (Laryngotracheobronchitis)",
+      "category": "peds",
+      "section": "Treatment Protocol",
+      "name": "Dexamethasone",
+      "drugClass": "Corticosteroid — All severity levels",
+      "dose": "0.15 mg/kg oral/IM (max 10 mg). Single dose.",
+      "note": ""
+    },
+    {
+      "disease": "Croup (Laryngotracheobronchitis)",
+      "category": "peds",
+      "section": "Treatment Protocol",
+      "name": "Nebulised Adrenaline (Epinephrine)",
+      "drugClass": "Moderate–severe croup",
+      "dose": "0.5 mL/kg of 1:1000 (max 5 mL) nebulised. Observe 2–4h (rebound risk).",
+      "note": ""
+    },
+    {
+      "disease": "Paediatric Pneumonia (CAP)",
+      "category": "peds",
+      "section": "Antibiotic Therapy — Egyptian Trade Names",
+      "name": "Amoxicillin — outpatient first-line ≥ 3 mo",
+      "drugClass": "Hi-Penn®, Amoxil®, E-Mox®",
+      "dose": "80–90 mg/kg/day PO in 2–3 divided doses × 5 days (uncomplicated). 7–10 days if severe.",
+      "note": "Adequate coverage for pneumococcus including most penicillin-non-susceptible strains at high dose."
+    },
+    {
+      "disease": "Paediatric Pneumonia (CAP)",
+      "category": "peds",
+      "section": "Antibiotic Therapy — Egyptian Trade Names",
+      "name": "Amoxicillin-clavulanate — aspiration, complicated, severe",
+      "drugClass": "Augmentin®, Hibiotic®, E-Moxclav®",
+      "dose": "90 mg/kg/day (amoxicillin component) PO BID × 7–10 days.",
+      "note": ""
+    },
+    {
+      "disease": "Paediatric Pneumonia (CAP)",
+      "category": "peds",
+      "section": "Antibiotic Therapy — Egyptian Trade Names",
+      "name": "Azithromycin — atypical (M. pneumoniae) > 5 y",
+      "drugClass": "Zithromax®, Zomax®, Azomycin®",
+      "dose": "10 mg/kg (max 500 mg) OD × 1 → 5 mg/kg OD × 4 days. OR single 30 mg/kg.",
+      "note": "Adjunct or alternative when atypical suspected: prolonged dry cough, school-aged, headache, normal/mild WBC."
+    },
+    {
+      "disease": "Paediatric Pneumonia (CAP)",
+      "category": "peds",
+      "section": "Antibiotic Therapy — Egyptian Trade Names",
+      "name": "Ampicillin IV ± Gentamicin — admitted infants < 3 mo",
+      "drugClass": "Pentrexyl®, Hibiocyl® + Garamycin®",
+      "dose": "Ampicillin 50 mg/kg q6h IV. Gentamicin 5 mg/kg OD IV (monitor levels).",
+      "note": ""
+    },
+    {
+      "disease": "Paediatric Pneumonia (CAP)",
+      "category": "peds",
+      "section": "Antibiotic Therapy — Egyptian Trade Names",
+      "name": "Ceftriaxone IV — severe / complicated CAP",
+      "drugClass": "Rocephin®, Cefaxone®",
+      "dose": "50–80 mg/kg OD IV (max 2 g). Add vancomycin (Vancocin® 15 mg/kg q6h) if MRSA / necrotising / empyema.",
+      "note": ""
+    },
+    {
+      "disease": "Paediatric Pneumonia (CAP)",
+      "category": "peds",
+      "section": "Antibiotic Therapy — Egyptian Trade Names",
+      "name": "Adjuncts",
+      "drugClass": "Supportive care",
+      "dose": "O₂ to keep SpO₂ ≥ 92%. Paracetamol/ibuprofen for fever. Adequate hydration (oral first; isotonic IV maintenance only if dehydrated). Continue feeds. Chest physio NOT recommended.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Otitis Media",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Paracetamol ± Ibuprofen — analgesia first",
+      "drugClass": "Cetal®, Adol®, Panadol® (paracetamol); Brufen®, Profinal® (ibuprofen)",
+      "dose": "Paracetamol 15 mg/kg q4–6h PO (max 60 mg/kg/day). Ibuprofen 5–10 mg/kg q6–8h PO (max 40 mg/kg/day). Combine for severe pain.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Otitis Media",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Amoxicillin — first-line antibiotic",
+      "drugClass": "Hi-Penn®, Amoxil®, E-Mox®",
+      "dose": "High-dose: 80–90 mg/kg/day PO in 2 divided doses × 5–10 days (5 d if ≥ 2 y & mild; 10 d if < 2 y, perforated, or recurrent).",
+      "note": "High dose chosen to cover penicillin-non-susceptible pneumococcus."
+    },
+    {
+      "disease": "Acute Otitis Media",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Amoxicillin-clavulanate — recent antibiotic or treatment failure",
+      "drugClass": "Augmentin®, Hibiotic®, E-Moxclav®",
+      "dose": "90 mg/kg/day amoxicillin component PO BID × 10 days. Use the 14:1 formulation to limit diarrhoea.",
+      "note": "First-line if amoxicillin given in last 30 days, concomitant conjunctivitis (H. influenzae), or failure of amoxicillin at 48–72 h."
+    },
+    {
+      "disease": "Acute Otitis Media",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Cefuroxime axetil / Cefdinir — penicillin allergy (non-severe)",
+      "drugClass": "Zinnat®, Cefuzime® / Omnicef®",
+      "dose": "Cefuroxime: 30 mg/kg/day PO BID × 10 d. Cefdinir: 14 mg/kg/day PO OD or BID × 10 d.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Otitis Media",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Azithromycin — severe penicillin allergy only",
+      "drugClass": "Zithromax®, Zomax®, Azomycin®",
+      "dose": "10 mg/kg OD × 1, then 5 mg/kg OD × 4 days. Or single-dose 30 mg/kg.",
+      "note": "Higher failure rate due to pneumococcal resistance — reserve for IgE-mediated penicillin allergy."
+    },
+    {
+      "disease": "Acute Gastroenteritis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "ORS (Oral Rehydration Salts) — low-osmolarity WHO formula",
+      "drugClass": "Rehydran-N®, Hydrosafe®, WHO-ORS®",
+      "dose": "No dehydration: 5–10 mL/kg after each loose stool. Some dehydration: 50–100 mL/kg over 4 h (5 mL every 1–2 min). Continue breastfeeding throughout.",
+      "note": "Low-osmolarity ORS (245 mOsm/L) superior — reduces stool output and vomiting (Lancet 2002)."
+    },
+    {
+      "disease": "Acute Gastroenteritis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Zinc sulfate",
+      "drugClass": "Zincovit®, Zinconia® drops/syrup — WHO essential",
+      "dose": "< 6 mo: 10 mg OD × 10–14 days. ≥ 6 mo: 20 mg OD × 10–14 days.",
+      "note": "Reduces duration of diarrhoea by ~25% and recurrence over the next 2–3 months (WHO 2004 meta-analysis)."
+    },
+    {
+      "disease": "Acute Gastroenteritis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Ondansetron (oral disintegrating)",
+      "drugClass": "Zofran ODT®, Danset®, Ondaron® — single-dose antiemetic",
+      "dose": "8–15 kg: 2 mg ODT. 15–30 kg: 4 mg ODT. > 30 kg: 8 mg ODT. Single dose before ORS trial.",
+      "note": "Single dose facilitates oral rehydration and reduces IV fluids/admission (NEJM 2006). Avoid repeat dosing."
+    },
+    {
+      "disease": "Acute Gastroenteritis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Nitazoxanide",
+      "drugClass": "Nanazoxide®, Paramax® — specific antiprotozoal",
+      "dose": "1–3 y: 100 mg BD × 3 d. 4–11 y: 200 mg BD × 3 d. ≥ 12 y: 500 mg BD × 3 d. Take with food.",
+      "note": "For confirmed cryptosporidiosis, giardiasis, and shortens rotavirus diarrhoea."
+    },
+    {
+      "disease": "Acute Gastroenteritis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "IV resuscitation — for shock",
+      "drugClass": "0.9% NaCl or Lactated Ringer’s",
+      "dose": "20 mL/kg bolus over 10–15 min. Reassess. Repeat × 1–2. Maintenance after correction: Holliday-Segar.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Gastroenteritis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Azithromycin (if dysentery / typhoid suspected)",
+      "drugClass": "Zithromax®, Zomax®, Azomycin® — first-line in Egypt",
+      "dose": "10 mg/kg OD × 3 days (Shigella) or 20 mg/kg OD × 5 days (typhoid). Max 500 mg/day.",
+      "note": "Ciprofloxacin (Ciprobay®) resistance now widespread in Egypt — azithromycin preferred."
+    },
+    {
+      "disease": "Functional Constipation",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Macrogol 3350 (PEG) — first-line disimpaction AND maintenance",
+      "drugClass": "Movicol Junior®, Forlax Junior®, Trans-Pego®",
+      "dose": "Disimpaction: 1–1.5 g/kg/day PO × 3–6 days (escalate sachets daily; max ~8 sachets/day for older children). Maintenance: 0.4–0.8 g/kg/day to achieve 1 soft stool/day. Continue ≥ 6 months and overlap with toilet training.",
+      "note": "Superior to lactulose and stimulants (Cochrane 2016). Tasteless once dissolved in water/juice."
+    },
+    {
+      "disease": "Functional Constipation",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Lactulose — alternative when PEG unavailable or < 6 months",
+      "drugClass": "Duphalac®, Lactipure®, Lactiplus®",
+      "dose": "1–2 mL/kg OD–BD (max 60 mL/day). Slower onset (48 h) than PEG; less effective for disimpaction.",
+      "note": ""
+    },
+    {
+      "disease": "Functional Constipation",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Bisacodyl / Senna — rescue stimulant",
+      "drugClass": "Dulcolax®, Laxoberon® / Sennalax®, X-Prep®",
+      "dose": "Bisacodyl 5 mg PO ON (3–10 y) or 5–10 mg (> 10 y), short courses only. Senna syrup 8.8 mg/5 mL: 2.5–5 mL OD.",
+      "note": "Short rescue only. Not for routine use — risk of dependence and abdominal cramps."
+    },
+    {
+      "disease": "Functional Constipation",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Glycerin suppositories — infants < 12 mo",
+      "drugClass": "Glycerin suppository® paediatric",
+      "dose": "1 paediatric suppository PR PRN.",
+      "note": ""
+    },
+    {
+      "disease": "Functional Constipation",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Behavioural & dietary",
+      "drugClass": "Cornerstone of therapy",
+      "dose": "Scheduled toilet sitting 5–10 min after meals (gastrocolic reflex). Reward charts. Fibre (age + 5 g/day). Adequate fluid. Reduce cow’s milk to ≤ 500 mL/day in toddlers. Physical activity.",
+      "note": ""
+    },
+    {
+      "disease": "Threadworms (Enterobiasis)",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Mebendazole — first-line ≥ 6 mo",
+      "drugClass": "Vermox®, Antiox®",
+      "dose": "100 mg PO × 1 — repeat at 2 weeks. Whole household treated simultaneously.",
+      "note": "Single tablet, chewable or with food. Pregnancy: avoid first trimester (use pyrantel pamoate alternative)."
+    },
+    {
+      "disease": "Threadworms (Enterobiasis)",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Albendazole — alternative",
+      "drugClass": "Alzental®, Bandazol®, Zentel®",
+      "dose": "< 2 y: 200 mg PO × 1, repeat in 2 weeks. ≥ 2 y: 400 mg PO × 1, repeat in 2 weeks.",
+      "note": ""
+    },
+    {
+      "disease": "Threadworms (Enterobiasis)",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Pyrantel pamoate — pregnancy / < 6 mo",
+      "drugClass": "Combantrin®, Helmex®",
+      "dose": "11 mg/kg PO × 1 (max 1 g), repeat in 2 weeks.",
+      "note": ""
+    },
+    {
+      "disease": "Threadworms (Enterobiasis)",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Hygiene package — non-negotiable",
+      "drugClass": "Re-infection prevention",
+      "dose": "Bath each morning (washes eggs from perineum). Cut + scrub fingernails. Treat all household members the same day. Hot-wash (≥ 60 °C) bed linen, towels, nightclothes on day 1 and day 14. Vacuum bedrooms; damp-dust toys. Discourage thumb-sucking and nail-biting.",
+      "note": ""
+    },
+    {
+      "disease": "Neonatal Jaundice",
+      "category": "peds",
+      "section": "Treatment — Egyptian Practice",
+      "name": "Intensive phototherapy — first-line",
+      "drugClass": "LED blue light 460–490 nm, irradiance > 30 µW/cm²/nm",
+      "dose": "Threshold per AAP 2022 hour-specific curves (separate lines by gestational age and risk factors). Naked except diaper + eye shields. Continuous (interrupt briefly for feeds only).",
+      "note": "Reassess TSB at 4–6 h. Hydration: continue breastfeeding ± supplementation if > 10% weight loss."
+    },
+    {
+      "disease": "Neonatal Jaundice",
+      "category": "peds",
+      "section": "Treatment — Egyptian Practice",
+      "name": "IVIG (intravenous immunoglobulin) — isoimmune haemolysis",
+      "drugClass": "Octagam®, Privigen®",
+      "dose": "0.5–1 g/kg IV over 2 h. Repeat at 12 h if continued haemolysis.",
+      "note": "For DAT-positive Rh or ABO incompatibility when TSB rising despite intensive phototherapy."
+    },
+    {
+      "disease": "Neonatal Jaundice",
+      "category": "peds",
+      "section": "Treatment — Egyptian Practice",
+      "name": "Exchange transfusion — refractory / severe",
+      "drugClass": "Double-volume exchange (160 mL/kg)",
+      "dose": "If TSB on/above exchange line of AAP 2022 nomogram, or features of acute bilirubin encephalopathy (hypertonia, opisthotonus, high-pitched cry).",
+      "note": "NICU-only. Cross-match O Rh-negative blood. Monitor for thrombocytopenia, hypocalcaemia, hypoglycaemia."
+    },
+    {
+      "disease": "Neonatal Jaundice",
+      "category": "peds",
+      "section": "Treatment — Egyptian Practice",
+      "name": "Ursodeoxycholic acid — cholestatic / prolonged conjugated",
+      "drugClass": "Ursofalk®, Ursocol®",
+      "dose": "10–20 mg/kg/day PO in 2–3 divided doses.",
+      "note": "Adjunct in neonatal cholestasis once biliary atresia excluded."
+    },
+    {
+      "disease": "Atopic Dermatitis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Emollients — apply liberally and often",
+      "drugClass": "Cetaphil® cream/lotion, QV® cream, Aveeno® cream, white soft paraffin",
+      "dose": "≥ 250 g/week (child), ≥ 500 g/week (adolescent). Apply 3–4 times/day and after every wash. Pat dry, do not rub.",
+      "note": "Use as soap substitute (Cetaphil® cleanser). Avoid fragranced products. Continue indefinitely even in remission."
+    },
+    {
+      "disease": "Atopic Dermatitis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Hydrocortisone 1% — mild flares, face/flexures",
+      "drugClass": "Cortimed®, Mygdalon®, Hydrocort®",
+      "dose": "Thin layer to active eczema OD–BD × 5–7 days. Use fingertip unit (one FTU covers area of two adult palms).",
+      "note": ""
+    },
+    {
+      "disease": "Atopic Dermatitis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Mometasone 0.1% / Betamethasone valerate 0.025% — moderate body flares",
+      "drugClass": "Borgasone®, Elocon® / Betaderm®, Betnovate-RD®",
+      "dose": "OD to body lesions × 7–14 days. Step down promptly. Avoid face/flexures.",
+      "note": ""
+    },
+    {
+      "disease": "Atopic Dermatitis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Tacrolimus 0.03% ointment — steroid-sparing, face/flexures",
+      "drugClass": "Protopic 0.03%®",
+      "dose": "≥ 2 y: thin layer BD × up to 6 weeks during flare. Then maintenance 2–3 times/week (proactive therapy).",
+      "note": "Transient stinging on application — pretreat with emollient. Avoid in active viral skin infection."
+    },
+    {
+      "disease": "Atopic Dermatitis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Anti-staphylococcal cover — clinically infected eczema",
+      "drugClass": "Flucloxacillin (Floxapen®, Floxocin®); cefalexin (Keflex®, Ospexin®); fusidic acid topical (Fucidin® cream)",
+      "dose": "Flucloxacillin 25 mg/kg QID PO × 7 days. Topical fusidic acid BD × 5–7 days for limited disease only (resistance rising — short courses).",
+      "note": ""
+    },
+    {
+      "disease": "Atopic Dermatitis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Oral antihistamine — sleep, not for itch",
+      "drugClass": "Chlorpheniramine (Allertal®, Histadine®); hydroxyzine (Atarax®)",
+      "dose": "Chlorpheniramine 1–2 mg PO ON. Hydroxyzine 1 mg/kg ON. Use for sedation when sleep disturbed; non-sedating antihistamines NOT useful for atopic itch.",
+      "note": ""
+    },
+    {
+      "disease": "Atopic Dermatitis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Wet wraps — severe acute flare",
+      "drugClass": "Bandage technique",
+      "dose": "Apply emollient ± topical steroid → moist layer of tubular bandage → dry outer layer. Leave 2–12 h. Up to 3 days during severe flare. Specialist supervision for face/widespread use.",
+      "note": ""
+    },
+    {
+      "disease": "Atopic Dermatitis",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Refer to dermatology if",
+      "drugClass": "Specialist escalation",
+      "dose": "Severe disease not responding to optimised topicals → phototherapy (NB-UVB), ciclosporin (Sandimmun®), methotrexate, or dupilumab (Dupixent® — licensed ≥ 6 mo, monoclonal anti-IL-4Rα).",
+      "note": ""
+    },
+    {
+      "disease": "Impetigo",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Hydrogen peroxide 1% cream — localised non-bullous",
+      "drugClass": "Crystacide®",
+      "dose": "Apply BD–TID × 5 days.",
+      "note": "NICE first-line — comparable efficacy to topical antibiotics for limited disease."
+    },
+    {
+      "disease": "Impetigo",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Fusidic acid 2% cream — localised, antiseptic failed",
+      "drugClass": "Fucidin® cream",
+      "dose": "Apply TID × 5 days (max 7 days). Soak off crusts with warm water first.",
+      "note": "Egyptian fusidic acid resistance is rising — limit to short course, avoid for recurrent disease."
+    },
+    {
+      "disease": "Impetigo",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Mupirocin 2% ointment — alternative topical / nasal decolonisation",
+      "drugClass": "Bactroban®, Mupirax®",
+      "dose": "Apply TID × 5 days. Nasal carriage decolonisation: 2× daily intranasal × 5 days.",
+      "note": ""
+    },
+    {
+      "disease": "Impetigo",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Flucloxacillin — widespread / bullous / systemic",
+      "drugClass": "Floxapen®, Floxocin®",
+      "dose": "12.5–25 mg/kg QID PO × 5–7 days (max 500 mg QID).",
+      "note": ""
+    },
+    {
+      "disease": "Impetigo",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Cefadroxil / Cephalexin — alternative oral",
+      "drugClass": "Curisafe®, Duricef® / Keflex®, Ospexin®",
+      "dose": "Cefadroxil 30 mg/kg OD × 5 d. Cephalexin 25–50 mg/kg/day in 2–4 divided doses × 5–7 d.",
+      "note": ""
+    },
+    {
+      "disease": "Impetigo",
+      "category": "peds",
+      "section": "Treatment — Egyptian Trade Names",
+      "name": "Clindamycin — penicillin allergy / suspected MRSA",
+      "drugClass": "Dalacin C®, Clindam®",
+      "dose": "10 mg/kg TID PO (max 450 mg/dose) × 5–7 days.",
+      "note": ""
+    },
+    {
+      "disease": "Paediatric UTI",
+      "category": "peds",
+      "section": "Antibiotic Therapy — Weight-based",
+      "name": "Trimethoprim",
+      "drugClass": "Oral — Uncomplicated",
+      "dose": "4 mg/kg BD (max 200 mg BD) × 3–7 days.",
+      "note": ""
+    },
+    {
+      "disease": "Paediatric UTI",
+      "category": "peds",
+      "section": "Antibiotic Therapy — Weight-based",
+      "name": "Ceftriaxone IV",
+      "drugClass": "IV — Urosepsis / infant < 3 months",
+      "dose": "50–80 mg/kg IV OD (max 2 g). Add ampicillin for < 3 months.",
+      "note": ""
+    },
+    {
+      "disease": "Bacterial Meningitis",
+      "category": "peds",
+      "section": "Emergency Treatment",
+      "name": "Ceftriaxone IV",
+      "drugClass": "Empirical antibiotic — First-line (> 3 months)",
+      "dose": "80–100 mg/kg IV OD (max 4 g/day) × 7–14 days.",
+      "note": ""
+    },
+    {
+      "disease": "Bacterial Meningitis",
+      "category": "peds",
+      "section": "Emergency Treatment",
+      "name": "Dexamethasone",
+      "drugClass": "Adjunctive — Reduces neurological sequelae",
+      "dose": "0.15 mg/kg IV q6h × 4 days. Start with or before first antibiotic dose.",
+      "note": ""
+    },
+    {
+      "disease": "Type 1 Diabetes",
+      "category": "peds",
+      "section": "Insulin Therapy",
+      "name": "Basal-bolus regimen",
+      "drugClass": "Standard management",
+      "dose": "Total daily dose: 0.5–1 U/kg/day. 50% basal (glargine/detemir) + 50% bolus with meals.",
+      "note": ""
+    },
+    {
+      "disease": "Type 1 Diabetes",
+      "category": "peds",
+      "section": "Insulin Therapy",
+      "name": "CSII (Insulin pump)",
+      "drugClass": "Continuous subcutaneous insulin infusion",
+      "dose": "For: HbA1c > 69 mmol/mol, frequent hypoglycaemia, infants. Combine with CGM.",
+      "note": ""
+    },
+    {
+      "disease": "Tonsillitis",
+      "category": "peds",
+      "section": "Antipyretics / Analgesia",
+      "name": "Brufen 100 mg/5 mL (Ibuprofen)",
+      "drugClass": "NSAID antipyretic",
+      "dose": "5–10 mg/kg every 6–8 h PRN.",
+      "note": "AVOID under 6 months (and in dehydration). Take with food."
+    },
+    {
+      "disease": "Tonsillitis",
+      "category": "peds",
+      "section": "Antipyretics / Analgesia",
+      "name": "Contafever 200 mg (Ibuprofen)",
+      "drugClass": "NSAID antipyretic",
+      "dose": "Weight-based, every 6–8 h.",
+      "note": "Alternative ibuprofen strength for older children."
+    },
+    {
+      "disease": "Tonsillitis",
+      "category": "peds",
+      "section": "Antipyretics / Analgesia",
+      "name": "Cetal 120 mg / Temporal (Paracetamol)",
+      "drugClass": "Antipyretic / analgesic",
+      "dose": "15 mg/kg every 4–6 h (max 4 doses/day).",
+      "note": "First-line; safe from birth at correct dose. May alternate with ibuprofen if distressed."
+    },
+    {
+      "disease": "Tonsillitis",
+      "category": "peds",
+      "section": "Antipyretics / Analgesia",
+      "name": "Dolphin 12.5 mg suppository",
+      "drugClass": "Antipyretic suppository",
+      "dose": "Per product/age.",
+      "note": "Useful when vomiting or refusing oral."
+    },
+    {
+      "disease": "Tonsillitis",
+      "category": "peds",
+      "section": "Antipyretics / Analgesia",
+      "name": "Injectamol 100 mL vial (IV Paracetamol)",
+      "drugClass": "IV antipyretic — high fever",
+      "dose": "15 mg/kg IV infusion.",
+      "note": "Reserve for high/refractory fever; combine with tepid sponging / cold compress. Avoid over-cooling/shivering."
+    },
+    {
+      "disease": "Tonsillitis",
+      "category": "peds",
+      "section": "Antibiotics — Mild / Catarrhal Bacterial",
+      "name": "Unasyn 250 mg/5 mL (Ampicillin/Sulbactam)",
+      "drugClass": "Aminopenicillin + BLI — oral",
+      "dose": "Weight-based BID.",
+      "note": "Do allergy check first. Avoid if EBV suspected."
+    },
+    {
+      "disease": "Tonsillitis",
+      "category": "peds",
+      "section": "Antibiotics — Mild / Catarrhal Bacterial",
+      "name": "Xithrone 200 mg/5 mL (Azithromycin)",
+      "drugClass": "Macrolide — penicillin allergy",
+      "dose": "10 mg/kg OD × 3 days.",
+      "note": "Option in true penicillin allergy."
+    },
+    {
+      "disease": "Tonsillitis",
+      "category": "peds",
+      "section": "Antibiotics — Mild / Catarrhal Bacterial",
+      "name": "Hibiotic 475 mg/5 mL (Amoxicillin/Clavulanate)",
+      "drugClass": "Aminopenicillin + BLI",
+      "dose": "Dose by amoxicillin component, BID.",
+      "note": "Broader cover for catarrhal/recurrent cases. Avoid if EBV suspected."
+    },
+    {
+      "disease": "Tonsillitis",
+      "category": "peds",
+      "section": "Antibiotics — Follicular / Severe",
+      "name": "Unictam / Unasyn 750–1500 mg vial",
+      "drugClass": "Ampicillin/Sulbactam — IM/IV",
+      "dose": "Weight-based IM/IV for follicular/unable to take oral.",
+      "note": "PENICILLIN ALLERGY TEST before giving. Prepare adrenaline, dexamethasone and chlorphenamine (Avil) at the bedside."
+    },
+    {
+      "disease": "Tonsillitis",
+      "category": "peds",
+      "section": "Antibiotics — Follicular / Severe",
+      "name": "Penicillin V (first-line for GABHS)",
+      "drugClass": "Narrow-spectrum penicillin",
+      "dose": "10-day course for confirmed strep.",
+      "note": "Full 10-day course prevents rheumatic fever (IDSA)."
+    },
+    {
+      "disease": "Viral Parotitis",
+      "category": "peds",
+      "section": "Supportive Treatment",
+      "name": "Hydration + soft diet",
+      "drugClass": "Cornerstone",
+      "dose": "Avoid sour/acidic foods; encourage fluids.",
+      "note": "Warm/cold compresses for comfort."
+    },
+    {
+      "disease": "Viral Parotitis",
+      "category": "peds",
+      "section": "Supportive Treatment",
+      "name": "Paracetamol / Ibuprofen",
+      "drugClass": "Analgesia / antipyretic",
+      "dose": "Weight-based PRN.",
+      "note": "Ibuprofen avoid < 6 months."
+    },
+    {
+      "disease": "Viral Parotitis",
+      "category": "peds",
+      "section": "Supportive Treatment",
+      "name": "Maxilase syrup 100 mL (Alpha-amylase)",
+      "drugClass": "Anti-oedema enzyme — adjunct",
+      "dose": "5–10 mL TID per age.",
+      "note": "Adjunct to reduce glandular swelling/oedema."
+    },
+    {
+      "disease": "Common Cold (under 6 months)",
+      "category": "peds",
+      "section": "Supportive — Nasal Care",
+      "name": "Otrivin Baby saline / Physiomer Baby",
+      "drugClass": "Isotonic nasal saline",
+      "dose": "A few drops/sprays per nostril before feeds and as needed.",
+      "note": "Loosen secretions then gentle suction. Safe first-line."
+    },
+    {
+      "disease": "Common Cold (under 6 months)",
+      "category": "peds",
+      "section": "Cough (per request — use with caution)",
+      "name": "Broncho Pro oral drops 30 mL",
+      "drugClass": "Expectorant — productive (wet) cough",
+      "dose": "Per product label/weight.",
+      "note": "Guidelines discourage cough medicines under 2 years; prefer supportive care. Use only on clinician advice."
+    },
+    {
+      "disease": "Common Cold (under 6 months)",
+      "category": "peds",
+      "section": "Cough (per request — use with caution)",
+      "name": "Selgon oral drops 15 mL (Pipazethate)",
+      "drugClass": "Antitussive",
+      "dose": "Per product label.",
+      "note": "Caution under 2 years — supportive care preferred."
+    },
+    {
+      "disease": "Common Cold (under 6 months)",
+      "category": "peds",
+      "section": "Cough (per request — use with caution)",
+      "name": "Ivypront syrup (Ivy leaf extract)",
+      "drugClass": "Herbal expectorant",
+      "dose": "Per age/product.",
+      "note": "For dry/irritant cough; evidence limited in infants."
+    },
+    {
+      "disease": "Common Cold (over 6 months)",
+      "category": "peds",
+      "section": "Nasal / Antihistamine",
+      "name": "Otrivin Ped nasal drops 0.05% 15 mL",
+      "drugClass": "Topical decongestant (xylometazoline)",
+      "dose": "1 drop/nostril BID — MAX 5 days.",
+      "note": "Short course only to avoid rebound congestion."
+    },
+    {
+      "disease": "Common Cold (over 6 months)",
+      "category": "peds",
+      "section": "Nasal / Antihistamine",
+      "name": "Phinex Ped nasal drops 10 mL",
+      "drugClass": "Nasal decongestant/saline",
+      "dose": "Per product, short term.",
+      "note": "Alternative nasal preparation."
+    },
+    {
+      "disease": "Common Cold (over 6 months)",
+      "category": "peds",
+      "section": "Nasal / Antihistamine",
+      "name": "Telfast 30 mg/5 mL (Fexofenadine)",
+      "drugClass": "Non-sedating antihistamine",
+      "dose": "Per age/weight.",
+      "note": "For prominent rhinorrhoea/allergic overlap."
+    },
+    {
+      "disease": "Common Cold (over 6 months)",
+      "category": "peds",
+      "section": "Nasal / Antihistamine",
+      "name": "Zyrtec 0.1% syrup (Cetirizine)",
+      "drugClass": "Antihistamine",
+      "dose": "Age-based once daily.",
+      "note": "Eases sneezing/rhinorrhoea."
+    },
+    {
+      "disease": "Common Cold (over 6 months)",
+      "category": "peds",
+      "section": "Cough by type",
+      "name": "No Tussil syrup 60 mL",
+      "drugClass": "Antitussive — dry cough",
+      "dose": "Per age/product.",
+      "note": "For dry, irritating cough; not for productive cough."
+    },
+    {
+      "disease": "Common Cold (over 6 months)",
+      "category": "peds",
+      "section": "Cough by type",
+      "name": "Ultrasolv 120 mL / Mucosol 125 mg/5 mL",
+      "drugClass": "Mucolytic — wet cough",
+      "dose": "Per age/product.",
+      "note": "For productive cough to loosen secretions; ensure good hydration."
+    },
+    {
+      "disease": "Wheezy Chest",
+      "category": "peds",
+      "section": "Acute / Emergency Nebulisation",
+      "name": "Farcolin (Salbutamol) nebuliser solution",
+      "drugClass": "SABA — bronchodilator",
+      "dose": "> 4 yrs: 1 mL + 3 mL saline; < 4 yrs: 0.5 mL + 3 mL saline. Repeat per response.",
+      "note": "First-line for acute wheeze; spacer + MDI preferred in mild–moderate."
+    },
+    {
+      "disease": "Wheezy Chest",
+      "category": "peds",
+      "section": "Acute / Emergency Nebulisation",
+      "name": "Atrovent (Ipratropium) 250/500 mcg/2 mL",
+      "drugClass": "SAMA — add-on",
+      "dose": "< 5 yrs: 250 mcg (use 2 mL); ≥ 5 yrs: 500 mcg.",
+      "note": "Add to salbutamol in moderate–severe exacerbations."
+    },
+    {
+      "disease": "Wheezy Chest",
+      "category": "peds",
+      "section": "Steroids & Controller",
+      "name": "Predsol 5 mg/5 mL / Pedicort / Predsol Forte 15 mg/5 mL (Prednisolone)",
+      "drugClass": "Oral corticosteroid",
+      "dose": "1–2 mg/kg OD (max 40 mg) × 3 days for exacerbation.",
+      "note": "Early steroids in moderate–severe attacks reduce admission."
+    },
+    {
+      "disease": "Wheezy Chest",
+      "category": "peds",
+      "section": "Steroids & Controller",
+      "name": "Westair / Clear Air / Lelipel 4 mg sachet (Montelukast)",
+      "drugClass": "Leukotriene receptor antagonist",
+      "dose": "4 mg at night.",
+      "note": "Trial for ~3 months in recurrent viral wheeze/preventive use; review benefit and mood/behaviour side effects."
+    },
+    {
+      "disease": "Wheezy Chest",
+      "category": "peds",
+      "section": "Home Cough Care",
+      "name": "No Tussil syrup (dry) / Ultrasolv or Mucosol (wet)",
+      "drugClass": "Symptomatic cough care",
+      "dose": "Per age/product.",
+      "note": "Adjunct only; does not replace bronchodilator/steroid in active wheeze."
+    },
+    {
+      "disease": "Acute Bronchiolitis",
+      "category": "peds",
+      "section": "Supportive Management",
+      "name": "Oxygen",
+      "drugClass": "Supportive",
+      "dose": "Target SpO2 ≥ 92% (humidified; consider high-flow if escalating).",
+      "note": "Cornerstone of care."
+    },
+    {
+      "disease": "Acute Bronchiolitis",
+      "category": "peds",
+      "section": "Supportive Management",
+      "name": "Feeding / hydration support",
+      "drugClass": "Supportive",
+      "dose": "Small frequent feeds; NG or IV fluids if unable to maintain intake.",
+      "note": "Nasal saline + suction before feeds."
+    },
+    {
+      "disease": "Acute Bronchiolitis",
+      "category": "peds",
+      "section": "Supportive Management",
+      "name": "Trial bronchodilator (selected only)",
+      "drugClass": "Not routine",
+      "dose": "Farcolin/Atrovent neb only if clinician suspects coexisting reactive airway disease.",
+      "note": "Stop if no objective response. Not recommended routinely."
+    },
+    {
+      "disease": "Herpangina",
+      "category": "peds",
+      "section": "Supportive Treatment",
+      "name": "Brufen 100 mg/5 mL (Ibuprofen)",
+      "drugClass": "Analgesic / antipyretic",
+      "dose": "5–10 mg/kg every 6–8 h (avoid < 6 months).",
+      "note": "Alternate with paracetamol if needed; cool fluids/ice lollies soothe."
+    },
+    {
+      "disease": "Herpangina",
+      "category": "peds",
+      "section": "Supportive Treatment",
+      "name": "Solvadol 20 mL / OREX 60 mL / Oro-Guard 60 mL spray",
+      "drugClass": "Topical oral anaesthetic/antiseptic spray",
+      "dose": "Spray to affected area before feeds, per product age limits.",
+      "note": "Eases pain to maintain oral intake; mind age restrictions on local anaesthetics."
+    },
+    {
+      "disease": "Hand-Foot-Mouth Disease",
+      "category": "peds",
+      "section": "Supportive Treatment",
+      "name": "Brufen 100 mg/5 mL (Ibuprofen)",
+      "drugClass": "Analgesic / antipyretic",
+      "dose": "5–10 mg/kg every 6–8 h (avoid < 6 months).",
+      "note": "Cool fluids; soft bland diet."
+    },
+    {
+      "disease": "Hand-Foot-Mouth Disease",
+      "category": "peds",
+      "section": "Supportive Treatment",
+      "name": "Calamine lotions — Dermo Calm / Bringo / Calamyl",
+      "drugClass": "Topical soothing",
+      "dose": "Apply to skin lesions as needed.",
+      "note": "Relieves itch/discomfort of the rash."
+    },
+    {
+      "disease": "Hand-Foot-Mouth Disease",
+      "category": "peds",
+      "section": "Supportive Treatment",
+      "name": "Zyrtec 0.1% syrup 100 mL (Cetirizine)",
+      "drugClass": "Antihistamine",
+      "dose": "Age-based once daily.",
+      "note": "For itch if troublesome."
+    },
+    {
+      "disease": "Roseola Infantum",
+      "category": "peds",
+      "section": "Supportive Treatment",
+      "name": "Paracetamol / Ibuprofen",
+      "drugClass": "Antipyretic / analgesia",
+      "dose": "Weight-based PRN.",
+      "note": "For comfort; antipyretics do NOT prevent febrile seizures. Encourage fluids."
+    },
+    {
+      "disease": "Gastritis",
+      "category": "peds",
+      "section": "Antacids / Alginate",
+      "name": "Gaviscon Advance syrup 150 mL",
+      "drugClass": "Alginate + antacid",
+      "dose": "After meals and at bedtime, per age.",
+      "note": "Forms a raft to reduce reflux/irritation."
+    },
+    {
+      "disease": "Gastritis",
+      "category": "peds",
+      "section": "Antacids / Alginate",
+      "name": "Mucogel 180 mL (Aluminium/Magnesium hydroxide)",
+      "drugClass": "Antacid",
+      "dose": "After meals/PRN, per age.",
+      "note": "Neutralises acid; separate from other meds by ~2 h."
+    },
+    {
+      "disease": "Gastritis",
+      "category": "peds",
+      "section": "Prokinetic (Domperidone)",
+      "name": "Motinorm 5 mg/5 mL / Gastromotil 1 mg/mL / Farcotilium 1 mg/mL",
+      "drugClass": "Prokinetic / antiemetic (domperidone)",
+      "dose": "0.25 mg/kg up to TID before meals (short course).",
+      "note": "Use lowest dose, shortest time — QT/cardiac caution; avoid in cardiac disease or with QT-prolonging drugs."
+    },
+    {
+      "disease": "GERD",
+      "category": "peds",
+      "section": "Pharmacological (stepwise)",
+      "name": "Tritone 480 mg/100 mL (Trimebutine)",
+      "drugClass": "GI motility regulator",
+      "dose": "Per age/weight.",
+      "note": "Modulates gut motility; adjunct for reflux/dysmotility symptoms."
+    },
+    {
+      "disease": "GERD",
+      "category": "peds",
+      "section": "Pharmacological (stepwise)",
+      "name": "Gast-Reg 24 mg/5 mL",
+      "drugClass": "Motility/antireflux agent",
+      "dose": "Per age/product.",
+      "note": "Adjunct symptomatic therapy."
+    },
+    {
+      "disease": "GERD",
+      "category": "peds",
+      "section": "Pharmacological (stepwise)",
+      "name": "Nexium 10 mg sachet (Esomeprazole)",
+      "drugClass": "Proton pump inhibitor",
+      "dose": "4-week trial for proven/ suspected reflux oesophagitis.",
+      "note": "Reserve PPI for GORD with oesophagitis/distress — not for simple regurgitation. Reassess at 4 weeks."
+    },
+    {
+      "disease": "Gastroenteritis",
+      "category": "peds",
+      "section": "Rehydration (cornerstone)",
+      "name": "Lohydran ORS sachets",
+      "drugClass": "Oral rehydration salts",
+      "dose": "1 sachet in 200 mL cooled boiled water; replace losses (50–100 mL/kg over 4 h if mild–moderate) + maintenance.",
+      "note": "First-line. Give small frequent sips; continue feeding."
+    },
+    {
+      "disease": "Gastroenteritis",
+      "category": "peds",
+      "section": "Antiemetics (Vomiting)",
+      "name": "Zofran / Danset / Zofatrone 4 mg (Ondansetron)",
+      "drugClass": "Antiemetic — 5HT3 antagonist",
+      "dose": "Weight-based single dose to enable oral rehydration.",
+      "note": "Reduces vomiting and need for IV fluids (NICE-supported in practice)."
+    },
+    {
+      "disease": "Gastroenteritis",
+      "category": "peds",
+      "section": "Antiemetics (Vomiting)",
+      "name": "Domperidone — Motinorm / Motilium / Gastromotil",
+      "drugClass": "Prokinetic antiemetic",
+      "dose": "0.25 mg/kg per dose, short course.",
+      "note": "Cardiac/QT caution; lowest dose shortest time."
+    },
+    {
+      "disease": "Gastroenteritis",
+      "category": "peds",
+      "section": "Antiemetics (Vomiting)",
+      "name": "Cortiplex B6 paediatric amp",
+      "drugClass": "Adjunct antiemetic (B6 combination)",
+      "dose": "Per product.",
+      "note": "Adjunct only."
+    },
+    {
+      "disease": "Gastroenteritis",
+      "category": "peds",
+      "section": "Antimicrobial / Antidiarrhoeal (selected)",
+      "name": "Nanazoxid 100 mg/5 mL (Nitazoxanide)",
+      "drugClass": "Antiparasitic / antiviral diarrhoea",
+      "dose": "Age-based BID × 3 days.",
+      "note": "For viral and parasitic (Giardia/Crypto) diarrhoea."
+    },
+    {
+      "disease": "Gastroenteritis",
+      "category": "peds",
+      "section": "Antimicrobial / Antidiarrhoeal (selected)",
+      "name": "Streptoquin suspension 60 mL",
+      "drugClass": "Intestinal antiseptic (alternative)",
+      "dose": "Per age — if nitazoxanide not used.",
+      "note": "Use selectively; not a substitute for rehydration."
+    },
+    {
+      "disease": "Gastroenteritis",
+      "category": "peds",
+      "section": "Antimicrobial / Antidiarrhoeal (selected)",
+      "name": "Cefixime — Suprax / Ximacef 100 mg/5 mL",
+      "drugClass": "Antibiotic (3rd-gen cephalosporin)",
+      "dose": "8 mg/kg/day.",
+      "note": "ONLY for proven/strongly suspected invasive bacterial enteritis or at-risk infants — not routine."
+    },
+    {
+      "disease": "Neonatal Colic",
+      "category": "peds",
+      "section": "Antiflatulents / Soothing",
+      "name": "Dentinox 21 mg/2.5 mL (Simethicone) drops",
+      "drugClass": "Antiflatulent",
+      "dose": "With/after feeds, up to 6 times/day.",
+      "note": "Breaks down gas bubbles; safe, evidence modest."
+    },
+    {
+      "disease": "Neonatal Colic",
+      "category": "peds",
+      "section": "Antiflatulents / Soothing",
+      "name": "Simethicone 2% / Baby Rest oral drops",
+      "drugClass": "Antiflatulent",
+      "dose": "Up to 4 times daily.",
+      "note": "Alternative simethicone preparation."
+    },
+    {
+      "disease": "Neonatal Colic",
+      "category": "peds",
+      "section": "Antiflatulents / Soothing",
+      "name": "Aqua-Colic / Gripe Water / Simedill emulsion 120 mL",
+      "drugClass": "Soothing antiflatulent",
+      "dose": "Per product after feeds.",
+      "note": "Symptomatic; combine with soothing techniques (holding, rhythmic motion, white noise)."
+    },
+    {
+      "disease": "Hepatitis A",
+      "category": "peds",
+      "section": "Supportive / Liver Support",
+      "name": "Rest, hydration, adequate calories",
+      "drugClass": "Cornerstone",
+      "dose": "Maintain fluids and nutrition; avoid hepatotoxins.",
+      "note": "Limit paracetamol to safe weight-based dose; no alcohol."
+    },
+    {
+      "disease": "Hepatitis A",
+      "category": "peds",
+      "section": "Supportive / Liver Support",
+      "name": "Hepaticum 50 mg/5 mL suspension",
+      "drugClass": "Hepatoprotective adjunct",
+      "dose": "Per age/product.",
+      "note": "Symptomatic liver support (adjunct; not curative)."
+    },
+    {
+      "disease": "Hepatitis A",
+      "category": "peds",
+      "section": "Supportive / Liver Support",
+      "name": "Ursofalk 250 mg (Ursodeoxycholic acid)",
+      "drugClass": "Choleretic — if cholestasis",
+      "dose": "10–15 mg/kg/day divided.",
+      "note": "For cholestatic/pruritic phase to improve bile flow."
+    },
+    {
+      "disease": "Iron Deficiency Anaemia",
+      "category": "peds",
+      "section": "Oral Iron — Syrups/Drops",
+      "name": "Haematose 50 mg/5 mL / Haemojet 50 mg/5 mL syrup",
+      "drugClass": "Oral iron",
+      "dose": "3–6 mg/kg/day elemental iron, 1–2 divided doses.",
+      "note": "Give between meals with vitamin-C source; avoid milk/tea around doses. Expect dark stools."
+    },
+    {
+      "disease": "Iron Deficiency Anaemia",
+      "category": "peds",
+      "section": "Oral Iron — Syrups/Drops",
+      "name": "Enrich 10 mg/mL syrup",
+      "drugClass": "Oral iron",
+      "dose": "Weight-based.",
+      "note": "Alternative paediatric iron syrup."
+    },
+    {
+      "disease": "Iron Deficiency Anaemia",
+      "category": "peds",
+      "section": "Oral Iron — Capsules (older children)",
+      "name": "Haemojet 100 mg / Ferroduonal 100 mg capsule",
+      "drugClass": "Oral iron (± folic acid)",
+      "dose": "1 capsule/day.",
+      "note": "For older children able to swallow capsules; continue ~3 months after Hb normalises."
+    },
+    {
+      "disease": "Physiologic Anaemia of Infancy",
+      "category": "peds",
+      "section": "Iron Supplementation (if indicated)",
+      "name": "Enrich 50 mg/mL / Hydroferrin 50 mg/mL oral drops",
+      "drugClass": "Oral iron (preterm/at-risk)",
+      "dose": "2–4 mg/kg/day elemental iron for preterm/LBW.",
+      "note": "Term, well infants usually need none — ensure iron-rich weaning from 6 months."
+    },
+    {
+      "disease": "Rickets",
+      "category": "peds",
+      "section": "Vitamin D Therapy",
+      "name": "Vidrop oral drops (Cholecalciferol, Vit D3)",
+      "drugClass": "Vitamin D — first-line",
+      "dose": "Treatment per age (e.g. 2000 IU/day < 1 yr, higher for older) for 6–12 weeks, then maintenance 400 IU/day.",
+      "note": "Follow the product strength and local protocol for drops/day; recheck biochemistry after treatment."
+    },
+    {
+      "disease": "Rickets",
+      "category": "peds",
+      "section": "Vitamin D Therapy",
+      "name": "Alfacareno / Alfacalcidol / One-Alpha 2 mcg/mL drops",
+      "drugClass": "Activated vitamin D (alfacalcidol)",
+      "dose": "Per specialist guidance; commonly titrated by weight.",
+      "note": "Used in renal/refractory or hypocalcaemic rickets — specialist-guided, monitor calcium."
+    },
+    {
+      "disease": "Rickets",
+      "category": "peds",
+      "section": "Vitamin D Therapy",
+      "name": "Calcium supplementation",
+      "drugClass": "Adjunct — essential",
+      "dose": "Ensure ~500 mg elemental calcium/day during treatment.",
+      "note": "Vitamin D alone may not heal rickets without adequate calcium."
+    },
+    {
+      "disease": "Teething",
+      "category": "peds",
+      "section": "Topical / Soothing",
+      "name": "Gengigel teething gel (Hyaluronic acid)",
+      "drugClass": "Soothing gel — lidocaine-free",
+      "dose": "Apply to gums up to 3 times daily.",
+      "note": "Preferred soothing gel; avoids local anaesthetic risks."
+    },
+    {
+      "disease": "Teething",
+      "category": "peds",
+      "section": "Topical / Soothing",
+      "name": "Dentinox teething gel",
+      "drugClass": "Topical gum gel",
+      "dose": "Apply to affected gums as directed.",
+      "note": "Check formulation/age suitability; chilled teether and paracetamol (if truly distressed) are mainstays."
+    },
+    {
+      "disease": "Febrile Seizures",
+      "category": "peds",
+      "section": "Acute / Emergency",
+      "name": "Airway, O2, cooling",
+      "drugClass": "First steps",
+      "dose": "Recovery position, oxygen, antipyretics + cold foments for comfort.",
+      "note": "Do not restrain; protect from injury; time the seizure."
+    },
+    {
+      "disease": "Febrile Seizures",
+      "category": "peds",
+      "section": "Acute / Emergency",
+      "name": "Dormicum 5 mg/mL (Midazolam)",
+      "drugClass": "Benzodiazepine — if > 5 min",
+      "dose": "~0.2 mg/kg (buccal/IM/IV) — i.e. about 1 mL per ... per local protocol; max per age.",
+      "note": "First-line abortive (buccal midazolam). May repeat once after 5–10 min; if still fitting → status epilepticus pathway."
+    },
+    {
+      "disease": "Miliaria (Sweat Rash)",
+      "category": "peds",
+      "section": "Supportive (Cooling first)",
+      "name": "Cool baths + light cotton clothing",
+      "drugClass": "Cornerstone",
+      "dose": "Tepid/cool baths; loose breathable clothing; keep the room cool.",
+      "note": "Avoid overheating and thick occlusive creams — these block the ducts further."
+    },
+    {
+      "disease": "Miliaria (Sweat Rash)",
+      "category": "peds",
+      "section": "Supportive (Cooling first)",
+      "name": "Calamine / topical soothing lotion",
+      "drugClass": "Topical soothing",
+      "dose": "Apply for itch in miliaria rubra.",
+      "note": "Symptomatic relief."
+    },
+    {
+      "disease": "Miliaria (Sweat Rash)",
+      "category": "peds",
+      "section": "Supportive (Cooling first)",
+      "name": "Cetirizine syrup (oral antihistamine)",
+      "drugClass": "Antihistamine",
+      "dose": "Age-based, only if itch is troublesome.",
+      "note": "Adjunct for itch only."
+    },
+    {
+      "disease": "Chickenpox (Varicella)",
+      "category": "peds",
+      "section": "Soothing / Itch",
+      "name": "Topical soothing agent (calamine)",
+      "drugClass": "Topical soothing",
+      "dose": "Apply to itchy lesions as needed.",
+      "note": "Keep fingernails short; cool baths help."
+    },
+    {
+      "disease": "Chickenpox (Varicella)",
+      "category": "peds",
+      "section": "Soothing / Itch",
+      "name": "Anallerga 2 mg/5 mL syrup",
+      "drugClass": "Oral antihistamine",
+      "dose": "Age-based, especially at night.",
+      "note": "Eases itch and aids sleep."
+    },
+    {
+      "disease": "Chickenpox (Varicella)",
+      "category": "peds",
+      "section": "Antiseptic / Skin care",
+      "name": "Potassium permanganate (K permanganate) soaks",
+      "drugClass": "Topical antiseptic",
+      "dose": "Diluted 1:10,000 (pale pink) soaks for weeping/secondarily-infected lesions.",
+      "note": "Do NOT use concentrated (stains and burns). Honey-crusting/cellulitis → add antibiotics."
+    },
+    {
+      "disease": "Chickenpox (Varicella)",
+      "category": "peds",
+      "section": "Antipyretic",
+      "name": "Paracetamol",
+      "drugClass": "Antipyretic / analgesic",
+      "dose": "15 mg/kg every 4–6 h (max 4 doses/day).",
+      "note": "AVOID ibuprofen and aspirin in varicella."
+    },
+    {
+      "disease": "Cradle Cap",
+      "category": "peds",
+      "section": "Management (often none needed)",
+      "name": "Reassurance",
+      "drugClass": "First-line",
+      "dose": "Usually self-resolves — no treatment required.",
+      "note": "Explain the benign, self-limiting course to parents."
+    },
+    {
+      "disease": "Cradle Cap",
+      "category": "peds",
+      "section": "Management (often none needed)",
+      "name": "Baby oil / emollient + gentle brushing",
+      "drugClass": "Scale softening",
+      "dose": "Apply to soften scales, leave, then gently brush and wash with mild shampoo.",
+      "note": "Do not pick forcefully."
+    },
+    {
+      "disease": "Cradle Cap",
+      "category": "peds",
+      "section": "Management (often none needed)",
+      "name": "Ketoconazole cream/shampoo",
+      "drugClass": "Topical antifungal",
+      "dose": "Short course, only if persistent/extensive.",
+      "note": "Avoid potent steroids."
+    },
+    {
+      "disease": "STEMI Protocol",
+      "category": "emergency",
+      "section": "Emergency Pharmacotherapy",
+      "name": "Aspirin + Ticagrelor",
+      "drugClass": "DAPT loading — Give immediately",
+      "dose": "Aspirin 300 mg PO STAT. Ticagrelor 180 mg PO STAT.",
+      "note": ""
+    },
+    {
+      "disease": "STEMI Protocol",
+      "category": "emergency",
+      "section": "Emergency Pharmacotherapy",
+      "name": "UFH",
+      "drugClass": "Anticoagulation — Pre-PCI",
+      "dose": "60–70 U/kg IV bolus (max 5000 U) then 12–15 U/kg/hr.",
+      "note": ""
+    },
+    {
+      "disease": "STEMI Protocol",
+      "category": "emergency",
+      "section": "Emergency Pharmacotherapy",
+      "name": "Tenecteplase (TNK)",
+      "drugClass": "Fibrinolysis — If PCI > 120 min away",
+      "dose": "Weight-based IV bolus (30–50 mg). Within 30 min of presentation.",
+      "note": ""
+    },
+    {
+      "disease": "VF / Pulseless VT",
+      "category": "emergency",
+      "section": "Cardiac Arrest Drugs",
+      "name": "Adrenaline (Epinephrine)",
+      "drugClass": "1 mg IV q3–5 min — After 3rd shock",
+      "dose": "1 mg (10 mL of 1:10,000) IV/IO bolus. Every alternate 2-min cycle.",
+      "note": ""
+    },
+    {
+      "disease": "VF / Pulseless VT",
+      "category": "emergency",
+      "section": "Cardiac Arrest Drugs",
+      "name": "Amiodarone",
+      "drugClass": "Antiarrhythmic — After 3rd shock",
+      "dose": "300 mg IV/IO after 3rd shock. Second dose 150 mg after 5th shock.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Pulmonary Oedema",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "CPAP / NIV",
+      "drugClass": "Non-invasive respiratory support — First-line",
+      "dose": "CPAP 5–10 cmH₂O. Reduces preload and improves oxygenation. Use immediately if SpO₂ < 90% or severe distress.",
+      "note": "CPAP reduces intubation rates and mortality (ARISE trial). Contraindicated if vomiting/reduced consciousness."
+    },
+    {
+      "disease": "Acute Pulmonary Oedema",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "GTN (Glyceryl Trinitrate)",
+      "drugClass": "Vasodilator — SBP ≥ 100 mmHg",
+      "dose": "Sublingual 400 µg STAT, repeat in 5 min. IV GTN 10–200 µg/min infusion if persisting. Titrate to response.",
+      "note": "Primarily venodilator → reduces preload rapidly. Avoid if SBP < 90 or RV failure/STEMI."
+    },
+    {
+      "disease": "Acute Pulmonary Oedema",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Furosemide IV",
+      "drugClass": "Loop diuretic",
+      "dose": "40–80 mg IV STAT (use 2–2.5× usual oral dose). If no IV: 40 mg IM. Repeat at 1h if inadequate response.",
+      "note": "Venodilatory effect precedes diuresis. Target urine output 200 mL/h. Monitor K⁺ closely."
+    },
+    {
+      "disease": "Acute Pulmonary Oedema",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Morphine",
+      "drugClass": "Adjunct — Use cautiously",
+      "dose": "2.5–5 mg IV slowly. Reduces preload and anxiety. Avoid if respiratory rate < 12/min or CO₂ retention.",
+      "note": "Controversial — some evidence of harm. Use only if extreme distress and bronchospasm not dominant feature."
+    },
+    {
+      "disease": "Anaphylaxis",
+      "category": "emergency",
+      "section": "Drug Protocol",
+      "name": "Adrenaline (Epinephrine)",
+      "drugClass": "FIRST-LINE — IM immediately",
+      "dose": "Adult: 0.5 mg IM (anterolateral thigh). Child >30 kg: 0.3 mg; <30 kg: 0.15 mg. Repeat at 5 min.",
+      "note": ""
+    },
+    {
+      "disease": "Anaphylaxis",
+      "category": "emergency",
+      "section": "Drug Protocol",
+      "name": "IV Fluid Resuscitation",
+      "drugClass": "Vasodilation / Shock",
+      "dose": "500–1000 mL 0.9% saline IV over 5–10 min.",
+      "note": ""
+    },
+    {
+      "disease": "Anaphylaxis",
+      "category": "emergency",
+      "section": "Drug Protocol",
+      "name": "Chlorphenamine + Hydrocortisone",
+      "drugClass": "Adjuncts — After adrenaline",
+      "dose": "Chlorphenamine 10 mg IV. Hydrocortisone 200 mg IV.",
+      "note": ""
+    },
+    {
+      "disease": "Tension Pneumothorax",
+      "category": "emergency",
+      "section": "Supportive Care",
+      "name": "High-flow Oxygen",
+      "drugClass": "All patients",
+      "dose": "15 L/min via NRB mask. Accelerates pneumothorax absorption.",
+      "note": ""
+    },
+    {
+      "disease": "Tension Pneumothorax",
+      "category": "emergency",
+      "section": "Supportive Care",
+      "name": "IV Analgesia",
+      "drugClass": "Pain management",
+      "dose": "Morphine 2.5–5 mg IV titrated OR fentanyl 25–50 µg IV if haemodynamically unstable.",
+      "note": ""
+    },
+    {
+      "disease": "Massive Pulmonary Embolism",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Alteplase (rt-PA)",
+      "drugClass": "Systemic thrombolysis — Massive PE",
+      "dose": "100 mg IV over 2h. If cardiac arrest: 50 mg IV bolus. CPR may continue during infusion.",
+      "note": "Absolute contraindications: haemorrhagic stroke < 3 months, active bleeding, major surgery < 10 days. Relatively contraindicated in pregnancy."
+    },
+    {
+      "disease": "Massive Pulmonary Embolism",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "UFH",
+      "drugClass": "Anticoagulation — Bridge/if thrombolysis contraindicated",
+      "dose": "80 U/kg IV bolus, then 18 U/kg/hr. Titrate to aPTT 60–100 s.",
+      "note": "Do NOT give LMWH in massive PE — unpredictable absorption in shock. Use UFH."
+    },
+    {
+      "disease": "Massive Pulmonary Embolism",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Fluid resuscitation",
+      "drugClass": "Haemodynamic support — Cautious",
+      "dose": "250–500 mL crystalloid challenge. Avoid overload — worsens RV dilation. Use vasopressors (noradrenaline) early if no response.",
+      "note": ""
+    },
+    {
+      "disease": "Airway Foreign Body",
+      "category": "emergency",
+      "section": "Post-Event & Partial Obstruction",
+      "name": "Urgent Laryngoscopy / Bronchoscopy",
+      "drugClass": "Definitive — Partial or confirmed FB",
+      "dose": "Rigid bronchoscopy under GA for retrieval. Refer to ENT/respiratory urgently. Do not use blind finger sweeps.",
+      "note": ""
+    },
+    {
+      "disease": "Airway Foreign Body",
+      "category": "emergency",
+      "section": "Post-Event & Partial Obstruction",
+      "name": "Supplemental Oxygen",
+      "drugClass": "All patients post-event",
+      "dose": "High-flow O₂ 15 L/min NRB. CXR post-event to assess for distal lodgement, collapse, or pneumothorax.",
+      "note": ""
+    },
+    {
+      "disease": "Status Epilepticus",
+      "category": "emergency",
+      "section": "Drug Dosing",
+      "name": "Lorazepam IV",
+      "drugClass": "First-line benzodiazepine",
+      "dose": "4 mg IV adult. Repeat once at 10 min. Give over 2 min.",
+      "note": ""
+    },
+    {
+      "disease": "Status Epilepticus",
+      "category": "emergency",
+      "section": "Drug Dosing",
+      "name": "Levetiracetam (Keppra)",
+      "drugClass": "Second-line AED (preferred — ESETT trial)",
+      "dose": "60 mg/kg IV over 10 min (max 4500 mg).",
+      "note": ""
+    },
+    {
+      "disease": "Status Epilepticus",
+      "category": "emergency",
+      "section": "Drug Dosing",
+      "name": "Propofol infusion",
+      "drugClass": "Refractory status — RSI/ICU",
+      "dose": "1–2 mg/kg IV bolus → 1–10 mg/kg/hr. Beware propofol infusion syndrome.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Stroke",
+      "category": "emergency",
+      "section": "Reperfusion Therapy",
+      "name": "Alteplase (rt-PA)",
+      "drugClass": "IV Thrombolysis — < 4.5h from onset",
+      "dose": "0.9 mg/kg IV (max 90 mg): 10% bolus over 1 min, 90% over 60 min. Monitor BP < 185/110.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Stroke",
+      "category": "emergency",
+      "section": "Reperfusion Therapy",
+      "name": "Mechanical Thrombectomy",
+      "drugClass": "LVO — Up to 24h with perfusion imaging",
+      "dose": "Refer to interventional neuroradiology if LVO confirmed. Target: < 90 min groin puncture.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Stroke",
+      "category": "emergency",
+      "section": "Reperfusion Therapy",
+      "name": "Aspirin 300 mg",
+      "drugClass": "Antiplatelet — If no thrombolysis",
+      "dose": "300 mg PO/NGT within 24h. Continue 2 weeks then reassess.",
+      "note": ""
+    },
+    {
+      "disease": "DKA Protocol",
+      "category": "emergency",
+      "section": "DKA Drug Protocol",
+      "name": "Fixed-Rate IV Insulin (FRIII)",
+      "drugClass": "Actrapid IV infusion",
+      "dose": "0.1 U/kg/hr via syringe pump. No IV bolus. Continue until ketones < 0.3 + pH > 7.3.",
+      "note": "Add 10% glucose alongside if glucose < 14 mmol/L to continue insulin for ketone clearance."
+    },
+    {
+      "disease": "DKA Protocol",
+      "category": "emergency",
+      "section": "DKA Drug Protocol",
+      "name": "0.9% Sodium Chloride",
+      "drugClass": "IV fluid resuscitation",
+      "dose": "1L/1h → 1L/2h × 2 → 1L/4h × 2 → 1L/6h × 2. ~5–8L in 24h total.",
+      "note": ""
+    },
+    {
+      "disease": "Severe Hypoglycaemia",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Oral Glucose (conscious patient)",
+      "drugClass": "First-line — Mild/moderate",
+      "dose": "15–20g fast-acting glucose: 150–200 mL fruit juice, 4–5 glucose tablets, or 5 jelly babies. Recheck in 15 min. Follow with complex carbohydrate snack.",
+      "note": ""
+    },
+    {
+      "disease": "Severe Hypoglycaemia",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Dextrose 10% IV",
+      "drugClass": "IV glucose — Unconscious / no swallow",
+      "dose": "150–200 mL 10% dextrose (= 15–20g glucose) IV over 10–15 min. Recheck glucose at 15 min. Use 50% dextrose ONLY if no other available — 50 mL max via large bore IV.",
+      "note": "10% dextrose preferred over 50% — less vein irritation and safer. Avoid extravasation."
+    },
+    {
+      "disease": "Severe Hypoglycaemia",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Glucagon IM/SC",
+      "drugClass": "No IV access — Community/pre-hospital",
+      "dose": "1 mg IM/SC (adult). 0.5 mg if < 25 kg. Intranasal glucagon 3 mg if available.",
+      "note": "Ineffective in liver disease (depleted glycogen), starvation, or alcohol excess. Recovery within 10 min — then give oral carbs."
+    },
+    {
+      "disease": "Hyperkalaemia",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Calcium Gluconate 10%",
+      "drugClass": "Membrane stabiliser — STEP 1 (ECG changes or K⁺ > 6.5)",
+      "dose": "10 mL of 10% calcium gluconate IV over 5–10 min. Repeat if ECG unchanged at 5 min. Continuous ECG monitoring. Onset: 1–3 min. Duration: 30–60 min.",
+      "note": "Does NOT lower K⁺. Only protects the myocardium. Must be followed by K⁺-lowering treatments."
+    },
+    {
+      "disease": "Hyperkalaemia",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Actrapid (Insulin) + 50% Dextrose",
+      "drugClass": "Intracellular shift — STEP 2",
+      "dose": "10 units Actrapid IV + 50 mL 50% dextrose (25g) IV over 15–30 min. Lowers K⁺ by 0.5–1.5 mmol/L. Monitor glucose hourly × 6h (hypoglycaemia risk).",
+      "note": "Effect starts within 15–30 min, lasts 4–6h. If glucose ≥ 15 mmol/L, give insulin alone initially."
+    },
+    {
+      "disease": "Hyperkalaemia",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Salbutamol nebulised",
+      "drugClass": "Intracellular shift — Adjunct to Step 2",
+      "dose": "10–20 mg nebulised (2.5–5× standard bronchodilator dose). Lowers K⁺ by further 0.5–1.0 mmol/L.",
+      "note": "Additive to insulin effect. Useful if IV access difficult. Avoid in ischaemic heart disease (tachycardia)."
+    },
+    {
+      "disease": "Hyperkalaemia",
+      "category": "emergency",
+      "section": "Treatment Protocol",
+      "name": "Furosemide / Sodium Resonium / Dialysis",
+      "drugClass": "K⁺ removal — STEP 3",
+      "dose": "Furosemide 40–80 mg IV if renal function preserved. Sodium resonium 15–30 g PO (acts in hours). Urgent dialysis for renal failure or severe/refractory hyperkalaemia.",
+      "note": ""
+    },
+    {
+      "disease": "Sepsis & Septic Shock",
+      "category": "emergency",
+      "section": "Antimicrobials & Vasopressors",
+      "name": "Pip-Tazo + Gentamicin",
+      "drugClass": "Empirical — Within 1 hour",
+      "dose": "Pip-Tazo 4.5 g IV TDS. Gentamicin 5 mg/kg IV OD × 1–3 doses. De-escalate at 48h.",
+      "note": ""
+    },
+    {
+      "disease": "Sepsis & Septic Shock",
+      "category": "emergency",
+      "section": "Antimicrobials & Vasopressors",
+      "name": "Norepinephrine",
+      "drugClass": "Vasopressor — First choice in septic shock",
+      "dose": "0.01–3 µg/kg/min via central line. Target MAP ≥ 65. Add vasopressin 0.03 U/min if > 0.25.",
+      "note": ""
+    },
+    {
+      "disease": "Sepsis & Septic Shock",
+      "category": "emergency",
+      "section": "Antimicrobials & Vasopressors",
+      "name": "Hydrocortisone",
+      "drugClass": "Corticosteroid — Refractory shock",
+      "dose": "200 mg/day IV. Use if norepinephrine > 0.25 µg/kg/min persisting.",
+      "note": ""
+    },
+    {
+      "disease": "Eclampsia / Pre-eclampsia",
+      "category": "emergency",
+      "section": "Emergency Pharmacotherapy",
+      "name": "Magnesium Sulfate",
+      "drugClass": "Anticonvulsant — First-line for eclampsia & prevention",
+      "dose": "Loading: 4 g IV over 5–10 min. Maintenance: 1 g/hr IV infusion × 24h post-delivery. Recurrent seizure: additional 2 g IV bolus.",
+      "note": "Monitor: RR > 12, urine output > 25 mL/hr, DTRs present. Antidote for toxicity: calcium gluconate 1 g IV. Therapeutic level: 2–3.5 mmol/L."
+    },
+    {
+      "disease": "Eclampsia / Pre-eclampsia",
+      "category": "emergency",
+      "section": "Emergency Pharmacotherapy",
+      "name": "Labetalol IV",
+      "drugClass": "Antihypertensive — Severe hypertension (BP ≥ 160/110)",
+      "dose": "20 mg IV bolus over 2 min. Repeat 20–80 mg q10 min (max 300 mg) or infusion 0.5–2 mg/min. Target: SBP 130–150 / DBP 80–100.",
+      "note": "Avoid in asthma. Nifedipine 10 mg PO/sublingual is effective alternative orally."
+    },
+    {
+      "disease": "Eclampsia / Pre-eclampsia",
+      "category": "emergency",
+      "section": "Emergency Pharmacotherapy",
+      "name": "Hydralazine IV",
+      "drugClass": "Alternative antihypertensive",
+      "dose": "5 mg IV bolus, repeat 5–10 mg q20 min (max 20 mg). Infusion 0.5–1.5 mg/hr.",
+      "note": "ACEi, ARBs, direct renin inhibitors — absolutely CONTRAINDICATED in pregnancy."
+    },
+    {
+      "disease": "Eclampsia / Pre-eclampsia",
+      "category": "emergency",
+      "section": "Emergency Pharmacotherapy",
+      "name": "Corticosteroids (Betamethasone)",
+      "drugClass": "Foetal lung maturity — If < 34 weeks",
+      "dose": "Betamethasone 12 mg IM × 2 doses, 24h apart. Give if delivery anticipated within 7 days.",
+      "note": ""
+    },
+    {
+      "disease": "Renal Colic",
+      "category": "emergency",
+      "section": "Pain & Medical Expulsive Therapy",
+      "name": "NSAIDs (First-line)",
+      "drugClass": "Analgesia + reduce ureteric spasm",
+      "dose": "Diclofenac 75 mg IM/IV or Ketorolac 30 mg IV. Avoid if CKD/peptic ulcer.",
+      "note": "Superior to opioids for renal colic (Cochrane 2023). Add antiemetic if needed."
+    },
+    {
+      "disease": "Renal Colic",
+      "category": "emergency",
+      "section": "Pain & Medical Expulsive Therapy",
+      "name": "Tamsulosin",
+      "drugClass": "Alpha-blocker — Medical expulsive therapy",
+      "dose": "0.4 mg OD PO × 2–4 weeks for distal ureteric stones 5–10 mm.",
+      "note": "Increases spontaneous passage rate by ~30%. Start after pain controlled."
+    },
+    {
+      "disease": "Renal Colic",
+      "category": "emergency",
+      "section": "Pain & Medical Expulsive Therapy",
+      "name": "Oxycodone / Morphine",
+      "drugClass": "Opioid — Rescue analgesia",
+      "dose": "Oxycodone 5–10 mg PO or Morphine 2.5–5 mg IV titrated. Use if NSAIDs contraindicated.",
+      "note": ""
+    },
+    {
+      "disease": "Biliary Colic",
+      "category": "emergency",
+      "section": "Acute Management",
+      "name": "Diclofenac / Hyoscine Butylbromide",
+      "drugClass": "Analgesia + antispasmodic",
+      "dose": "Diclofenac 75 mg IM. Hyoscine 20 mg IV/IM. Avoid morphine (sphincter of Oddi spasm).",
+      "note": "NSAIDs reduce progression to cholecystitis (BMJ 2022)."
+    },
+    {
+      "disease": "Biliary Colic",
+      "category": "emergency",
+      "section": "Acute Management",
+      "name": "Antibiotics (if cholecystitis)",
+      "drugClass": "Empirical coverage",
+      "dose": "Co-amoxiclav 1.2 g IV TDS or Ceftriaxone 2 g IV + Metronidazole 500 mg IV TDS.",
+      "note": ""
+    },
+    {
+      "disease": "Biliary Colic",
+      "category": "emergency",
+      "section": "Acute Management",
+      "name": "NPO + IV Fluids",
+      "drugClass": "Supportive care",
+      "dose": "Nil by mouth. 0.9% saline 1–1.5 L/24h. Early surgical referral for laparoscopic cholecystectomy.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Headache",
+      "category": "emergency",
+      "section": "Symptomatic Management (After Exclusion)",
+      "name": "Paracetamol + NSAID",
+      "drugClass": "First-line analgesia",
+      "dose": "Paracetamol 1 g PO + Ibuprofen 400 mg PO. Avoid opioids (rebound headache risk).",
+      "note": ""
+    },
+    {
+      "disease": "Acute Headache",
+      "category": "emergency",
+      "section": "Symptomatic Management (After Exclusion)",
+      "name": "Metoclopramide",
+      "drugClass": "Antiemetic + migraine adjunct",
+      "dose": "10 mg IV/IM. Enhances analgesic absorption, reduces nausea.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Headache",
+      "category": "emergency",
+      "section": "Symptomatic Management (After Exclusion)",
+      "name": "Sumatriptan",
+      "drugClass": "Migraine-specific (if diagnosed)",
+      "dose": "6 mg SC or 50 mg PO. Contraindicated in CVD, uncontrolled HTN, hemiplegic migraine.",
+      "note": ""
+    },
+    {
+      "disease": "Syncope",
+      "category": "emergency",
+      "section": "Acute Workup & Management",
+      "name": "ECG + Cardiac Monitoring",
+      "drugClass": "Mandatory for all syncope",
+      "dose": "12-lead ECG immediately. Telemetry if high-risk features. Look for: prolonged QT, Brugada, AV block, VT.",
+      "note": ""
+    },
+    {
+      "disease": "Syncope",
+      "category": "emergency",
+      "section": "Acute Workup & Management",
+      "name": "Orthostatic BP Measurement",
+      "drugClass": "Diagnose orthostatic hypotension",
+      "dose": "Measure BP/HR supine → standing at 1 and 3 min. Drop SBP ≥ 20 or DBP ≥ 10 = positive.",
+      "note": "Review medications: diuretics, alpha-blockers, TCAs, antihypertensives."
+    },
+    {
+      "disease": "Syncope",
+      "category": "emergency",
+      "section": "Acute Workup & Management",
+      "name": "Glucose + Hb",
+      "drugClass": "Exclude metabolic causes",
+      "dose": "Point-of-care glucose. FBC if pallor/melaena (anaemia). Troponin if chest pain/ECG changes.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Abdomen",
+      "category": "emergency",
+      "section": "Resuscitation & Protocol",
+      "name": "IV Fluids + Analgesia",
+      "drugClass": "Early resuscitation",
+      "dose": "0.9% saline 500–1000 mL bolus if hypotensive. Morphine 2.5–5 mg IV titrated. Antiemetic: Ondansetron 4 mg IV.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Abdomen",
+      "category": "emergency",
+      "section": "Resuscitation & Protocol",
+      "name": "Broad-spectrum Antibiotics",
+      "drugClass": "If sepsis/perforation suspected",
+      "dose": "Pip-Tazo 4.5 g IV TDS or Ceftriaxone 2 g IV + Metronidazole 500 mg IV TDS.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Abdomen",
+      "category": "emergency",
+      "section": "Resuscitation & Protocol",
+      "name": "NPO + NG Tube",
+      "drugClass": "Bowel rest",
+      "dose": "Nil by mouth. Consider NG tube if vomiting/distension. Urgent surgical consult for peritonism.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Appendicitis",
+      "category": "emergency",
+      "section": "Pre-operative Management",
+      "name": "Analgesia",
+      "drugClass": "Do NOT withhold",
+      "dose": "Paracetamol 1 g IV + Morphine 2.5–5 mg IV titrated. Adequate analgesia does NOT obscure diagnosis.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Appendicitis",
+      "category": "emergency",
+      "section": "Pre-operative Management",
+      "name": "Antibiotics (if perforation/abscess)",
+      "drugClass": "Pre-op prophylaxis / conservative management",
+      "dose": "Co-amoxiclav 1.2 g IV TDS or Ceftriaxone 2 g IV + Metronidazole 500 mg IV TDS.",
+      "note": "Antibiotics-first approach may be considered for uncomplicated appendicitis (CODA trial), but surgery remains standard."
+    },
+    {
+      "disease": "Acute Appendicitis",
+      "category": "emergency",
+      "section": "Pre-operative Management",
+      "name": "NPO + IV Fluids",
+      "drugClass": "Preparation for surgery",
+      "dose": "Nil by mouth. 0.9% saline 1–1.5 L/24h. Early surgical referral.",
+      "note": ""
+    },
+    {
+      "disease": "Hypotension & Shock",
+      "category": "emergency",
+      "section": "Resuscitation Protocol",
+      "name": "Crystalloid Bolus",
+      "drugClass": "First-line fluid resuscitation",
+      "dose": "0.9% saline or Balanced crystalloid 500–1000 mL IV over 15 min. Reassess after each bolus.",
+      "note": "Avoid excessive fluids in cardiogenic shock. Use passive leg raise to assess fluid responsiveness."
+    },
+    {
+      "disease": "Hypotension & Shock",
+      "category": "emergency",
+      "section": "Resuscitation Protocol",
+      "name": "Vasopressors",
+      "drugClass": "If hypotension persists after fluids",
+      "dose": "Norepinephrine 0.01–3 µg/kg/min via central line. Target MAP ≥ 65 mmHg.",
+      "note": "Start early in septic shock. Add vasopressin 0.03 U/min if refractory."
+    },
+    {
+      "disease": "Hypotension & Shock",
+      "category": "emergency",
+      "section": "Resuscitation Protocol",
+      "name": "Blood Products",
+      "drugClass": "Haemorrhagic shock",
+      "dose": "Activate massive transfusion protocol if ongoing bleeding. Target Hb > 70 g/L (higher if CAD).",
+      "note": ""
+    },
+    {
+      "disease": "Corrosive Ingestion",
+      "category": "emergency",
+      "section": "Supportive & Definitive Care",
+      "name": "Analgesia + Antiemetics",
+      "drugClass": "Symptom control",
+      "dose": "Morphine 2.5–5 mg IV titrated. Ondansetron 4 mg IV. Avoid NSAIDs (GI irritation).",
+      "note": ""
+    },
+    {
+      "disease": "Corrosive Ingestion",
+      "category": "emergency",
+      "section": "Supportive & Definitive Care",
+      "name": "IV PPI",
+      "drugClass": "Gastric protection",
+      "dose": "Pantoprazole 40 mg IV OD. May reduce stricture formation (evidence limited).",
+      "note": ""
+    },
+    {
+      "disease": "Corrosive Ingestion",
+      "category": "emergency",
+      "section": "Supportive & Definitive Care",
+      "name": "Early Endoscopy",
+      "drugClass": "Risk stratification — 12–24h",
+      "dose": "Gastroscopy to grade injury (Zargar classification). Grade 2b/3 = high perforation risk → surgical consult.",
+      "note": "Contraindicated if perforation suspected. Steroids for oesophageal strictures remain controversial."
+    },
+    {
+      "disease": "Zinc Phosphide Poisoning",
+      "category": "emergency",
+      "section": "Emergency Management",
+      "name": "Gastric Lavage (Controversial)",
+      "drugClass": "Only if < 1h + protected airway",
+      "dose": "Consider only in massive ingestion with RSI. Use large-bore tube. Avoid if corrosive co-ingestion.",
+      "note": "No role for activated charcoal (poor adsorption). Do NOT give oils/fats (increase phosphine absorption)."
+    },
+    {
+      "disease": "Zinc Phosphide Poisoning",
+      "category": "emergency",
+      "section": "Emergency Management",
+      "name": "Supportive ICU Care",
+      "drugClass": "Mainstay of treatment",
+      "dose": "IV fluids, vasopressors for shock, mechanical ventilation for ARDS, correct acidosis (NaHCO₃), monitor for arrhythmias.",
+      "note": ""
+    },
+    {
+      "disease": "Zinc Phosphide Poisoning",
+      "category": "emergency",
+      "section": "Emergency Management",
+      "name": "Magnesium Sulfate + NAC (Experimental)",
+      "drugClass": "Potential adjuncts",
+      "dose": "MgSO₄ 2 g IV then 1 g/hr (antiarrhythmic). NAC 150 mg/kg IV load (antioxidant). Evidence limited but low risk.",
+      "note": ""
+    },
+    {
+      "disease": "Vasovagal Syncope",
+      "category": "emergency",
+      "section": "Acute & Preventive Management",
+      "name": "Positioning + Reassurance",
+      "drugClass": "Immediate recovery",
+      "dose": "Lay supine, elevate legs. Loosen tight clothing. Reassure — benign prognosis.",
+      "note": ""
+    },
+    {
+      "disease": "Vasovagal Syncope",
+      "category": "emergency",
+      "section": "Acute & Preventive Management",
+      "name": "Physical Counterpressure",
+      "drugClass": "Prevent recurrence",
+      "dose": "Teach: leg crossing + muscle tensing, handgrip, arm tensing at prodrome. Increases venous return.",
+      "note": "Reduces recurrence by 36% (NEJM 2006)."
+    },
+    {
+      "disease": "Vasovagal Syncope",
+      "category": "emergency",
+      "section": "Acute & Preventive Management",
+      "name": "Fludrocortisone / Midodrine",
+      "drugClass": "Refractory cases only",
+      "dose": "Fludrocortisone 0.1 mg OD or Midodrine 2.5–10 mg TDS. Refer to cardiology/syncope clinic.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Urinary Retention",
+      "category": "emergency",
+      "section": "Relief & Pharmacotherapy",
+      "name": "Urethral Catheterisation",
+      "drugClass": "First-line decompression",
+      "dose": "14–16 Fr Foley catheter. Use lidocaine gel. If difficult: coudé-tip catheter or urology consult for suprapubic catheter.",
+      "note": "Drain completely. Post-obstructive diuresis: monitor U&E, replace losses if urine output > 200 mL/h."
+    },
+    {
+      "disease": "Acute Urinary Retention",
+      "category": "emergency",
+      "section": "Relief & Pharmacotherapy",
+      "name": "Tamsulosin",
+      "drugClass": "Alpha-blocker — Prevent recurrence (BPH)",
+      "dose": "0.4 mg OD PO. Start after catheterisation. Continue × 3–7 days before trial without catheter (TWOC).",
+      "note": ""
+    },
+    {
+      "disease": "Acute Urinary Retention",
+      "category": "emergency",
+      "section": "Relief & Pharmacotherapy",
+      "name": "Antibiotics",
+      "drugClass": "If UTI suspected",
+      "dose": "Nitrofurantoin 100 mg BD × 3 days (if eGFR > 45) or Cefalexin 500 mg TDS × 5 days. Send urine culture.",
+      "note": ""
+    },
+    {
+      "disease": "Opioid Overdose",
+      "category": "emergency",
+      "section": "Pharmacotherapy",
+      "name": "Naloxone",
+      "drugClass": "Opioid antagonist — FIRST-LINE",
+      "dose": "0.4–2 mg IV/IM/IN. Start low (0.1–0.2 mg IV) in opioid-dependent patients to avoid acute withdrawal. Titrate to RR > 12.",
+      "note": "Duration 30–90 min. Longer-acting opioids require infusion or repeated dosing. Monitor 2–4h post-reversal."
+    },
+    {
+      "disease": "Opioid Overdose",
+      "category": "emergency",
+      "section": "Pharmacotherapy",
+      "name": "Naloxone Infusion (if recurrent)",
+      "drugClass": "Continuous reversal",
+      "dose": "Start at ⅔ of the initial effective reversal dose per hour. Dilute in 0.9% saline. Titrate to respiratory effort.",
+      "note": ""
+    },
+    {
+      "disease": "Thyroid Storm",
+      "category": "emergency",
+      "section": "4-Prong Treatment Protocol",
+      "name": "1. Block Synthesis",
+      "drugClass": "PTU or Methimazole",
+      "dose": "PTU: 500–1000 mg load → 250 mg q4h PO/NG. Methimazole: 20 mg q4h.",
+      "note": "PTU preferred (blocks peripheral T4→T3 conversion). Give 1–2h BEFORE iodine."
+    },
+    {
+      "disease": "Thyroid Storm",
+      "category": "emergency",
+      "section": "4-Prong Treatment Protocol",
+      "name": "2. Block Release",
+      "drugClass": "Potassium Iodide / Lugol's",
+      "dose": "Lugol's solution: 5–10 drops q8h PO. Or Sodium Iodide 1 g IV. Must give AFTER thioamide.",
+      "note": ""
+    },
+    {
+      "disease": "Thyroid Storm",
+      "category": "emergency",
+      "section": "4-Prong Treatment Protocol",
+      "name": "3. Block Peripheral Effects",
+      "drugClass": "Beta-blockers",
+      "dose": "Propranolol: 60–80 mg PO q4h OR 1–2 mg IV q15 min. High doses needed. Esmolol drip if HF present.",
+      "note": "Controls tachycardia, tremor, fever. Contraindicated in asthma."
+    },
+    {
+      "disease": "Thyroid Storm",
+      "category": "emergency",
+      "section": "4-Prong Treatment Protocol",
+      "name": "4. Glucocorticoids + Supportive",
+      "drugClass": "Hydrocortisone + Cooling",
+      "dose": "Hydrocortisone 100 mg IV q8h (blocks T4→T3, covers relative adrenal insufficiency). Active cooling, IV fluids.",
+      "note": ""
+    },
+    {
+      "disease": "Rhabdomyolysis",
+      "category": "emergency",
+      "section": "Management Protocol",
+      "name": "Aggressive IV Fluids",
+      "drugClass": "0.9% NaCl or Lactated Ringer's — STEP 1",
+      "dose": "Initial: 1–2 L/hr. Target urine output 200–300 mL/hr. Adjust based on volume status.",
+      "note": "Continue until CK < 1000 U/L or steadily declining. Beware fluid overload in elderly/cardiac patients."
+    },
+    {
+      "disease": "Rhabdomyolysis",
+      "category": "emergency",
+      "section": "Management Protocol",
+      "name": "Sodium Bicarbonate (Optional)",
+      "drugClass": "Alkalinization — Controversial",
+      "dose": "150 mmol NaHCO₃ in 1 L D5W. Target urine pH 6.5. Use if severe acidosis or CK > 30,000.",
+      "note": "Not routinely recommended unless concurrent acidosis. Monitor ionised Ca²⁺."
+    },
+    {
+      "disease": "Rhabdomyolysis",
+      "category": "emergency",
+      "section": "Management Protocol",
+      "name": "Electrolyte Management",
+      "drugClass": "Hyperkalaemia / Hyperphosphataemia",
+      "dose": "Treat K⁺ > 5.5 per hyperkalaemia protocol. Avoid calcium unless ECG changes (risk of precipitation).",
+      "note": ""
+    },
+    {
+      "disease": "Acute Angle-Closure Glaucoma",
+      "category": "emergency",
+      "section": "IOP-Lowering Protocol",
+      "name": "Topical Drops (Combined)",
+      "drugClass": "First-line — Aqueous suppression & miotic",
+      "dose": "1. Timolol 0.5% + Brimonidine 0.2% (one drop each). 2. Pilocarpine 2–4% (wait 15 min after IOP < 40 to avoid sphincter ischaemia).",
+      "note": ""
+    },
+    {
+      "disease": "Acute Angle-Closure Glaucoma",
+      "category": "emergency",
+      "section": "IOP-Lowering Protocol",
+      "name": "Acetazolamide",
+      "drugClass": "Systemic carbonic anhydrase inhibitor",
+      "dose": "500 mg IV or PO STAT. Then 250 mg q6h. Contraindicated in severe sulfa allergy.",
+      "note": ""
+    },
+    {
+      "disease": "Acute Angle-Closure Glaucoma",
+      "category": "emergency",
+      "section": "IOP-Lowering Protocol",
+      "name": "Mannitol / Glycerol",
+      "drugClass": "Osmotic agent — Refractory cases",
+      "dose": "Mannitol 20% 1–2 g/kg IV over 45 min. Check osmolality < 320 mOsm/L.",
+      "note": "Definitive treatment = laser peripheral iridotomy (LPI) once IOP controlled. Perform on BOTH eyes (prophylactic on contralateral)."
+    },
+    {
+      "disease": "Adrenal Crisis",
+      "category": "emergency",
+      "section": "Emergency Management",
+      "name": "Hydrocortisone IV",
+      "drugClass": "Glucocorticoid replacement — IMMEDIATE",
+      "dose": "100 mg IV bolus STAT → 50–100 mg q6h IV/IM. Taper over 24–48h as clinical improvement occurs.",
+      "note": "Has both glucocorticoid & mineralocorticoid activity at high doses. Fludrocortisone not needed acutely."
+    },
+    {
+      "disease": "Adrenal Crisis",
+      "category": "emergency",
+      "section": "Emergency Management",
+      "name": "IV Fluid Resuscitation",
+      "drugClass": "0.9% NaCl + Dextrose",
+      "dose": "1 L 0.9% saline rapidly. If hypoglycaemic, use D5NS. Monitor glucose q4h.",
+      "note": ""
+    },
+    {
+      "disease": "Adrenal Crisis",
+      "category": "emergency",
+      "section": "Emergency Management",
+      "name": "Treat Precipitant",
+      "drugClass": "Underlying cause",
+      "dose": "Broad-spectrum antibiotics if infection suspected. Stop precipitating drugs. Monitor electrolytes closely.",
+      "note": ""
+    },
+    {
+      "disease": "Hypertensive Urgency / Emergency",
+      "category": "emergency",
+      "section": "Pharmacotherapy",
+      "name": "Amlodipine / Captopril",
+      "drugClass": "Oral — Hypertensive URGENCY",
+      "dose": "Amlodipine 5–10 mg PO or Captopril 12.5–25 mg PO. Review at 1–2h.",
+      "note": "Do NOT use sublingual nifedipine — causes rapid uncontrolled drop."
+    },
+    {
+      "disease": "Hypertensive Urgency / Emergency",
+      "category": "emergency",
+      "section": "Pharmacotherapy",
+      "name": "Labetalol IV",
+      "drugClass": "IV — Hypertensive EMERGENCY",
+      "dose": "20 mg IV over 2 min. Repeat 20–80 mg q10 min (max 300 mg) OR 0.5–2 mg/min infusion.",
+      "note": "Avoid in asthma, acute HF, bradycardia, cocaine-induced HTN."
+    },
+    {
+      "disease": "Hypertensive Urgency / Emergency",
+      "category": "emergency",
+      "section": "Pharmacotherapy",
+      "name": "Sodium Nitroprusside",
+      "drugClass": "IV — Encephalopathy / aortic dissection",
+      "dose": "0.3–10 µg/kg/min IV. Requires arterial line + ICU. Risk of cyanide toxicity > 72h.",
+      "note": ""
+    },
+    {
+      "disease": "Organophosphate Poisoning",
+      "category": "emergency",
+      "section": "Emergency Treatment Protocol",
+      "name": "Atropine Sulfate",
+      "drugClass": "ANTIDOTE — Muscarinic blockade (FIRST priority)",
+      "dose": "2–4 mg IV (severe: 6 mg) STAT. Double dose every 5–10 min until secretions dry. May need 100s mg total.",
+      "note": "Endpoint = DRYING OF SECRETIONS, not HR or pupil. Tachycardia is NOT a reason to stop."
+    },
+    {
+      "disease": "Organophosphate Poisoning",
+      "category": "emergency",
+      "section": "Emergency Treatment Protocol",
+      "name": "Pralidoxime (2-PAM)",
+      "drugClass": "Oxime — Reactivates acetylcholinesterase",
+      "dose": "1–2 g IV over 15–30 min, then 500 mg/hr. Start within 24–48h (before \"aging\").",
+      "note": ""
+    },
+    {
+      "disease": "Organophosphate Poisoning",
+      "category": "emergency",
+      "section": "Emergency Treatment Protocol",
+      "name": "Decontamination",
+      "drugClass": "PPE first — protect staff",
+      "dose": "Remove clothing. Flush skin/eyes with copious water × 15 min.",
+      "note": "Staff must wear gloves + gown + eye protection. Secondary contamination is a real risk."
+    },
+    {
+      "disease": "Cutting Wound Management",
+      "category": "emergency",
+      "section": "Wound Care & Pharmacotherapy",
+      "name": "Wound Irrigation & Closure",
+      "drugClass": "Procedure",
+      "dose": "Irrigate with 200–500 mL normal saline under pressure. Sutures for > 0.5 cm. Steri-strips/skin glue for superficial < 2 cm clean wounds. Primary closure within 6h preferred.",
+      "note": ""
+    },
+    {
+      "disease": "Cutting Wound Management",
+      "category": "emergency",
+      "section": "Wound Care & Pharmacotherapy",
+      "name": "Tetanus Prophylaxis",
+      "drugClass": "Immunisation — Check vaccination status",
+      "dose": "Fully immunised + booster < 10 yrs: no treatment. Incompletely immunised: Td vaccine. High-risk wounds: add TIG 500 IU IM.",
+      "note": ""
+    },
+    {
+      "disease": "Cutting Wound Management",
+      "category": "emergency",
+      "section": "Wound Care & Pharmacotherapy",
+      "name": "Amoxicillin-Clavulanate",
+      "drugClass": "Antibiotic prophylaxis — Selected wounds",
+      "dose": "Co-amoxiclav 625 mg TDS × 5 days. Indicated for: animal/human bites, contaminated wounds, hand wounds, immunocompromised.",
+      "note": ""
+    },
+    {
+      "disease": "Epistaxis",
+      "category": "emergency",
+      "section": "Treatment — Stepwise",
+      "name": "Topical Vasoconstrictor + Chemical Cautery",
+      "drugClass": "Anterior epistaxis — First-line",
+      "dose": "Xylometazoline 0.1% (Otrivine) spray or cotton wool soaked in 1:1000 adrenaline, insert for 5–10 min. If bleeding point visible: silver nitrate cautery (single application ≤ 10s). Never cauterise both sides simultaneously.",
+      "note": "Anaesthetic: lidocaine 4% spray or co-phenylcaine (lidocaine + phenylephrine) spray before cautery for comfort."
+    },
+    {
+      "disease": "Epistaxis",
+      "category": "emergency",
+      "section": "Treatment — Stepwise",
+      "name": "Nasal Packing",
+      "drugClass": "Anterior packing — If cautery fails",
+      "dose": "Merocel nasal tampon (hydrate with saline to expand) or BIPP ribbon gauze. Leave 24–48h. Prescribe co-amoxiclav 625 mg TDS while pack in situ (toxic shock/sinusitis prophylaxis).",
+      "note": "Posterior packing (foley catheter balloon or epistaxis balloon) for posterior bleeds — admit + ENT referral. Significant risk of hypoxia in elderly."
+    },
+    {
+      "disease": "Epistaxis",
+      "category": "emergency",
+      "section": "Treatment — Stepwise",
+      "name": "Tranexamic Acid",
+      "drugClass": "Antifibrinolytic — Adjunct or anticoagulated patients",
+      "dose": "Topical: 500 mg (5 mL of 100 mg/mL) soaked gauze or spray applied to bleeding site. Systemic: 1 g IV/PO TDS × 5 days for significant or anticoagulant-related epistaxis.",
+      "note": ""
+    }
+  ]
+}
